@@ -11,3 +11,4 @@ date_heure_zurich,type,statut,ordres_passes,ordres_executes,jetons_sous_agents,r
 2026-11-27 07:56,matin,ok,0,0,327450,Aucune idée retenue (ETF MSCI World au-dessus du seuil de USD 135.00). 5 prévisions et 3 paris enregistrés. Question de la part investie transmise au bilan.
 2026-11-27 22:43,bilan,ok,0,0,0,"Essai : 3 critères sur 4 remplis, coût à juger par Antoine. Agents −2.27 points, entièrement dus à la part investie. 3 leçons, 3 propositions."
 2026-11-30 07:56,matin,ok,1,0,326951,"Aucune idée, pas de pari baissier. Ordre passé : placement de toutes les liquidités dans l'ETF MSCI World (exécution ce soir)."
+2026-11-30 22:42,soir,ok,0,1,0,Placement exécuté : 84 ETF MSCI World à USD 140.40 (ouverture du 30.11). Agents investis à 99 %. Paris du Veilleur : 3 justes sur 3.
