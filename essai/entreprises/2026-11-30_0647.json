@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-11-30T06:47:43Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-11-30 01:48",
+     "source": "Yahoo",
+     "titre": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+     "resume": "Last week's tech headlines highlighted major corporate shake-ups, intensifying AI competition, and telecom expansion plans."
+    },
+    {
+     "date": "2026-11-30 01:03",
+     "source": "Yahoo",
+     "titre": "OpenAI just fired back at Apple with a serious claim",
+     "resume": "The company behind ChatGPT has slammed Apple with major accusations tied to trade secrets and supply pressure."
+    },
+    {
+     "date": "2026-11-29 19:17",
+     "source": "Yahoo",
+     "titre": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+     "resume": "The three technology giants very rarely offer sales in their own stores."
+    },
+    {
+     "date": "2026-11-29 16:37",
+     "source": "Yahoo",
+     "titre": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
+     "resume": "Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 million, the former Merrill Lynch and Allen & Company veteran has grown his"
+    },
+    {
+     "date": "2026-11-29 15:32",
+     "source": "Yahoo",
+     "titre": "The Phone Company That Started Building Cars",
+     "resume": "Xiaomi beat Apple in the electric car race."
+    },
+    {
+     "date": "2026-11-29 14:30",
+     "source": "Yahoo",
+     "titre": "The Diversification Dilemma: How the AI Trade Has Changed Investing",
+     "resume": "As artificial intelligence seeps through the economy and private AI companies become public, advisors have an added challenge when diversifying portfolios."
+    },
+    {
+     "date": "2026-11-29 08:15",
+     "source": "Benzinga",
+     "titre": "Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech",
+     "resume": "AI dominated the weekend’s biggest tech stories, spanning geopolitics, semiconductor security, robotics, corporate lawsuits and congressional scrutiny. From Kevin O’Leary’s change of heart about President Donald Trump"
+    },
+    {
+     "date": "2026-11-29 08:00",
+     "source": "Benzinga",
+     "titre": "Apple's Safe-Bet Status, Telegram's Fee Fight and More: This Week in Appleverse",
+     "resume": "Apple gained U.S. smartphone share, earned safe-bet status, faced app fee criticism, and saw another congressional stock purchase amid tech volatility."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-11-30 05:50",
+     "source": "Yahoo",
+     "titre": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+     "resume": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3."
+    },
+    {
+     "date": "2026-11-30 05:12",
+     "source": "Yahoo",
+     "titre": "Does NICE (TASE:NICE) Change The AI Customer Service Race With Its New Rollout?",
+     "resume": "NICE (TASE:NICE) has expanded its collaboration with Microsoft to roll out new AI customer experience tools across Teams, Azure and Dynamics 365. The launch connects NICE Cognigy AI with Microsoft platforms to support real-time cooperation between virtual agents and human staff in contact centers. N"
+    },
+    {
+     "date": "2026-11-30 02:47",
+     "source": "Yahoo",
+     "titre": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
+     "resume": "Bill Gates’s Microsoft share count fell 73% between 2004 and 2014. Steve Ballmer kept most of his through a 33% fall in the stock, and his last filed stake earns about $327 million when Microsoft pays its raised dividend on Dec. 10, roughly $3 million a day."
+    },
+    {
+     "date": "2026-11-30 02:20",
+     "source": "Yahoo",
+     "titre": "Operational Risk to Australian Financial System Rising, RBA Says",
+     "resume": "Australia’s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world."
+    },
+    {
+     "date": "2026-11-29 23:39",
+     "source": "Yahoo",
+     "titre": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
+     "resume": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Microsoft (MSFT) ranks #3. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees averag"
+    },
+    {
+     "date": "2026-11-29 22:17",
+     "source": "Yahoo",
+     "titre": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+     "resume": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment."
+    },
+    {
+     "date": "2026-11-29 19:17",
+     "source": "Yahoo",
+     "titre": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+     "resume": "The three technology giants very rarely offer sales in their own stores."
+    },
+    {
+     "date": "2026-11-29 19:11",
+     "source": "Yahoo",
+     "titre": "Which strategies performed best and worst in Q3 2026?",
+     "resume": "Investing.com - Hedge funds expanded their technology allocations in the third quarter, yet remain deeply underweight the sector relative to the S&P 500 as top managers split sharply over artificial intelligence and megacap tech names, according to an analysis of Q3 13F filings by Pictet Trading & S"
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-11-30 05:50",
+     "source": "Yahoo",
+     "titre": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+     "resume": "Billionaire hedge fund manager Ole Andreas Halvorsen was buying shares of TSMC, Tesla, and Alphabet in Q3."
+    },
+    {
+     "date": "2026-11-30 05:27",
+     "source": "Yahoo",
+     "titre": "Asian stocks caught between U.S. export controls and China localisation",
+     "resume": "Investing.com -- Tighter U.S. controls are no longer hypothetical. On Nov 16, 2026, Commerce issued a rule requiring licences for advanced AI chip shipments to Singapore, Malaysia, Thailand, Indonesia and Brazil. It also covers remote access through overseas data centres serving China-headquartered "
+    },
+    {
+     "date": "2026-11-30 05:20",
+     "source": "Yahoo",
+     "titre": "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock?",
+     "resume": "Following the Jensen Huang scandal and then his reinstatement as CEO of Nvidia, shareholders may start to look more closely at corporate governance."
+    },
+    {
+     "date": "2026-11-30 05:15",
+     "source": "Yahoo",
+     "titre": "Markets extend gains as technology firms build on recovery",
+     "resume": "Ahead of European markets opening, Asian stocks built on a tech-led global rebound early on Monday as investors returned to the AI sector following last week's ructions, with eyes on Jensen Huang's testimony to US lawmakers in the coming days.View on euronews"
+    },
+    {
+     "date": "2026-11-30 05:07",
+     "source": "Yahoo",
+     "titre": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
+     "resume": "Investing.com-- Gigabyte Technology shares fell sharply on Monday after the Taiwanese server maker said it had traced some artificial intelligence servers with banned Nvidia chips in China to shipments made to a Malaysian customer."
+    },
+    {
+     "date": "2026-11-30 04:41",
+     "source": "Yahoo",
+     "titre": "Asian stocks extend rebound as AI recovery, Korean fund plans lift sentiment",
+     "resume": "Investing.com -- Most Asian stocks rose on Monday, extending a tentative recovery from November's technology-led selloff as improving appetite for AI-related shares and expectations of further market support in South Korea lifted regional sentiment."
+    },
+    {
+     "date": "2026-11-30 04:37",
+     "source": "Yahoo",
+     "titre": "NVDA Stock: Cathie Wood Sees 25% Five-Year Returns, CEO Jensen Huang Faces Congress In High-Stakes AI Week",
+     "resume": "President Donald Trump said Nvidia is planning to release two new AI chips."
+    },
+    {
+     "date": "2026-11-30 04:09",
+     "source": "Yahoo",
+     "titre": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
+     "resume": "Tech analyst Dan Ives expects Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang‘s trip to Washington this week to help clear the cloud over tech stocks and answer questions about the company’s China ties. ‘Moment of Truth’ for Tech In a post on X, the Yorkville Ives analyst said that the week is “another "
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-11-30 00:13",
+     "source": "Yahoo",
+     "titre": "3 Australian Dividend Stocks With Yield Up To 3%",
+     "resume": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks thro"
+    },
+    {
+     "date": "2026-11-29 19:17",
+     "source": "Yahoo",
+     "titre": "Here’s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
+     "resume": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself."
+    },
+    {
+     "date": "2026-11-29 14:00",
+     "source": "Yahoo",
+     "titre": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+     "resume": "The year’s most consequential climate talks may just have imploded, but the senior bankers attending them say they identified plenty of openings to strike deals."
+    },
+    {
+     "date": "2026-11-29 08:15",
+     "source": "Benzinga",
+     "titre": "Scaramucci's JPMorgan Bitcoin Claims, Trump's Memecoin Gala and More: This Week in Crypto",
+     "resume": "Crypto markets navigated Bitcoin banking claims, Trump&#39;s memecoin controversy and fresh warnings of financial instability."
+    },
+    {
+     "date": "2026-11-29 03:27",
+     "source": "Yahoo",
+     "titre": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+     "resume": "Annaly Capital, Visa, JPMorgan Chase, and Main Street all hiked their dividends in 2026, but two will likely stand out for dividend lovers."
+    },
+    {
+     "date": "2026-11-29 01:13",
+     "source": "Yahoo",
+     "titre": "Hexagon (OM:HEXA B) Stock Sees Modest Fair Value Lift As Analysts Raise Targets",
+     "resume": "Hexagon’s updated fair value has shifted from SEK 104.03 to SEK 110.08, which gives you a fresh reference point for thinking about the stock’s price targets. That move lines up with recent analyst research that clusters price targets in the SEK 95 to SEK 125 range and highlights different views on h"
+    },
+    {
+     "date": "2026-11-28 22:43",
+     "source": "Benzinga",
+     "titre": "Scaramucci Says JPMorgan Is Embracing Bitcoin Despite Dimon's 'Pet Rock' Jab and Cautious Guidance",
+     "resume": "Anthony Scaramucci claims JPMorgan is investing heavily in Bitcoin, despite the bank&#39;s cautious stance on cryptocurrency allocations."
+    },
+    {
+     "date": "2026-11-28 19:20",
+     "source": "Yahoo",
+     "titre": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
+     "resume": "JPMorgan Chase & Co. stock has lagged behind the S&P 500 over the past year, while analysts are cautiously bullish about its prospects."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-11-30 01:51",
+     "source": "Yahoo",
+     "titre": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+     "resume": "The Dow and S&P 500 posted their best gains last week in the whole of 2026, while the Nasdaq Composite posted its best weekly gains since April."
+    },
+    {
+     "date": "2026-11-29 20:17",
+     "source": "Yahoo",
+     "titre": "$175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year",
+     "resume": "Medicare premiums and property tax bills ignore your dividend schedule. Four stocks with staggered payment dates can fill the quiet months, but one pick recently abandoned monthly payouts, and each carries a risk worth knowing before you buy."
+    },
+    {
+     "date": "2026-11-29 19:33",
+     "source": "Yahoo",
+     "titre": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
+     "resume": "A big check you can see today or a smaller one that gets a raise every year? Six household-name stocks and one uncomfortable inflation test reveal which choice a 62-year-old with $500,000 may regret."
+    },
+    {
+     "date": "2026-11-29 19:17",
+     "source": "Yahoo",
+     "titre": "Here’s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
+     "resume": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself."
+    },
+    {
+     "date": "2026-11-29 15:32",
+     "source": "Yahoo",
+     "titre": "A Mortgage Payoff Could Deliver Something Dividend Stocks Can’t: Predictable Interest Savings",
+     "resume": "New borrowers pay 7.21%, but your own loan rate is the number that matters. Before a retiree sends a lump sum to the lender, taxes, liquidity, and two dividend giants may change the answer."
+    },
+    {
+     "date": "2026-11-29 12:37",
+     "source": "Yahoo",
+     "titre": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
+     "resume": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services’ actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million "
+    },
+    {
+     "date": "2026-11-29 08:20",
+     "source": "Yahoo",
+     "titre": "My Top 2 Dividend Stocks to Hold Through Any Market Downturn",
+     "resume": "These two Dividend Kings are built to last."
+    },
+    {
+     "date": "2026-11-28 23:54",
+     "source": "SeekingAlpha",
+     "titre": "Johnson & Johnson: Here's How High The P/E Has Climbed",
+     "resume": "Analyst rates Johnson & Johnson a Hold: valuation nears 24-year highs, and modest 2026â2027 growth supports $250 fair value on $11.81 EPS."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
