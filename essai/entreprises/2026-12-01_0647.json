@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-12-01T06:47:28Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-01 02:35",
+     "source": "Yahoo",
+     "titre": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick.",
+     "resume": "Nvidia's results are phenomenal, but its leadership turmoil leaves too many unknowns heading into 2027."
+    },
+    {
+     "date": "2026-12-01 00:05",
+     "source": "Yahoo",
+     "titre": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
+     "resume": "A potential SpaceX merger gives Tesla more upside than Apple, but the stock's valuation already demands a lot."
+    },
+    {
+     "date": "2026-12-01 00:03",
+     "source": "Yahoo",
+     "titre": "QQQE’s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
+     "resume": "Two funds hold the same 100 Nasdaq companies, yet one left a retirement saver far behind over five years. Fees explain only a sliver. The real culprit hides in how each fund divides its money among the giants."
+    },
+    {
+     "date": "2026-11-30 23:34",
+     "source": "Yahoo",
+     "titre": "Why Moving Fast is the Secret",
+     "resume": "Why Moving Fast is the Secret"
+    },
+    {
+     "date": "2026-11-30 22:45",
+     "source": "Yahoo",
+     "titre": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
+     "resume": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Apple Inc. (AAPL) ranks #12. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees aver"
+    },
+    {
+     "date": "2026-11-30 21:00",
+     "source": "Yahoo",
+     "titre": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+     "resume": "Investor Michael Burry warned that defensive market leaders trade at stretched valuations with low implied returns."
+    },
+    {
+     "date": "2026-11-30 20:09",
+     "source": "Yahoo",
+     "titre": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
+     "resume": "A potential all stock merger between SpaceX and Tesla, creating a roughly $3.5t AI focused giant, has suddenly pulled the AI trade into a much bigger story about power, control and index concentration. This kind of shake up can reward investors who position early and punish those who ignore it. This"
+    },
+    {
+     "date": "2026-11-30 19:08",
+     "source": "Yahoo",
+     "titre": "Should Buy Rating Require Action From Coinbase (COIN) Investors?",
+     "resume": "Wirex announced it has rolled out tokenized versions of major US equities on Coinbase issued infrastructure, built on the Base network and backed 1:1 by underlying shares. This makes Apple, Amazon, Microsoft and other stocks available to users globally around the clock. This move extends Coinbase Gl"
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-01 03:20",
+     "source": "Yahoo",
+     "titre": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+     "resume": "One day makes a huge difference, but the real story is a bit more subtle."
+    },
+    {
+     "date": "2026-11-30 22:47",
+     "source": "Yahoo",
+     "titre": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
+     "resume": "The same $3,000 monthly paycheck can demand wildly different nest eggs, and the cheapest route comes with a catch. Before you chase the biggest yield, see which cut would hurt most and why slower payers can win."
+    },
+    {
+     "date": "2026-11-30 22:24",
+     "source": "Yahoo",
+     "titre": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+     "resume": "As OpenAI and Anthropic publish letters calling for limits on how fast AI can advance, with OpenAI revealing a September training pause and Anthropic delaying its next models by six weeks, Deirdre Bosa argues the people building the models are saying the opposite of what a nervous Wall Street fears:"
+    },
+    {
+     "date": "2026-11-30 22:06",
+     "source": "Yahoo",
+     "titre": "Is oversupply contributing to rising GPU prices, falling token costs?",
+     "resume": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold."
+    },
+    {
+     "date": "2026-11-30 21:53",
+     "source": "Yahoo",
+     "titre": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
+     "resume": "In this article, we will be looking at Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027. Steve Cohen’s Point72 Asset Management filed its Q3 2026 13F with the SEC on November 16, reporting approximately $90 billion in holdings as of September 30, including options. Unlike traditional long-ter"
+    },
+    {
+     "date": "2026-11-30 21:53",
+     "source": "Yahoo",
+     "titre": "Stock Picks That Billionaires Love",
+     "resume": "Billionaire investors are scooping up tech stocks, whether they're on sale or riding the AI wave."
+    },
+    {
+     "date": "2026-11-30 21:19",
+     "source": "Yahoo",
+     "titre": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
+     "resume": "Anthropic (ANT) stock is back above its initial public offering (IPO) price, but that doesn’t necessarily make it a Buy. The stock has had a wild first six sessions of trading. The Claude maker priced the largest IPO in history at $83 a share and opened at $111.50 on November 19. Shares then slipped"
+    },
+    {
+     "date": "2026-11-30 20:48",
+     "source": "Yahoo",
+     "titre": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+     "resume": "NVIDIA's margins are higher than AMD's, while the latter's data center push and much higher forward P/E ratio raise a different question about what you're paying for."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-01 05:20",
+     "source": "Yahoo",
+     "titre": "What Wall Street Is Getting Wrong About S&P Global (SPGI) Stock",
+     "resume": "The financial data leader can overcome its near-term challenges."
+    },
+    {
+     "date": "2026-12-01 05:08",
+     "source": "Yahoo",
+     "titre": "Here's What Would Make Me Sour on IBM Stock",
+     "resume": "The tech giant's $11 billion Confluent deal needs to start lifting growth next year."
+    },
+    {
+     "date": "2026-12-01 05:06",
+     "source": "Yahoo",
+     "titre": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
+     "resume": "Strategist Jay Woods sees $150 as the test for the rally and $125 as the recent floor."
+    },
+    {
+     "date": "2026-12-01 04:26",
+     "source": "Yahoo",
+     "titre": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+     "resume": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang is set to face congressional questioning under oath on Tuesday as lawmakers investigate whether the company’s advanced AI chips reached China despite U.S. export restrictions. Jensen Huang to Face Congress Under Oath Huang will participate in a closed-door"
+    },
+    {
+     "date": "2026-12-01 04:25",
+     "source": "Yahoo",
+     "titre": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.",
+     "resume": "Nvidia is still undervalued from a historical standpoint."
+    },
+    {
+     "date": "2026-12-01 04:20",
+     "source": "Yahoo",
+     "titre": "Anthony Scaramucci Predicts Trump Will ‘Preemptively’ Pardon Nvidia CEO Jensen Huang: Are Crypto Bettors Buying It?",
+     "resume": "SkyBridge Capital founder Anthony Scaramucci predicted on Monday that President Donald Trump would “preemptively pardon” Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang before his congressional testimony, though cryptocurrency bettors appear skeptical.Trump Used ‘Moral Suasion’ to Bring Huang Back, Says"
+    },
+    {
+     "date": "2026-12-01 04:08",
+     "source": "Yahoo",
+     "titre": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid",
+     "resume": "Avoiding this mistake will help you capitalize on more opportunities in a market crash."
+    },
+    {
+     "date": "2026-12-01 03:57",
+     "source": "Yahoo",
+     "titre": "Broadcom Stock Has Bounced About 11% off Its November Closing Low. Here's What I Think of It Now.",
+     "resume": "At about $324, the chip designer's price now assumes next year's plan arrives in full."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-01 00:12",
+     "source": "Fintel",
+     "titre": "Rothschild & Co Initiates Coverage of JPMorgan Chase at Buy",
+     "resume": ""
+    },
+    {
+     "date": "2026-11-30 22:46",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase & Co. (JPM) is Officially the #15 Stock Among Hedge Funds",
+     "resume": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and JPMorgan Chase & Co. (JPM) ranks #15. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guaran"
+    },
+    {
+     "date": "2026-11-30 20:11",
+     "source": "Yahoo",
+     "titre": "Strategy Dropped 39% in November. Can MSTR Stock Get Back to $200 in 2027?",
+     "resume": "An index exit, a Bitcoin slump, and $2.8 billion in mechanical selling hit Strategy all at once. Weekly coin purchases keep coming, but the real question is what has to break right before the stock can reclaim its old highs."
+    },
+    {
+     "date": "2026-11-30 18:27",
+     "source": "Yahoo",
+     "titre": "JPMorgan Names ASML Its Top European Chip Stock",
+     "resume": "ASML Stock Has Taken a Beating. JPMorgan Says Chip Demand Could Fuel Its Comeback"
+    },
+    {
+     "date": "2026-11-30 18:08",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement",
+     "resume": "JPMorgan Chase (NYSE:JPM) and several other Wall Street banks agreed to pay more than US$400 million to settle allegations of rigging interest rates on municipal bonds. The settlement resolves long running claims that major dealers colluded to manipulate bidding processes affecting costs for US muni"
+    },
+    {
+     "date": "2026-11-30 17:12",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still Undervalued?",
+     "resume": "JPMorgan Chase (JPM) has been active in the bond market, recently issuing a series of fixed income securities with coupons between 5.65% and 6.55%, while investors consider the implications for the stock. Those bond issues arrive as JPMorgan Chase’s recent 7 day share price return of 1.99% has start"
+    },
+    {
+     "date": "2026-11-30 16:38",
+     "source": "Yahoo",
+     "titre": "Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends",
+     "resume": "The IRS will force withdrawals from your IRA at 75, whether you need the money or not. One strategy lets you pick the tax bill on your terms, but a hidden Medicare charge arrives two years after you act."
+    },
+    {
+     "date": "2026-11-30 16:35",
+     "source": "Yahoo",
+     "titre": "How Americans Can Save More Than $1,300 in 2027 With a Weekly Challenge That Starts at Just $1",
+     "resume": "Americans looking to pad their bank accounts in 2027 can build an emergency fund using a simple weekly savings trick, according to some handy hints and tips from Chase Bank. The bank’s 52-week money challenge asks savers to deposit an amount matching each week of the year, starting with just $1. Sav"
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-11-30 22:47",
+     "source": "Yahoo",
+     "titre": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
+     "resume": "The same $3,000 monthly paycheck can demand wildly different nest eggs, and the cheapest route comes with a catch. Before you chase the biggest yield, see which cut would hurt most and why slower payers can win."
+    },
+    {
+     "date": "2026-11-30 21:45",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson (JNJ) Stock Slides as Market Rises: Facts to Know Before You Trade",
+     "resume": "Johnson & Johnson (JNJ) closed the most recent trading day at $270.96, moving 1.65% from the previous trading session."
+    },
+    {
+     "date": "2026-11-30 21:21",
+     "source": "Yahoo",
+     "titre": "How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income",
+     "resume": "A $700,000 check feels huge until it has to last 30 years on one Social Security income. The flashiest payout is rarely the safest, and a smaller monthly check may quietly win the long game."
+    },
+    {
+     "date": "2026-11-30 16:38",
+     "source": "Yahoo",
+     "titre": "Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends",
+     "resume": "The IRS will force withdrawals from your IRA at 75, whether you need the money or not. One strategy lets you pick the tax bill on your terms, but a hidden Medicare charge arrives two years after you act."
+    },
+    {
+     "date": "2026-11-30 16:07",
+     "source": "Yahoo",
+     "titre": "J&J bolsters PFA arsenal on Varipulse Pro FDA approval",
+     "resume": "J&J secures this approval as several medtech players compete for dominance in the burgeoning PFA market."
+    },
+    {
+     "date": "2026-11-30 16:03",
+     "source": "Yahoo",
+     "titre": "The Yield-Chasing Mistake That Can Shrink a Retiree’s Monthly Dividend Paycheck",
+     "resume": "Sorting a screener by highest yield feels like handing yourself a raise. But two $1 million portfolios reveal why the bigger check today can hide cracks that quietly undermine a retiree's income later."
+    },
+    {
+     "date": "2026-11-30 15:40",
+     "source": "Yahoo",
+     "titre": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+     "resume": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends."
+    },
+    {
+     "date": "2026-11-30 15:07",
+     "source": "Yahoo",
+     "titre": "8 Big Funds Bought AbbVie Last Quarter, While 6 Sold. Who’s Right?",
+     "resume": "Key TakeawaysOf 460 big funds that have filed 13Fs for the third quarter, 8 bought AbbVie and 6 sold it, led by Navera Investment Management’s $93 million buy and GQG Partners’ $497 million sale. GQG sold 99% of its AbbVie stake, and two other sellers also cut Johnson & Johnson."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
