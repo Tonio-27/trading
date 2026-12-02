@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-12-02T06:47:47Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-02 03:21",
+     "source": "Yahoo",
+     "titre": "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
+     "resume": "Futurum Group CEO Daniel Newman has reacted to Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang’s concerns about U.S. chip export restrictions. China Won’t Abandon AI Race Because of Nvidia On Tuesday, Newman took to X and said, “I am an NVDA believer, but this concept that China will only accelerate its"
+    },
+    {
+     "date": "2026-12-02 01:54",
+     "source": "Yahoo",
+     "titre": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
+     "resume": "Bill Gates, Tim Cook, Sen. Pete Ricketts, and more offer their reflections on the investor and businessman."
+    },
+    {
+     "date": "2026-12-02 00:59",
+     "source": "Yahoo",
+     "titre": "Remembering Warren Buffett, the World’s Greatest Investor",
+     "resume": "The “Oracle of Omaha” turned an ailing New England textile maker into one of the world’s leading corporations."
+    },
+    {
+     "date": "2026-12-02 00:43",
+     "source": "Yahoo",
+     "titre": "Microsoft CEO Satya Nadella honors Warren Buffett",
+     "resume": "Microsoft CEO Satya Nadella honors Warren Buffett."
+    },
+    {
+     "date": "2026-12-02 00:29",
+     "source": "Yahoo",
+     "titre": "Warren Buffett, World’s Greatest Investor, Dies at Age 96",
+     "resume": "The “Oracle of Omaha” turned an ailing New England textile maker into one of the world’s leading corporations."
+    },
+    {
+     "date": "2026-12-02 00:15",
+     "source": "Yahoo",
+     "titre": "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins",
+     "resume": "Apple’s updated fair value price target has shifted from US$339.04 to US$347.36 in the latest analyst model. This change reflects how recent Street research is weighing resilient iPhone demand, softer Services growth and higher memory costs, which has led to a wide spread of bullish and bearish targ"
+    },
+    {
+     "date": "2026-12-02 00:08",
+     "source": "Yahoo",
+     "titre": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+     "resume": "In finance and factor investing, a quality stock is a company with strong, durable fundamentals: high profitability, stable earnings, low financial leverage and strong cash flows. Unlike size, usually measured by market capitalization, or value, often assessed through price-to-book ratios, quality h"
+    },
+    {
+     "date": "2026-12-02 00:05",
+     "source": "Yahoo",
+     "titre": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
+     "resume": "Apple chair Tim Cook offers honors Warren Buffett."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-02 03:08",
+     "source": "Yahoo",
+     "titre": "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients",
+     "resume": "Shenzhen, Guangdong, China, Dec. 01, 2026 (GLOBE NEWSWIRE) -- VLAI Robotics Future Power officially announced that it has completed three consecutive financing rounds in a short period: an Angel round, an Angel+ round and an Angel++ round. The three rounds were jointly backed by Nanshan Strategic Em"
+    },
+    {
+     "date": "2026-12-02 02:13",
+     "source": "Yahoo",
+     "titre": "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
+     "resume": "Microsoft offered about 60,000 employees a buyout, with answers due in early December. For a 57-year-old who takes it, here is what the offer pays, the 401(k) rule that lets her withdraw early with no penalty, and how a rollover to an IRA would undo it."
+    },
+    {
+     "date": "2026-12-02 01:54",
+     "source": "Yahoo",
+     "titre": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
+     "resume": "Bill Gates, Tim Cook, Sen. Pete Ricketts, and more offer their reflections on the investor and businessman."
+    },
+    {
+     "date": "2026-12-02 00:43",
+     "source": "Yahoo",
+     "titre": "Microsoft CEO Satya Nadella honors Warren Buffett",
+     "resume": "Microsoft CEO Satya Nadella honors Warren Buffett."
+    },
+    {
+     "date": "2026-12-02 00:22",
+     "source": "Yahoo",
+     "titre": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
+     "resume": "J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the infrastructure. In The Price of Progress, its Wealth Management division questions how much m"
+    },
+    {
+     "date": "2026-12-02 00:19",
+     "source": "Yahoo",
+     "titre": "Cerebras Shares Jump 17% as Nvidia Turns AI Chip Rival Into Partner",
+     "resume": "Cerebras Systems (NASDAQ: $CBRS) shares closed 17.3% higher Tuesday after the AI chipmaker announced a multiyear pa..."
+    },
+    {
+     "date": "2026-12-02 00:08",
+     "source": "Yahoo",
+     "titre": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+     "resume": "In finance and factor investing, a quality stock is a company with strong, durable fundamentals: high profitability, stable earnings, low financial leverage and strong cash flows. Unlike size, usually measured by market capitalization, or value, often assessed through price-to-book ratios, quality h"
+    },
+    {
+     "date": "2026-12-02 00:07",
+     "source": "Yahoo",
+     "titre": "Soprano Expands Microsoft Entra MFA Support with Launch of Bring Your Own Telephony",
+     "resume": "Australian automated communications technology company Soprano Design has become the first provider to launch Bring Your Own Telephony (BYOT) for Microsoft Entra, enabling organisations to deliver SMS and Voice multi-factor authentication (MFA) through their own telephony provider arrangements while"
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-02 05:28",
+     "source": "Yahoo",
+     "titre": "Nvidia reportedly subpoenaed by DOJ as lawmakers flag ’robust’ investigation",
+     "resume": "Investing.com-- The U.S. Department of Justice sent subpoenas to Nvidia in recent weeks over smuggling chips to China, Bloomberg reported on Wednesday."
+    },
+    {
+     "date": "2026-12-02 05:24",
+     "source": "Yahoo",
+     "titre": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
+     "resume": "Investing.com -- Tencent, Alibaba and ByteDance are redirecting part of their planned spending on Nvidia chips and computing capacity towards domestic suppliers, as tighter U.S. export restrictions threaten Chinese companies' access to advanced artificial intelligence processors, Reuters reported on"
+    },
+    {
+     "date": "2026-12-02 05:21",
+     "source": "Yahoo",
+     "titre": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
+     "resume": "Investing.com-- Most Asian currencies weakened on Wednesday, with the Japanese yen back at levels that attracted government intervention earlier this year."
+    },
+    {
+     "date": "2026-12-02 05:17",
+     "source": "Yahoo",
+     "titre": "StoneX Stock And FX Trading Platforms Worth Watching As Currency Volatility Returns",
+     "resume": "FX markets are back in the spotlight as Asian equities rebound, AI stocks swing around names like Nvidia and investors reassess what rising U.S. yields and a weaker yen mean for currency trading activity. Sharp moves in rates and foreign exchange can create more trading and hedging, which often pull"
+    },
+    {
+     "date": "2026-12-02 05:07",
+     "source": "Yahoo",
+     "titre": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
+     "resume": "The Intel deal is the closest template, but the chip giant doesn't need Washington's money."
+    },
+    {
+     "date": "2026-12-02 05:02",
+     "source": "Yahoo",
+     "titre": "Huang Testifies to Congress While Share Rise, Says He Never Knowingly Compromised US Security",
+     "resume": "Huang testifies to Congress and denies compromising security as Nvidia shares rise 2.7%. Jeffries says answers fell short."
+    },
+    {
+     "date": "2026-12-02 04:54",
+     "source": "Yahoo",
+     "titre": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
+     "resume": "Investing.com -- Asian stocks turned mixed on Wednesday as reports that Nvidia had overlooked warning signs of potential chip smuggling to China, alongside lawmakers' dissatisfaction with Chief Executive Jensen Huang's congressional testimony, reignited concerns over the artificial-intelligence trad"
+    },
+    {
+     "date": "2026-12-02 04:43",
+     "source": "Yahoo",
+     "titre": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+     "resume": "On Tuesday, Amazon.com, Inc. (NASDAQ:AMZN) stepped up its artificial intelligence ambitions with a new open-weight model, Ergo. Co-founder Jeff Bezos signaled growing confidence in the company’s homegrown semiconductor business. Amazon Unveils 1.1 Trillion-Parameter AI Model Amazon Web Services anno"
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-02 01:54",
+     "source": "Yahoo",
+     "titre": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
+     "resume": "Bill Gates, Tim Cook, Sen. Pete Ricketts, and more offer their reflections on the investor and businessman."
+    },
+    {
+     "date": "2026-12-02 00:22",
+     "source": "Yahoo",
+     "titre": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
+     "resume": "J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the infrastructure. In The Price of Progress, its Wealth Management division questions how much m"
+    },
+    {
+     "date": "2026-12-02 00:18",
+     "source": "Yahoo",
+     "titre": "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
+     "resume": "Nebius Group N.V. (NASDAQ:NBIS) ranked sixth in our article J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the techn"
+    },
+    {
+     "date": "2026-12-02 00:18",
+     "source": "Yahoo",
+     "titre": "Anthropic Raised $91.6 Billion in Its IPO. Its Compute Bill Is Climbing",
+     "resume": "In our list, J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why, Anthropic, PBC (NASDAQ:ANT) placed seventh. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technolo"
+    },
+    {
+     "date": "2026-12-02 00:17",
+     "source": "Yahoo",
+     "titre": "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
+     "resume": "Our latest list, J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why, placed Broadcom Inc. (NASDAQ:AVGO) eighth. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the techn"
+    },
+    {
+     "date": "2026-12-02 00:16",
+     "source": "Yahoo",
+     "titre": "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
+     "resume": "We recently published J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. Advanced Micro Devices, Inc. (NASDAQ:AMD) ranked ninth on the list. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that"
+    },
+    {
+     "date": "2026-12-02 00:15",
+     "source": "Yahoo",
+     "titre": "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
+     "resume": "Amazon.com, Inc. (NASDAQ:AMZN) came in tenth in J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over t"
+    },
+    {
+     "date": "2026-12-01 21:49",
+     "source": "Yahoo",
+     "titre": "JPMorgan rolls out auto-vote plan to make it easier for small investors to back board",
+     "resume": "JPMorgan Chase will let mom-and-pop investors put their stock votes on autopilot and hand the steering wheel straight to its board, SEC paperwork reviewed by The Post shows."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-02 00:09",
+     "source": "Fintel",
+     "titre": "Johnson & Johnson Updates Full Year 2026 Guidance Due to Pending Ollin Biosciences Acquisition",
+     "resume": ""
+    },
+    {
+     "date": "2026-12-01 23:15",
+     "source": "Yahoo",
+     "titre": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
+     "resume": "New study results suggest Icotyde, a pill J&J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition."
+    },
+    {
+     "date": "2026-12-01 21:36",
+     "source": "Yahoo",
+     "titre": "AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy",
+     "resume": "The healthcare company has been posting excellent numbers, and its valuation isn't all that high, especially given its growth opportunities."
+    },
+    {
+     "date": "2026-12-01 21:33",
+     "source": "Yahoo",
+     "titre": "He Settles His Mesothelioma Case for $250,000 at 76. Before He Sees His Share, Medicare Will Take Back About $48,000 for the Cancer Care It Paid For",
+     "resume": "A single date from 1980 can erase Medicare's claim on an asbestos settlement, and a missed 30-day deadline can cost thousands. Before a mesothelioma family spends a dollar, these overlooked details decide who keeps the money."
+    },
+    {
+     "date": "2026-12-01 20:32",
+     "source": "Yahoo",
+     "titre": "How to Generate $7,800 a Month in Safe Dividend Income Without Yield Traps",
+     "resume": "A couple in their early 60s has $2.5 million and a monthly income target that a basket of blue-chip dividend payers cannot quite reach. Chasing 10% yields looks like the shortcut, but a smarter fix may keep the tax bill near zero."
+    },
+    {
+     "date": "2026-12-01 19:51",
+     "source": "Yahoo",
+     "titre": "Protagonist Therapeutics' Icotyde Crohn's Disease Potential Intact, Truist Says",
+     "resume": "Protagonist Therapeutics (PTGX) retains potential in Crohn's disease with Icotyde because the drug's"
+    },
+    {
+     "date": "2026-12-01 17:52",
+     "source": "Yahoo",
+     "titre": "J&J's Eczema Drug Wins Phase II Goal, Gets FDA Nod for AFib Treatment",
+     "resume": "JNJ advances its promising eczema drug to Phase III after positive Phase II results and secures FDA approval for its upgraded AFib treatment platform."
+    },
+    {
+     "date": "2026-12-01 15:31",
+     "source": "Yahoo",
+     "titre": "What Wes Moss’s Retire Sooner Method Says About Living Off Dividends",
+     "resume": "A starting yield of 2% can look boring, yet Wes Moss says investors who skip it make a costly mistake. Five dividend payers show how a growing paycheck, and one oil giant's rough year, test his retirement playbook."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
