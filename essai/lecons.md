@@ -20,3 +20,16 @@ Relues à chaque lancement. On ajoute en bas, on n'efface jamais.
 - La prochaine fois : ne parier sur le sens d'un titre que si la nouvelle est récente, chiffrable et pas déjà dans le cours d'ouverture.
 - Remarque : les 7 paris notés depuis le 26.11 sont justes, mais tous étaient « hausse » sur des ETF ou ABB pendant deux jours de hausse générale. Ce n'est pas une preuve.
 - Cas à l'appui : veilles des 23, 24 et 25.11. Statut : à confirmer.
+- L-01, ligne du 4.12.2026 : **confirmée** par l'audit de novembre — les −5.31 points de l'écart viennent tous de la période en liquidités (23 au 27.11) ; aucune ouverture de cette semaine n'était plus chère que le prix finalement payé le 30.11 (USD 140.40).
+- L-02, ligne du 4.12.2026 : pas de nouveau cas (aucune condition d'entrée posée cette semaine). Reste « à confirmer ».
+- L-03, ligne du 4.12.2026 : **nuancée** — jugés par rapport au marché, les paris du Veilleur font 3 justes sur 4 (Novartis 30.11, Nvidia 2.12 et 4.12 justes ; or 4.12 faux). Trop peu de cas pour la contredire ou la confirmer.
+
+## L-04 — 4.12.2026 — Sans idée, les agents valent la référence moins leurs frais d'entrée
+- Situation : du 30.11 au 4.12, 25 titres examinés, tous écartés, aucune idée proposée. L'écart est resté figé (−3.76 puis −3.84).
+- La prochaine fois : se rappeler que l'objectif (+2 points) ne peut venir que des idées. Une semaine sans idée n'est pas une faute, mais un mois sans idée signifie que l'objectif ne sera pas atteint : le dire au bilan.
+- Cas à l'appui : décisions du 30.11 au 4.12. Statut : appuyée par 5 jours, une seule semaine.
+
+## L-05 — 4.12.2026 — L'analyste annonce « neutre » trop souvent
+- Situation : sur 16 prévisions notées, le scénario neutre était annoncé le plus probable 10 fois et n'est arrivé que 4 fois ; la note moyenne (0.66) est au niveau du hasard.
+- La prochaine fois : pour fixer les seuils et la probabilité du neutre, partir de la variation habituelle du titre (fiche d'historique) et non d'une habitude.
+- Cas à l'appui : prévisions P-0003 à P-0019. Statut : à confirmer (semaine de rebond général, fenêtres qui se chevauchent).
