@@ -42,11 +42,11 @@ attendu("doublon refusé", "REFUS" in (lancer("ajouter", str(d), str(RELEVE), *b
 attendu("probabilités ne faisant pas 100 refusées", "REFUS" in (lancer("ajouter", str(d), str(RELEVE), *base[:-6], "--p-neutre", "50", "--p-defavorable", "25", "--decision", "ecartee") or ""), True)
 lancer("noter", str(d), str(RELEVE))
 attendu("pas de note avant l'échéance", len(previsions.lire(d / "previsions-notes.jsonl")), 0)
-# Un mois plus tard : même relevé, mais daté du 21.12 avec Nestlé à 90.00
+# Un mois plus tard : même relevé, daté du 21.12, Nestlé à 90.00 (+5.20 %), référence inchangée → +5.20 points par rapport à la référence
 r = json.loads(RELEVE.read_text())
 r["releve_utc"] = "2026-12-21T06:45:00Z"
 for t in r["titres"]:
-    t["date_cours"] = "20261218" if t["id"] != "CH0038863350" else "20261221"
+    t["date_cours"] = "20261221"   # titre et référence du même jour : la prévision sur Nestlé est jugée par rapport à la référence (C-01)
     if t["id"] == "CH0038863350":
         t["cloture"] = 90.0
 (d / "plus-tard.json").write_text(json.dumps(r))
@@ -94,6 +94,15 @@ attendu("pari de marché hausse sur l'ETF inchangé : faux", notes_paris["IE00B4
 pn = {n["titre"]: n["juste"] for n in previsions.lire(d / "paris-notes.jsonl")}
 attendu("pari hausse Nestlé juste (+5.20 %)", pn["CH0038863350"], True)
 attendu("pari baisse Novartis faux (0.00 %)", pn["CH0012005267"], False)
+
+# C-01 : prévision relative. Roche (ecartee) partie de 402.60, référence partie de 134.82 (relevé d'exemple).
+# Dans plus-tard-2 : Roche inchangée (0.00 %), référence inchangée (0.00 %) → écart 0.00 → neutre (seuils +2.5 / −2).
+pv = {x["titre"]: x for x in previsions.lire(d / "previsions.jsonl")}
+attendu("prévision sur Roche enregistrée comme relative", pv["CH0012032113"]["type"], "relatif")
+attendu("prévision sur la référence enregistrée comme marché", pv["IE00B4L5Y983"]["type"], "marche")
+nt = {x["titre"]: x for x in previsions.lire(d / "previsions-notes.jsonl")}
+attendu("Roche notée par rapport à la référence", (nt["CH0012032113"]["type"], nt["CH0012032113"]["variation_pct"], nt["CH0012032113"]["arrive"]), ("relatif", "0.00", "neutre"))
+attendu("bilan des prévisions écrit pour l'analyste", (d / "previsions-bilan.md").exists(), True)
 shutil.rmtree(d)
 print(f"\n{'TOUT EST JUSTE' if not echecs else str(len(echecs)) + ' ÉCHEC(S)'}")
 sys.exit(1 if echecs else 0)

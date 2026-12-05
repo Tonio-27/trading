@@ -9,5 +9,6 @@
     "nom": "ETF MSCI World (iShares Core, SWDA)"
   },
   "tableau_de_bord": "https://claude.ai/artifact/V4wDXGeLNUN91P56uWSiVy",
-  "deux_poches_part_agents": 0.5
+  "deux_poches_part_agents": 0.5,
+  "comparaison_depuis": "2026-11-30"
 }

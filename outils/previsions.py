@@ -65,6 +65,14 @@ RE_PARI = re.compile(r"^\W*PARI\s*:\s*([^;]+);([^;]+);\s*(hausse|baisse)\W*$", r
 nombre = lambda t: float(t.replace(" ", "").replace("−", "-").replace(",", "."))
 
 
+def champs_relatifs(prix, titre, p):
+    """Prévision sur un titre seul : jugée par rapport à l'ETF de référence (C-01). Sur la référence et les ETF larges : dans l'absolu."""
+    ref = prix.get(REFERENCE)
+    if titre in ETF_MARCHE or not fiable(ref) or ref["date_cours"] != p["date_cours"]:
+        return {"type": "marche" if titre in ETF_MARCHE else "absolu"}
+    return {"type": "relatif", "reference_depart": ref["cloture"]}
+
+
 def enregistrer_prevision(dossier, releve, prix, titre, nom, horizon, haut, bas, probas, decision, note=""):
     """Rend True si la prévision est enregistrée, False si elle existait déjà. Lève Refus si elle est invalide."""
     p = prix.get(titre)
@@ -83,7 +91,7 @@ def enregistrer_prevision(dossier, releve, prix, titre, nom, horizon, haut, bas,
                       "prix_depart": p["cloture"], "monnaie": p["monnaie"], "horizon_jours": horizon,
                       "echeance": echeance.strftime("%Y%m%d"), "seuil_haut_pct": haut, "seuil_bas_pct": bas,
                       "p_favorable": probas[0], "p_neutre": probas[1], "p_defavorable": probas[2],
-                      "decision": decision, "note": note, "releve": releve["_nom"],
+                      "decision": decision, "note": note, **champs_relatifs(prix, titre, p), "releve": releve["_nom"],
                       "enregistre_utc": compta.maintenant().strftime("%Y-%m-%dT%H:%M:%SZ")})
     return True
 
@@ -185,7 +193,7 @@ def cmd_ajouter(a):
                       "prix_depart": p["cloture"], "monnaie": p["monnaie"], "horizon_jours": a.horizon_jours,
                       "echeance": echeance.strftime("%Y%m%d"), "seuil_haut_pct": a.seuil_haut, "seuil_bas_pct": a.seuil_bas,
                       "p_favorable": a.p_favorable, "p_neutre": a.p_neutre, "p_defavorable": a.p_defavorable,
-                      "decision": a.decision, "note": a.note, "releve": releve["_nom"],
+                      "decision": a.decision, "note": a.note, **champs_relatifs(prix, a.titre, p), "releve": releve["_nom"],
                       "enregistre_utc": compta.maintenant().strftime("%Y-%m-%dT%H:%M:%SZ")})
     print(f"Prévision enregistrée : {a.nom}, départ {p['cloture']} {p['monnaie']}, échéance le {echeance.isoformat()}.")
 
@@ -199,15 +207,24 @@ def cmd_noter(a):
         if pr["id"] in notees or not fiable(p) or p["date_cours"] < pr["echeance"]:
             continue
         variation = (Decimal(str(p["cloture"])) / Decimal(str(pr["prix_depart"])) * 100 - 100).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+        extra = {"type": pr.get("type", "absolu")}
+        if pr.get("type") == "relatif":
+            ref = prix.get(REFERENCE)
+            if not fiable(ref) or ref["date_cours"] != p["date_cours"]:
+                continue   # titre et référence doivent avoir un cours du même jour
+            vref = (Decimal(str(ref["cloture"])) / Decimal(str(pr["reference_depart"])) * 100 - 100).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            extra.update(variation_titre_pct=str(variation), variation_reference_pct=str(vref))
+            variation = variation - vref   # ce qui compte : l'écart avec l'ETF de référence
         arrive = "favorable" if variation >= Decimal(str(pr["seuil_haut_pct"])) else "defavorable" if variation <= Decimal(str(pr["seuil_bas_pct"])) else "neutre"
         brier = sum((Decimal(pr[f"p_{s}"]) / 100 - (1 if s == arrive else 0)) ** 2 for s in SCENARIOS)
         plus_probable = max(SCENARIOS, key=lambda s: pr[f"p_{s}"])
         ajouter_ligne(d / "previsions-notes.jsonl", {"id": pr["id"], "titre": pr["titre"], "nom": pr["nom"], "decision": pr["decision"],
-                      "date_cours_fin": p["date_cours"], "prix_fin": p["cloture"], "variation_pct": str(variation), "arrive": arrive,
+                      "date_cours_fin": p["date_cours"], "prix_fin": p["cloture"], "variation_pct": str(variation), **extra, "arrive": arrive,
                       "plus_probable_annonce": plus_probable, "juste": plus_probable == arrive,
                       "brier": str(brier.quantize(Decimal("0.0001"))), "releve": releve["_nom"]})
-        print(f"{pr['id']} {pr['nom']} : {variation} % → scénario {arrive} ; annoncé le plus probable : {plus_probable} ; note {brier.quantize(Decimal('0.0001'))}")
+        print(f"{pr['id']} {pr['nom']} : {variation} {'point(s) par rapport à la référence' if extra['type'] == 'relatif' else '%'} → scénario {arrive} ; annoncé le plus probable : {plus_probable} ; note {brier.quantize(Decimal('0.0001'))}")
     noter_paris(d, releve, prix)
+    ecrire_bilan(d)
     notes = lire(d / "previsions-notes.jsonl")
     en_cours = len(lire(d / "previsions.jsonl")) - len(notes)
     if not notes:
@@ -224,6 +241,42 @@ def cmd_noter(a):
             m = sum(Decimal(n["variation_pct"]) for n in g) / len(g)
             b = sum(Decimal(n["brier"]) for n in g) / len(g)
             print(f"  {nom} : {len(g)}, {sum(n['juste'] for n in g)} juste(s), note {b.quantize(Decimal('0.01'))}, variation moyenne ensuite {m.quantize(Decimal('0.01'))} %")
+
+
+def ecrire_bilan(d):
+    """P-06 : bilan des prévisions et des paris, relu chaque matin par l'analyste. Fichier dérivé, recréé à chaque notation."""
+    notes, paris = lire(d / "previsions-notes.jsonl"), lire(d / "paris-notes.jsonl")
+    en_cours = len(lire(d / "previsions.jsonl")) - len(notes)
+    moy = lambda g: (sum(Decimal(n["brier"]) for n in g) / len(g)).quantize(Decimal("0.01")) if g else "—"
+    L = ["# Bilan des prévisions (mis à jour chaque soir, à lire chaque matin)", "",
+         "Note de Brier : 0 = parfait, 0.67 = hasard (un tiers partout), 2 = certitude fausse. Plus la note est basse, mieux c'est.", "",
+         f"- Prévisions notées : {len(notes)}, dont {sum(n['juste'] for n in notes)} où le scénario annoncé le plus probable est arrivé. "
+         f"Note moyenne : **{moy(notes)}**. En cours : {en_cours}.", ""]
+    L += ["## Par sorte de prévision", "", "| Sorte | Notées | Justes | Note |", "|---|---|---|---|"]
+    for t, nom in (("relatif", "Titres, par rapport à l'ETF (depuis le 5.12.2026)"), ("marche", "ETF larges, dans l'absolu"), ("absolu", "Anciennes, titres dans l'absolu")):
+        g = [n for n in notes if n.get("type", "absolu") == t]
+        if g:
+            L.append(f"| {nom} | {len(g)} | {sum(n['juste'] for n in g)} | {moy(g)} |")
+    L += ["", "## Par statut", "", "| Statut | Notées | Justes | Note | Variation moyenne ensuite |", "|---|---|---|---|---|"]
+    for dec in ("marche", "non_proposee", "retenue", "reduite", "ecartee", "bloquee"):
+        g = [n for n in notes if n["decision"] == dec]
+        if g:
+            v = (sum(Decimal(n["variation_pct"]) for n in g) / len(g)).quantize(Decimal("0.01"))
+            L.append(f"| {dec} | {len(g)} | {sum(n['juste'] for n in g)} | {moy(g)} | {v} |")
+    L += ["", "## Tes habitudes : scénario annoncé le plus probable, contre scénario arrivé", "", "| Scénario | Annoncé le plus probable | Arrivé |", "|---|---|---|"]
+    for sc in SCENARIOS:
+        L.append(f"| {sc} | {sum(n['plus_probable_annonce'] == sc for n in notes)} | {sum(n['arrive'] == sc for n in notes)} |")
+    L += ["", "Si une ligne montre un écart net (par exemple « neutre » annoncé bien plus souvent qu'il n'arrive), corrige tes probabilités en conséquence.", "",
+          "## Dix dernières prévisions notées", "", "| N° | Titre | Sorte | Variation | Annoncé | Arrivé | Note |", "|---|---|---|---|---|---|---|"]
+    for n in notes[-10:]:
+        L.append(f"| {n['id']} | {n['nom']} | {n.get('type', 'absolu')} | {n['variation_pct']} | {n['plus_probable_annonce']} | {n['arrive']} | {n['brier']} |")
+    if paris:
+        L += ["", "## Paris du Veilleur", ""]
+        for t, nom in (("relatif", "sur des titres, par rapport au marché"), ("marche", "sur le marché"), ("absolu", "anciens, dans l'absolu")):
+            g = [n for n in paris if n.get("type", "absolu") == t]
+            if g:
+                L.append(f"- {nom} : {sum(n['juste'] for n in g)} justes sur {len(g)}")
+    (d / "previsions-bilan.md").write_text("\n".join(L) + "\n")
 
 
 def main(argv=None):

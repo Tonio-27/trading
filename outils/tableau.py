@@ -26,6 +26,15 @@ with open(d / "performance.csv") as h:
                             "mixte_pct": pct(mixte(r["valeur_agents_chf"], r["valeur_reference_chf"])),
                             "agents_chf": float(r["valeur_agents_chf"]), "reference_chf": float(r["valeur_reference_chf"])})
 
+# Comparaison depuis que les agents sont investis (clôture du jour de base, réglable dans equipe/config.json)
+base_jour = config.get("comparaison_depuis")
+base = next((r for r in performance if r["date"] == base_jour), None)
+depuis = {}
+if base:
+    pd = lambda v, b: float((Decimal(str(v)) / Decimal(str(b)) * 100 - 100).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+    a, r = pd(etat["agents"]["valeur_chf"], base["agents_chf"]), pd(etat["reference"]["valeur_chf"], base["reference_chf"])
+    depuis = {"depuis_date": base_jour, "perf_agents_depuis_pct": a, "perf_reference_depuis_pct": r, "ecart_depuis_points": round(a - r, 2)}
+
 total = Decimal(etat["agents"]["valeur_chf"])
 positions = [{"nom": p["nom"], "quantite": p["quantite"], "cours": p["cloture"], "monnaie": p["monnaie"],
               "valeur_chf": float(p["valeur_chf"]),
@@ -68,7 +77,7 @@ resume = [{
     "valeur_mixte_chf": float(mixte(etat["agents"]["valeur_chf"], etat["reference"]["valeur_chf"])),
     "perf_mixte_pct": pct(mixte(etat["agents"]["valeur_chf"], etat["reference"]["valeur_chf"])),
     "part_agents_pct": float(part * 100),
-    "ecart_points": float(etat["ecart_points"]), "objectif_points": 2.0,
+    "ecart_points": float(etat["ecart_points"]), "objectif_points": 2.0, **depuis,
     "liquidites_chf": float(etat["agents"]["liquidites_chf"]), "frais_cumules_chf": float(etat["agents"]["frais_cumules_chf"]),
     "positions": len(etat["agents"]["positions"]), "ordres_en_attente": sum(1 for o in operations if o["statut"] == "en attente"),
     "operations_executees": sum(1 for o in operations if o["statut"] == "exécuté"),

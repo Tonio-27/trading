@@ -68,5 +68,145 @@
   {
     "nom": "Johnson & Johnson",
     "code_us": "JNJ"
+  },
+  {
+    "nom": "Alcon",
+    "isin": "CH0432492467",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Geberit",
+    "isin": "CH0030170408",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Givaudan",
+    "isin": "CH0010645932",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Holcim",
+    "isin": "CH0012214059",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Kühne+Nagel",
+    "isin": "CH0025238863",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Logitech",
+    "isin": "CH0025751329",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Lonza",
+    "isin": "CH0013841017",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Partners Group",
+    "isin": "CH0024608827",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Richemont",
+    "isin": "CH0210483332",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Sandoz",
+    "isin": "CH1243598427",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "SGS",
+    "isin": "CH1256740924",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Sika",
+    "isin": "CH0418792922",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Sonova",
+    "isin": "CH0012549785",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Swiss Life",
+    "isin": "CH0014852781",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Swiss Re",
+    "isin": "CH0126881561",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Swisscom",
+    "isin": "CH0008742519",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Schindler (bon de participation)",
+    "isin": "CH0024638196",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Galderma",
+    "isin": "CH1335392721",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "Amrize",
+    "isin": "CH1430134226",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "ETF actions suisses (SPI)",
+    "isin": "CH0237935652",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "ETF MSCI Europe",
+    "isin": "IE00B4K48X80",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "ETF marchés émergents",
+    "isin": "IE00BTJRMP35",
+    "monnaie": "CHF"
+  },
+  {
+    "nom": "ETF Nasdaq 100",
+    "isin": "IE00B53SZB19",
+    "monnaie": "USD"
+  },
+  {
+    "nom": "ETF technologie américaine (S&P 500)",
+    "isin": "IE00B3WJKG14",
+    "monnaie": "USD"
+  },
+  {
+    "nom": "ETF santé américaine (S&P 500)",
+    "isin": "IE00B43HR379",
+    "monnaie": "USD"
+  },
+  {
+    "nom": "ETF finance américaine (S&P 500)",
+    "isin": "IE00B4JNQZ49",
+    "monnaie": "USD"
+  },
+  {
+    "nom": "ETF énergie américaine (S&P 500)",
+    "isin": "IE00B42NKQ00",
+    "monnaie": "USD"
+  },
+  {
+    "nom": "ETF santé européenne (STOXX 600)",
+    "isin": "DE000A0Q4R36",
+    "monnaie": "EUR"
   }
 ]

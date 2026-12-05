@@ -3,7 +3,7 @@
 Une au maximum par mois, numérotée, datée, valable pour l'avenir seulement. Elle est jugée le mois suivant.
 
 ## C-01 — 4.12.2026 — Prévisions sur un titre exprimées par rapport à l'ETF de référence
-- **Statut** : proposée, en attente de décision d'Antoine. Elle demande une modification de `outils/previsions.py` : le Contrôleur ne l'applique pas lui-même.
+- **Statut** : **appliquée le 5.12.2026** sur décision d'Antoine (D-68). Les prévisions déjà enregistrées gardent leur ancienne mesure ; seules les nouvelles sont relatives.
 - **Constat chiffré** (audit de novembre, `essai/audits/2026-11.md`) : 16 prévisions notées, note moyenne 0.66 contre 0.67 pour le hasard. Les prévisions sur un titre sont jugées dans l'absolu : pendant la semaine de rebond général, elles mesuraient surtout le marché, pas le jugement de l'analyste sur le titre.
 - **Correction** : toute prévision sur un titre seul (hors ETF larges) se dit et se note par rapport à l'ETF de référence (« fera X points de mieux ou de moins bien que l'ETF »). La prévision « marche » reste absolue.
 - **Effet attendu** : une note qui mesure la seule chose utile à l'objectif, la capacité à choisir des titres qui battent l'ETF.
