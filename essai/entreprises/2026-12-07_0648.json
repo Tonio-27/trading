@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-12-07T06:48:18Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-07 01:33",
+     "source": "Yahoo",
+     "titre": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+     "resume": "Two of these funds own none of the S&P 500's 10 biggest stocks."
+    },
+    {
+     "date": "2026-12-07 01:17",
+     "source": "Yahoo",
+     "titre": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
+     "resume": "Bill Ackman says Warren Buffett's stance on technology stocks taught him some bad lessons and cost him a couple hundred basis points of return. Here is what the same habit has cost a 67-year-old with a $500,000 IRA since 2015, what it has spared him this fall, and three checks for your own account."
+    },
+    {
+     "date": "2026-12-07 00:56",
+     "source": "Yahoo",
+     "titre": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+     "resume": "Investing.com-- Bitcoin rose early-Monday, recovering some ground after heightened fears of an AI-led undermining of cryptographic security pushed the coin to a near three-year low."
+    },
+    {
+     "date": "2026-12-06 20:05",
+     "source": "SeekingAlpha",
+     "titre": "FFA: ~8% Distribution Yield After Payout Hike And Deeply Discounted",
+     "resume": "FFA looks attractively priced at a deep discount, well below its longer-term average, though further widening remains a risk."
+    },
+    {
+     "date": "2026-12-06 19:18",
+     "source": "Yahoo",
+     "titre": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+     "resume": "Apple's ecosystem and ASML's chipmaking machines make very different bets on the chip economy, and valuation may settle which fits your 2027 portfolio."
+    },
+    {
+     "date": "2026-12-06 16:36",
+     "source": "Yahoo",
+     "titre": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
+     "resume": "Key TakeawaysMicrosoft fell on Friday amid a broader tech sell-off and a report that OpenAI’s revenue is running behind its internal target, and it now trades at 21. 7x next-12-months earnings against Apple’s 36."
+    },
+    {
+     "date": "2026-12-06 16:35",
+     "source": "Yahoo",
+     "titre": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF.",
+     "resume": "A split in how FTSE Russell classifies Apple explains why one low-cost Vanguard growth fund still favors Nvidia."
+    },
+    {
+     "date": "2026-12-06 15:09",
+     "source": "Yahoo",
+     "titre": "Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch",
+     "resume": "Apple (NasdaqGS:AAPL) is dealing with repair part shortages and early display cracking on the new iPhone Duo foldable, about six weeks after launch. Authorised service providers report constrained supplies of replacement foldable displays and hinges, extending repair wait times for affected iPhone D"
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-07 05:43",
+     "source": "Yahoo",
+     "titre": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
+     "resume": "The Microsoft chief said AI companies should deploy and review AI systems based on real-world outcomes and route day-to-day tasks to lower-capacity models."
+    },
+    {
+     "date": "2026-12-07 04:23",
+     "source": "Yahoo",
+     "titre": "Microsoft Just Had Its Worst Week Since 2020. A 68-Year-Old’s 2,200 Shares Fell Below $1 Million on Friday, and the Last Four Falls This Deep All Got Worse Before They Ended",
+     "resume": "Microsoft fell 8.7% in a week and a 68-year-old's 2,200 shares closed below $1 million. What the last four falls this deep did next."
+    },
+    {
+     "date": "2026-12-07 01:33",
+     "source": "Yahoo",
+     "titre": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+     "resume": "Two of these funds own none of the S&P 500's 10 biggest stocks."
+    },
+    {
+     "date": "2026-12-07 01:17",
+     "source": "Yahoo",
+     "titre": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
+     "resume": "Bill Ackman says Warren Buffett's stance on technology stocks taught him some bad lessons and cost him a couple hundred basis points of return. Here is what the same habit has cost a 67-year-old with a $500,000 IRA since 2015, what it has spared him this fall, and three checks for your own account."
+    },
+    {
+     "date": "2026-12-06 23:15",
+     "source": "Yahoo",
+     "titre": "Microsoft And 2 Top Undervalued Stocks To Watch",
+     "resume": "With the Federal Reserve expected to lift interest rates again to tackle stubborn inflation, investors are being paid to care about cash flows. Expensive borrowing and higher discount rates can put pressure on richly priced stories, while companies that generate solid cash today yet trade below intr"
+    },
+    {
+     "date": "2026-12-06 22:30",
+     "source": "Yahoo",
+     "titre": "With Warren Buffett Gone, Berkshire Braces for Activists Who Could Target Its $357 Billion Cash Pile",
+     "resume": "Quick Read Warren Buffett spent decades keeping activist investors at arm’s length at Berkshire Hathaway. Now CEO Greg Abel faces growing pressure to prove he can preserve the company’s strategy and culture without Buffett’s influence. Berkshire’s $357 billion cash reserve,..."
+    },
+    {
+     "date": "2026-12-06 21:05",
+     "source": "Yahoo",
+     "titre": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+     "resume": "Key TakeawaysElon Musk said on Nov. 6 that Anthropic’s founders left OpenAI because they didn’t trust Sam Altman, and Anthropic CEO Dario Amodei has said much the same himself."
+    },
+    {
+     "date": "2026-12-06 20:05",
+     "source": "SeekingAlpha",
+     "titre": "FFA: ~8% Distribution Yield After Payout Hike And Deeply Discounted",
+     "resume": "FFA looks attractively priced at a deep discount, well below its longer-term average, though further widening remains a risk."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-07 05:34",
+     "source": "Yahoo",
+     "titre": "AI chip pullback risks: the stocks most exposed to further downside",
+     "resume": "Investing.com -- Artificial intelligence stocks faced a major reckoning in October and November, as a widening scandal at Nvidia, fears of more U.S. regulatory scrutiny, and concerns over rising interest rates battered the sector."
+    },
+    {
+     "date": "2026-12-07 05:17",
+     "source": "Yahoo",
+     "titre": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+     "resume": "Regulators are circling Nvidia’s China business, FBI agents are asking hard questions, and Washington is rethinking how far high end AI chips should travel. This kind of scrutiny can reshuffle where AI and data center spending goes next, creating both openings and traps for investors who move too sl"
+    },
+    {
+     "date": "2026-12-07 05:15",
+     "source": "Yahoo",
+     "titre": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+     "resume": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand."
+    },
+    {
+     "date": "2026-12-07 05:02",
+     "source": "Yahoo",
+     "titre": "Asian shares trade mixed as caution sets in over AI-related shares",
+     "resume": "TOKYO (AP) — Asian shares traded mixed on Monday as investors remained cautious over recent market turmoil for artificial intelligence -related shares. futures were little changed after American markets began 23-hour-a-day trading late Sunday."
+    },
+    {
+     "date": "2026-12-07 04:56",
+     "source": "Yahoo",
+     "titre": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
+     "resume": "The chip designer's best and worst months after its year-end report both were in the past two years."
+    },
+    {
+     "date": "2026-12-07 04:50",
+     "source": "Yahoo",
+     "titre": "Trump demands giant Fed rate cuts as Warsh faces another hike",
+     "resume": "The president renewed his attack on the Federal Reserve days before Wall Street expects another rate increase."
+    },
+    {
+     "date": "2026-12-07 04:07",
+     "source": "Yahoo",
+     "titre": "Investors hope Broadcom earnings can right markets",
+     "resume": "Investors have been freaked by recent market tumult and want some reassurance."
+    },
+    {
+     "date": "2026-12-07 03:55",
+     "source": "Yahoo",
+     "titre": "Asia stocks subdued as AI concerns, Fed rate outlook weigh",
+     "resume": "Investing.com-- Asian stock markets were subdued on Monday, as investors remained cautious following a technology-led selloff on Wall Street, while expectations of further monetary tightening by the Federal Reserve added to uncertainty."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-07 03:12",
+     "source": "Yahoo",
+     "titre": "Alnylam Pharmaceuticals Weighs AMVUTTRA Pricing Options as 340B Changes Loom",
+     "resume": "Alnylam Pharmaceuticals (NASDAQ:ALNY) is evaluating ways to protect access to its AMVUTTRA treatment as a change to the 340B drug discount program alters reimbursement for some health care providers, executives said at Citi’s 2026 Global Healthcare Conference. The company plans to provide 2027 guid"
+    },
+    {
+     "date": "2026-12-07 02:06",
+     "source": "Yahoo",
+     "titre": "JPMorgan backs five European business services stocks for 2027",
+     "resume": "Investing.com -- JPMorgan highlighted five European business services stocks as preferred investments for 2027, favouring companies with scope for margin improvement and opportunities to accelerate earnings through acquisitions and shareholder returns."
+    },
+    {
+     "date": "2026-12-06 19:07",
+     "source": "Yahoo",
+     "titre": "ArcelorMittal (ENXTAM:MT) Stock Sees Modest Fair Value Lift After Q3 Analyst Revisions",
+     "resume": "ArcelorMittal is back in focus as analysts refresh their price targets, with fair value moving from €69.59 to €71.05 and published targets clustering between €69 and €80. These changes sit alongside commentary that Q3 was \"not as bad as the buyside had feared\" and that firms such as JPMorgan and Bof"
+    },
+    {
+     "date": "2026-12-06 07:00",
+     "source": "Benzinga",
+     "titre": "Warren Buffett's Death, Skilled Worker Shortage and More: This Week in Economics",
+     "resume": "Buffett&#39;s death, AI funding concerns, economic growth and Social Security borrowing debates dominated this week&#39;s major market developments."
+    },
+    {
+     "date": "2026-12-06 02:49",
+     "source": "Benzinga",
+     "titre": "SpaceX's Gwynne Shotwell Says Skilled Workers Earn More Than Engineers as Jamie Dimon Warns of Labor Shortage",
+     "resume": "Dimon warns skilled-worker shortages and retirements threaten U.S. defense and industrial projects, raising costs and delaying factories."
+    },
+    {
+     "date": "2026-12-05 18:47",
+     "source": "Yahoo",
+     "titre": "Jobs report shakes up 2027 Fed rate bets",
+     "resume": "But Wall Street sees little reason to walk away from December’s expected rate hike as inflation remains stubborn."
+    },
+    {
+     "date": "2026-12-05 17:25",
+     "source": "Benzinga",
+     "titre": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers",
+     "resume": "Bank of America ( the second-largest bank in the US, has lagged its top peers in recent years, and some investors now believe CEO Brian Moynihan should go."
+    },
+    {
+     "date": "2026-12-05 12:35",
+     "source": "Yahoo",
+     "titre": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+     "resume": "The memory boom isn't anywhere close to over as AI data center demand surges."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-06 17:00",
+     "source": "Yahoo",
+     "titre": "4 Healthcare Dividend Stocks for the Week Ahead",
+     "resume": "One insurer is sliding after a Wall Street downgrade, while a drugmaker faces the slow fade of its biggest franchise. Four healthcare payers each have a payout date circled on the calendar, and only some have the cash flow to back it up."
+    },
+    {
+     "date": "2026-12-06 15:39",
+     "source": "Yahoo",
+     "titre": "$5,000 a Month in Dividends: What It Takes if You Start at 40, at 50, or at 60",
+     "resume": "A $5,000 monthly dividend check sounds out of reach if you're starting late. The monthly savings gap between age 40 and age 60 is startling, and one lever might narrow it, though it costs you something later."
+    },
+    {
+     "date": "2026-12-06 15:20",
+     "source": "Yahoo",
+     "titre": "The Best 3 Healthcare Stocks to Buy for 2027",
+     "resume": "Together, they offer excellent growth potential, stability, and income."
+    },
+    {
+     "date": "2026-12-06 14:17",
+     "source": "Yahoo",
+     "titre": "10-Year TIPS Now Yield 2.95% Above Inflation, Raising the Bar for Dividend Growth Stocks",
+     "resume": "Inflation is outrunning even a 60-year dividend raiser, and a government-backed rate promises to keep pace. Before you pick one for income, see how safety, taxes, and phantom income can quietly decide which payout actually wins."
+    },
+    {
+     "date": "2026-12-06 10:30",
+     "source": "SeekingAlpha",
+     "titre": "Tyra Biosciences: Maintaining 'Hold' On Registrational Strategy Change For Dabogratinib",
+     "resume": "Tyra Biosciences' dabogratinib strategy: 60 mg achieved 75% complete response in eight patients, supporting a 2027 study amid J&J competition."
+    },
+    {
+     "date": "2026-12-06 10:06",
+     "source": "Yahoo",
+     "titre": "3 US Defensive Stocks With Strong Balance Sheets for Higher Rates",
+     "resume": "The Fed is preparing to lift rates again, inflation sits well above target and cash suddenly feels less sleepy than it did a few years ago. That mix can punish fragile businesses and reward those with stronger balance sheets and steadier cash flows, so sitting on the sidelines carries its own risk. "
+    },
+    {
+     "date": "2026-12-05 16:04",
+     "source": "Yahoo",
+     "titre": "AbbVie Is Up 143% in Five Years. Can It Keep Delivering for Income Investors?",
+     "resume": "Humira's collapse once threatened to sink AbbVie, yet two successors now carry the load while a dividend keeps climbing. A GAAP P/E above 120 and a few drug-pricing threats complicate the story, so is the payoff still ahead?"
+    },
+    {
+     "date": "2026-12-05 15:30",
+     "source": "Yahoo",
+     "titre": "Robotic Surgery Market to Reach USD 63.73 Billion by 2035 as OTTAVA Lands Its First U.S. Hospital and Hugo Wins General Surgery Clearance",
+     "resume": "Market expands from USD 16.07 Bn in 2026 at a 16.54% CAGR; North America leads, Asia Pacific grows fastest, and a new class of soft-tissue challengers is now moving from approval to installationOttawa, Dec. 05, 2026 (GLOBE NEWSWIRE) -- Robotic surgery stopped being a one-vendor category in November "
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
