@@ -2,28 +2,28 @@
 
 Note de Brier : 0 = parfait, 0.67 = hasard (un tiers partout), 2 = certitude fausse. Plus la note est basse, mieux c'est.
 
-- Prévisions notées : 16, dont 6 où le scénario annoncé le plus probable est arrivé. Note moyenne : **0.66**. En cours : 25.
+- Prévisions notées : 22, dont 10 où le scénario annoncé le plus probable est arrivé. Note moyenne : **0.65**. En cours : 24.
 
 ## Par sorte de prévision
 
 | Sorte | Notées | Justes | Note |
 |---|---|---|---|
-| Anciennes, titres dans l'absolu | 16 | 6 | 0.66 |
+| Anciennes, titres dans l'absolu | 22 | 10 | 0.65 |
 
 ## Par statut
 
 | Statut | Notées | Justes | Note | Variation moyenne ensuite |
 |---|---|---|---|---|
-| marche | 3 | 2 | 0.59 | 3.05 |
-| non_proposee | 13 | 4 | 0.67 | 4.17 |
+| marche | 4 | 3 | 0.56 | 2.11 |
+| non_proposee | 18 | 7 | 0.67 | 2.67 |
 
 ## Tes habitudes : scénario annoncé le plus probable, contre scénario arrivé
 
 | Scénario | Annoncé le plus probable | Arrivé |
 |---|---|---|
-| favorable | 4 | 11 |
-| neutre | 10 | 4 |
-| defavorable | 2 | 1 |
+| favorable | 4 | 13 |
+| neutre | 15 | 7 |
+| defavorable | 3 | 2 |
 
 Si une ligne montre un écart net (par exemple « neutre » annoncé bien plus souvent qu'il n'arrive), corrige tes probabilités en conséquence.
 
@@ -31,19 +31,19 @@ Si une ligne montre un écart net (par exemple « neutre » annoncé bien plus s
 
 | N° | Titre | Sorte | Variation | Annoncé | Arrivé | Note |
 |---|---|---|---|---|---|---|
-| P-0009 | ETF MSCI World (référence) | absolu | 2.50 | neutre | favorable | 0.7688 |
-| P-0010 | ETF S&P 500 | absolu | 2.30 | neutre | favorable | 0.7550 |
-| P-0011 | ETF or (ZKB Gold) | absolu | 7.20 | neutre | favorable | 0.5928 |
-| P-0013 | ABB | absolu | 9.72 | neutre | favorable | 0.8018 |
-| P-0014 | ETF MSCI World (référence) | absolu | 0.98 | neutre | neutre | 0.5288 |
-| P-0015 | ETF S&P 500 | absolu | 0.61 | favorable | neutre | 0.5600 |
 | P-0016 | Nvidia | absolu | -7.86 | defavorable | defavorable | 0.6338 |
 | P-0017 | ETF or (ZKB Gold) | absolu | 5.18 | neutre | favorable | 0.8858 |
 | P-0018 | Novartis | absolu | 3.74 | neutre | favorable | 0.9638 |
 | P-0019 | Roche (action au porteur) | absolu | 2.08 | neutre | neutre | 0.2648 |
+| P-0020 | ETF MSCI World (référence) | absolu | -0.69 | neutre | neutre | 0.4650 |
+| P-0021 | ETF S&P 500 | absolu | -1.58 | neutre | neutre | 0.4958 |
+| P-0022 | Nvidia | absolu | -14.28 | defavorable | defavorable | 0.6338 |
+| P-0023 | Johnson & Johnson | absolu | -1.13 | neutre | neutre | 0.3050 |
+| P-0024 | Novartis | absolu | 6.20 | neutre | favorable | 0.9638 |
+| P-0025 | ETF or (ZKB Gold) | absolu | 4.64 | neutre | favorable | 0.9704 |
 
 ## Paris du Veilleur
 
-- sur des titres, par rapport au marché : 3 justes sur 4
-- sur le marché : 2 justes sur 2
+- sur des titres, par rapport au marché : 3 justes sur 5
+- sur le marché : 4 justes sur 4
 - anciens, dans l'absolu : 7 justes sur 7

@@ -1,43 +1,43 @@
 {
-  "date_cours": "2026-12-04",
-  "releve": "2026-12-07_0646.json",
-  "releve_utc": "2026-12-07T06:46:59Z",
+  "date_cours": "2026-12-07",
+  "releve": "2026-12-07_2140.json",
+  "releve_utc": "2026-12-07T21:40:49Z",
   "ordres_en_attente": 0,
   "agents": {
-    "valeur_chf": "10163.68",
+    "valeur_chf": "10018.87",
     "liquidites_chf": "84.49",
     "frais_cumules_chf": "6.68",
-    "performance_pct": "1.64",
+    "performance_pct": "0.19",
     "positions": [
       {
         "titre": "IE00B4L5Y983",
         "nom": "ETF MSCI World (SWDA)",
         "quantite": 84,
-        "cloture": 140.52,
+        "cloture": 138.78,
         "monnaie": "USD",
-        "date_cours": "20261204",
-        "valeur_chf": "10079.19",
+        "date_cours": "20261207",
+        "valeur_chf": "9934.38",
         "prix_douteux": false
       }
     ]
   },
   "reference": {
-    "valeur_chf": "10547.72",
+    "valeur_chf": "10397.73",
     "liquidites_chf": "108.56",
     "frais_cumules_chf": "6.68",
-    "performance_pct": "5.48",
+    "performance_pct": "3.98",
     "positions": [
       {
         "titre": "IE00B4L5Y983",
         "nom": "ETF MSCI World (SWDA)",
         "quantite": 87,
-        "cloture": 140.52,
+        "cloture": 138.78,
         "monnaie": "USD",
-        "date_cours": "20261204",
-        "valeur_chf": "10439.16",
+        "date_cours": "20261207",
+        "valeur_chf": "10289.17",
         "prix_douteux": false
       }
     ]
   },
-  "ecart_points": "-3.84"
+  "ecart_points": "-3.79"
 }
