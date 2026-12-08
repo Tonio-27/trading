@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-12-08T06:47:17Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-08 05:01",
+     "source": "Yahoo",
+     "titre": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+     "resume": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why."
+    },
+    {
+     "date": "2026-12-08 05:01",
+     "source": "Yahoo",
+     "titre": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+     "resume": "Silicon Labs (NASDAQ: SLAB), the leading innovator in low-power wireless connectivity, today launched their Find Ecosystem solutions, a comprehensive development platform and suite of products that enable device makers to build secure, low-power products for today's leading location services ecosyst"
+    },
+    {
+     "date": "2026-12-08 03:34",
+     "source": "Yahoo",
+     "titre": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
+     "resume": "Eisman won’t sell his “very expensive” Apple shares because taxes could take 30% to 35% of his gains."
+    },
+    {
+     "date": "2026-12-08 02:33",
+     "source": "Yahoo",
+     "titre": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+     "resume": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\""
+    },
+    {
+     "date": "2026-12-07 21:24",
+     "source": "Yahoo",
+     "titre": "Apple Stock Is Expensive. Don’t Sell It.",
+     "resume": "Apple stock is trading at 36 times earnings expected over the next 12 months. Does that mean it should be treated like a consumer staple?"
+    },
+    {
+     "date": "2026-12-07 20:38",
+     "source": "Yahoo",
+     "titre": "iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets",
+     "resume": "Class lawyers estimated last month that claimants will likely get at least $61 per iPhone if filings don’t jump sharply, but no checks will go out before 2027."
+    },
+    {
+     "date": "2026-12-07 20:19",
+     "source": "Yahoo",
+     "titre": "Brave Sues Google Over Alleged Antitrust Violations",
+     "resume": "\"Google's monopolistic conduct impeded Brave's ability to scale its general search services and expand,\" Brave alleges."
+    },
+    {
+     "date": "2026-12-07 20:05",
+     "source": "Yahoo",
+     "titre": "Remembering Warren Buffett: 2 of the Oracle of Omaha’s Greatest Stock Picks",
+     "resume": "Buffett's investments in Apple and Coca-Cola offer valuable lessons about customer loyalty, dividend growth, and the rewards of long-term investing."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-08 05:01",
+     "source": "Yahoo",
+     "titre": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+     "resume": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why."
+    },
+    {
+     "date": "2026-12-08 03:03",
+     "source": "Yahoo",
+     "titre": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+     "resume": "Bloomberg Intelligence trimmed spending forecasts for Microsoft and Amazon, too. What leaves CoreWeave far more exposed has little to do with demand."
+    },
+    {
+     "date": "2026-12-08 02:33",
+     "source": "Yahoo",
+     "titre": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+     "resume": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\""
+    },
+    {
+     "date": "2026-12-08 01:11",
+     "source": "Yahoo",
+     "titre": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+     "resume": "Recent reporting highlights investor concern that OpenAI's slower revenue growth and large share of Microsoft's commercial backlog could weigh on Azure demand and future AI-related economics. The key operational issue for Microsoft is concentration risk, since OpenAI reportedly represents about 45% "
+    },
+    {
+     "date": "2026-12-08 00:17",
+     "source": "Yahoo",
+     "titre": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
+     "resume": "Tesla called off merger talks with SpaceX."
+    },
+    {
+     "date": "2026-12-07 23:50",
+     "source": "SeekingAlpha",
+     "titre": "Microsoft: The Market Is Dumping An OpenAI Proxy That No Longer Exists",
+     "resume": "The bull case for Microsoft: Azure grew 48% despite delayed capacity, Foundry revenue more than tripled, and its valuation uses 25x fiscal 2028 consensus."
+    },
+    {
+     "date": "2026-12-07 23:35",
+     "source": "Yahoo",
+     "titre": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+     "resume": "Key TakeawaysBloomberg Intelligence now expects neoclouds such as CoreWeave and Nebius to spend $515 billion less through 2030 than it forecast before. That’s bad news for Nvidia, since analysts expect its revenue to reach $727 billion in fiscal 2028."
+    },
+    {
+     "date": "2026-12-07 22:41",
+     "source": "Yahoo",
+     "titre": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
+     "resume": "Accenture serves about 75% of the Fortune Global 100, while Microsoft turned roughly 41.2% of its sales into net income. These stocks are two very different ways to profit from AI spending."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-08 05:26",
+     "source": "Yahoo",
+     "titre": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
+     "resume": "Nvidia sought more time for its quarterly filings last week, citing material weaknesses in its internal control over financial reporting."
+    },
+    {
+     "date": "2026-12-08 05:10",
+     "source": "Yahoo",
+     "titre": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+     "resume": "HONG KONG (AP) — Asian shares were mostly higher Tuesday after stocks fell on Wall Street as Nvidia and other artificial intelligence stocks dragged benchmarks lower. futures climbed and oil prices fell."
+    },
+    {
+     "date": "2026-12-08 05:04",
+     "source": "Yahoo",
+     "titre": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+     "resume": "AMD stock faces China questions, but analysts say its export control risk looks far narrower than Nvidia's."
+    },
+    {
+     "date": "2026-12-08 04:51",
+     "source": "Yahoo",
+     "titre": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
+     "resume": "An investor in Nvidia Corp. (NASDAQ:NVDA) has sued the chipmaker’s board over its decision to reinstate CEO Jensen Huang, questioning a $290 billion stock repurchase authorization amid allegations that the executive concealed his affair with a former technology executive. Shareholder Challenges Huan"
+    },
+    {
+     "date": "2026-12-08 04:35",
+     "source": "Yahoo",
+     "titre": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+     "resume": "ARK Invest bought 18,358 AMD shares worth over $7.8 million."
+    },
+    {
+     "date": "2026-12-08 04:35",
+     "source": "Yahoo",
+     "titre": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
+     "resume": "Nvidia's anticipated 10-Q filing on Dec. 9 could either reignite the AI trade or send semiconductor stocks tumbling."
+    },
+    {
+     "date": "2026-12-08 03:59",
+     "source": "Yahoo",
+     "titre": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+     "resume": "On Monday, the technology trade on Wall Street took a sharp hit amid the ongoing Nvidia scandal and the end of potential merger talks between Tesla and SpaceX."
+    },
+    {
+     "date": "2026-12-08 03:38",
+     "source": "Yahoo",
+     "titre": "Asia stocks rise cautiously as AI jitters persist; RBA holds rates",
+     "resume": "Investing.com-- Asian stock markets rose modestly on Tuesday amid persistent concerns about artificial intelligence-related investments, while investors assessed the Reserve Bank of Australia’s decision to hold interest rates unchanged."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-07 23:40",
+     "source": "Yahoo",
+     "titre": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
+     "resume": "JPMorgan's Kinexys ranks 21st of 21 tokenization platforms on the BeInCrypto Live Index, while US startups Securitize and Superstate lead. Here's why."
+    },
+    {
+     "date": "2026-12-07 23:27",
+     "source": "Yahoo",
+     "titre": "Why GE Vernova Stock Got Mashed on Monday",
+     "resume": "Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop."
+    },
+    {
+     "date": "2026-12-07 23:09",
+     "source": "Fintel",
+     "titre": "JPMorgan Chase & Co. Elects Paul Ryan to its Board of Directors",
+     "resume": ""
+    },
+    {
+     "date": "2026-12-07 21:23",
+     "source": "Yahoo",
+     "titre": "JPMorganChase Elects Paul Ryan to its Board of Directors",
+     "resume": "NEW YORK, December 07, 2026--JPMorganChase (NYSE: JPM) announced today that Paul Ryan, 56, former Speaker of the U.S. House of Representatives, has been elected as a director of the company, effective immediately."
+    },
+    {
+     "date": "2026-12-07 20:25",
+     "source": "Yahoo",
+     "titre": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
+     "resume": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture."
+    },
+    {
+     "date": "2026-12-07 20:16",
+     "source": "Yahoo",
+     "titre": "JPMorgan Announces Cash Distributions for the JPMorgan ETFs",
+     "resume": "TORONTO, Dec. 07, 2026 (GLOBE NEWSWIRE) -- J. P. Morgan Asset Management (JPMAM)* today announced the final November 2026 cash distributions for the below listed JPMorgan ETFs. The JPMorgan ETFs trade on the Toronto Stock Exchange (TSX). Unitholders of record on December 14, 2026 will receive cash d"
+    },
+    {
+     "date": "2026-12-07 19:05",
+     "source": "Yahoo",
+     "titre": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders",
+     "resume": "JPMorgan downgrades GE Vernova to Neutral, cuts its target to $950, and warns AI capex leaders are signaling a spending peak."
+    },
+    {
+     "date": "2026-12-07 17:40",
+     "source": "Yahoo",
+     "titre": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
+     "resume": "JPMorgan Chase (JPM) is discussing direct integrations that would let AI agents use customers' Chase"
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-07 22:00",
+     "source": "Yahoo",
+     "titre": "Georgiamune Announces $95 Million Series B Financing to Advance First-in-Class Immunotherapies",
+     "resume": "GAITHERSBURG, Md., December 07, 2026--Georgiamune announces $95 million Series B financing to advance first-in-class immunotherapies"
+    },
+    {
+     "date": "2026-12-07 20:01",
+     "source": "Yahoo",
+     "titre": "Billionaire Prem Watsa’s Fairfax Made Equinox Gold Its Largest Holding at 24.5%, While Orla Mining and Johnson & Johnson Dropped Out",
+     "resume": "A major position vanished from Prem Watsa's latest 13F, yet Fairfax never actually sold it. One merger rewrote the portfolio, and what replaced it leaves investors betting heavily on gold prices and flawless project execution."
+    },
+    {
+     "date": "2026-12-07 17:10",
+     "source": "Yahoo",
+     "titre": "Why Is Johnson & Johnson (JNJ) Putting OTTAVA Into Its First U.S. Hospital?",
+     "resume": "Johnson & Johnson (NYSE: JNJ) selected Memorial Hermann Texas Medical Center as the first U.S. site for its OTTAVA Robotic Surgical System. The hospital installation follows OTTAVA's recent De Novo FDA authorization, moving the platform from regulatory clearance toward clinical deployment. The agree"
+    },
+    {
+     "date": "2026-12-07 15:47",
+     "source": "Yahoo",
+     "titre": "I Bonds Now Pay 5.51%, Raising the Bar for 6 Popular Dividend Stocks",
+     "resume": "A government-backed bond now out-yields most blue-chip dividend payers retirees rely on, but a dividend can grow while a bond rate resets. Which of these six stocks still earns its place once safety and taxes enter the math?"
+    },
+    {
+     "date": "2026-12-07 14:52",
+     "source": "Yahoo",
+     "titre": "Phase 3 Blood Cancer Data Take Center Stage as ASH 2026 Opens Saturday in New Orleans",
+     "resume": "Biotech Today News Commentary - The 68th American Society of Hematology (ASH) Annual Meeting and Exposition runs December 12 to 15 at the Ernest N. Morial Convention Center in New Orleans, and the countdown starts this morning: late-breaking abstracts are scheduled to post online at 9:00 a.m. EST to"
+    },
+    {
+     "date": "2026-12-07 13:37",
+     "source": "Yahoo",
+     "titre": "Stocks That You Can Keep on Your Radar as Cancer Care Evolves",
+     "resume": "Rising cancer incidence and advances in oncology are creating growth opportunities as NVS, IOVA and RXRX pursue diverse treatment strategies."
+    },
+    {
+     "date": "2026-12-07 13:18",
+     "source": "Yahoo",
+     "titre": "Can J&J's Neuroscience Unit Become a Key Long-Term Growth Driver?",
+     "resume": "JNJ's neuroscience business gains momentum as rising Spravato and Caplyta sales and a promising pipeline strengthen its long-term growth prospects."
+    },
+    {
+     "date": "2026-12-07 10:19",
+     "source": "Yahoo",
+     "titre": "J&J launches Monarch robotic surgery platform for urology in US",
+     "resume": "Physicians have performed the first commercial cases using the platform, which J&J designed to improve kidney stone procedures."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
