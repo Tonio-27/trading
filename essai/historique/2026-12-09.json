@@ -1,0 +1,1469 @@
+{
+ "releve_utc": "2026-12-09T06:47:43Z",
+ "annees": 10,
+ "titres": [
+  {
+   "nom": "Nestlé",
+   "id": "CH0038863350",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 87.6,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.2,
+    "1 mois": 2.0,
+    "3 mois": 9.0,
+    "1 an": 11.8,
+    "3 ans": -11.9,
+    "5 ans": -29.2,
+    "10 ans": 28.5
+   },
+   "plus_haut_1_an": 88.34,
+   "plus_bas_1_an": 71.85,
+   "ecart_au_plus_haut_1_an_pct": -0.8,
+   "ecart_au_plus_bas_1_an_pct": 21.9,
+   "ecart_au_plus_haut_10_ans_pct": -32.4,
+   "variation_quotidienne_habituelle_pct": 1.36,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -45.2,
+    "du": "01.2022",
+    "au": "09.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -45.2,
+    "du": "01.2022",
+    "au": "09.2025"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Zurich Assurances",
+   "id": "CH0011075394",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 670.2,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 2.0,
+    "1 mois": 6.3,
+    "3 mois": 13.4,
+    "1 an": 16.4,
+    "3 ans": 48.7,
+    "5 ans": 70.9,
+    "10 ans": 143.3
+   },
+   "plus_haut_1_an": 670.2,
+   "plus_bas_1_an": 529.6,
+   "ecart_au_plus_haut_1_an_pct": 0.0,
+   "ecart_au_plus_bas_1_an_pct": 26.5,
+   "ecart_au_plus_haut_10_ans_pct": 0.0,
+   "variation_quotidienne_habituelle_pct": 1.13,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -15.5,
+    "du": "04.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -39.3,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Roche (action au porteur)",
+   "id": "CH0012032113",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 420.8,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.8,
+    "1 mois": 5.2,
+    "3 mois": 17.8,
+    "1 an": 28.4,
+    "3 ans": 54.7,
+    "5 ans": 4.0,
+    "10 ans": 86.9
+   },
+   "plus_haut_1_an": 421.4,
+   "plus_bas_1_an": 309.6,
+   "ecart_au_plus_haut_1_an_pct": -0.1,
+   "ecart_au_plus_bas_1_an_pct": 35.9,
+   "ecart_au_plus_haut_10_ans_pct": -2.8,
+   "variation_quotidienne_habituelle_pct": 1.42,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -46.5,
+    "du": "04.2022",
+    "au": "04.2024"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -46.5,
+    "du": "04.2022",
+    "au": "04.2024"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Novartis",
+   "id": "CH0012005267",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 133.56,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 4.9,
+    "1 mois": 0.4,
+    "3 mois": 19.5,
+    "1 an": 25.2,
+    "3 ans": 57.6,
+    "5 ans": 88.3,
+    "10 ans": 131.9
+   },
+   "plus_haut_1_an": 135.76,
+   "plus_bas_1_an": 105.42,
+   "ecart_au_plus_haut_1_an_pct": -1.6,
+   "ecart_au_plus_bas_1_an_pct": 26.7,
+   "ecart_au_plus_haut_10_ans_pct": -1.6,
+   "variation_quotidienne_habituelle_pct": 1.47,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -19.2,
+    "du": "09.2024",
+    "au": "04.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -27.0,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "UBS",
+   "id": "CH0244767585",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 37.66,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -3.2,
+    "1 mois": -4.8,
+    "3 mois": -16.3,
+    "1 an": 13.6,
+    "3 ans": 50.6,
+    "5 ans": 126.3,
+    "10 ans": 116.2
+   },
+   "plus_haut_1_an": 45.0,
+   "plus_bas_1_an": 29.08,
+   "ecart_au_plus_haut_1_an_pct": -16.3,
+   "ecart_au_plus_bas_1_an_pct": 29.5,
+   "ecart_au_plus_haut_10_ans_pct": -16.3,
+   "variation_quotidienne_habituelle_pct": 1.58,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -32.3,
+    "du": "01.2025",
+    "au": "04.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -61.9,
+    "du": "01.2018",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ABB",
+   "id": "CH0012221716",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 69.2,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -0.0,
+    "1 mois": 3.3,
+    "3 mois": -14.5,
+    "1 an": 16.7,
+    "3 ans": 92.4,
+    "5 ans": 113.4,
+    "10 ans": 241.4
+   },
+   "plus_haut_1_an": 88.56,
+   "plus_bas_1_an": 57.3,
+   "ecart_au_plus_haut_1_an_pct": -21.9,
+   "ecart_au_plus_bas_1_an_pct": 20.8,
+   "ecart_au_plus_haut_10_ans_pct": -21.9,
+   "variation_quotidienne_habituelle_pct": 1.97,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -30.2,
+    "du": "01.2022",
+    "au": "06.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -45.0,
+    "du": "01.2018",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF MSCI World (référence)",
+   "id": "IE00B4L5Y983",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 138.68,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -1.7,
+    "1 mois": -2.3,
+    "3 mois": -6.2,
+    "1 an": 7.0,
+    "3 ans": 59.5,
+    "5 ans": 57.4,
+    "10 ans": 217.0
+   },
+   "plus_haut_1_an": 149.28,
+   "plus_bas_1_an": 123.82,
+   "ecart_au_plus_haut_1_an_pct": -7.1,
+   "ecart_au_plus_bas_1_an_pct": 12.0,
+   "ecart_au_plus_haut_10_ans_pct": -7.1,
+   "variation_quotidienne_habituelle_pct": 0.86,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -25.8,
+    "du": "01.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -33.6,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF S&P 500",
+   "id": "IE00B5BMR087",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 779.5,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -2.4,
+    "1 mois": -2.9,
+    "3 mois": -6.0,
+    "1 an": 6.3,
+    "3 ans": 62.1,
+    "5 ans": 63.3,
+    "10 ans": 272.3
+   },
+   "plus_haut_1_an": 845.9,
+   "plus_bas_1_an": 687.5,
+   "ecart_au_plus_haut_1_an_pct": -7.8,
+   "ecart_au_plus_bas_1_an_pct": 13.4,
+   "ecart_au_plus_haut_10_ans_pct": -7.8,
+   "variation_quotidienne_habituelle_pct": 0.86,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -24.4,
+    "du": "12.2021",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -33.9,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF or (ZKB Gold)",
+   "id": "CH0139101593",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 954.8,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 5.8,
+    "1 mois": -3.0,
+    "3 mois": -9.5,
+    "1 an": -4.9,
+    "3 ans": 81.0,
+    "5 ans": 92.4,
+    "10 ans": 160.9
+   },
+   "plus_haut_1_an": 1221.4,
+   "plus_bas_1_an": 849.9,
+   "ecart_au_plus_haut_1_an_pct": -21.8,
+   "ecart_au_plus_bas_1_an_pct": 12.3,
+   "ecart_au_plus_haut_10_ans_pct": -21.8,
+   "variation_quotidienne_habituelle_pct": 1.67,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -30.4,
+    "du": "03.2026",
+    "au": "11.2026"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -30.4,
+    "du": "03.2026",
+    "au": "11.2026"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF Euro Stoxx 50",
+   "id": "IE00B53L3W79",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 241.85,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 0.7,
+    "1 mois": 0.5,
+    "3 mois": -3.3,
+    "1 an": 10.7,
+    "3 ans": 48.4,
+    "5 ans": 68.4,
+    "10 ans": 162.7
+   },
+   "plus_haut_1_an": 255.65,
+   "plus_bas_1_an": 210.45,
+   "ecart_au_plus_haut_1_an_pct": -5.4,
+   "ecart_au_plus_bas_1_an_pct": 14.9,
+   "ecart_au_plus_haut_10_ans_pct": -5.4,
+   "variation_quotidienne_habituelle_pct": 1.06,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -23.5,
+    "du": "01.2022",
+    "au": "09.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -38.5,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Apple",
+   "id": "AAPL",
+   "source": "Twelve Data",
+   "date_cours": "2026-12-08",
+   "cours": 354.049988,
+   "jours_de_bourse": 2560,
+   "variations_pct": {
+    "1 sem.": 0.8,
+    "1 mois": 3.4,
+    "3 mois": 12.0,
+    "1 an": 27.4,
+    "3 ans": 80.9,
+    "5 ans": 102.2,
+    "10 ans": 1175.5
+   },
+   "plus_haut_1_an": 358.54001,
+   "plus_bas_1_an": 246.63,
+   "ecart_au_plus_haut_1_an_pct": -1.3,
+   "ecart_au_plus_bas_1_an_pct": 43.6,
+   "ecart_au_plus_haut_10_ans_pct": -1.3,
+   "variation_quotidienne_habituelle_pct": 1.57,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -33.4,
+    "du": "12.2024",
+    "au": "04.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -38.7,
+    "du": "10.2018",
+    "au": "01.2019"
+   },
+   "historique_depuis": "2016-10-03"
+  },
+  {
+   "nom": "Microsoft",
+   "id": "MSFT",
+   "source": "Twelve Data",
+   "date_cours": "2026-12-08",
+   "cours": 476.88,
+   "jours_de_bourse": 2560,
+   "variations_pct": {
+    "1 sem.": 0.3,
+    "1 mois": -10.1,
+    "3 mois": -3.5,
+    "1 an": -2.9,
+    "3 ans": 27.4,
+    "5 ans": 42.4,
+    "10 ans": 677.1
+   },
+   "plus_haut_1_an": 555.79999,
+   "plus_bas_1_an": 352.82999,
+   "ecart_au_plus_haut_1_an_pct": -14.2,
+   "ecart_au_plus_bas_1_an_pct": 35.2,
+   "ecart_au_plus_haut_10_ans_pct": -14.2,
+   "variation_quotidienne_habituelle_pct": 2.17,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -37.5,
+    "du": "12.2021",
+    "au": "11.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -37.6,
+    "du": "11.2021",
+    "au": "11.2022"
+   },
+   "historique_depuis": "2016-10-03"
+  },
+  {
+   "nom": "Nvidia",
+   "id": "NVDA",
+   "source": "Twelve Data",
+   "date_cours": "2026-12-08",
+   "cours": 129.86,
+   "jours_de_bourse": 2560,
+   "variations_pct": {
+    "1 sem.": -17.1,
+    "1 mois": -30.4,
+    "3 mois": -42.5,
+    "1 an": -30.0,
+    "3 ans": 173.4,
+    "5 ans": 308.0,
+    "10 ans": 5363.8
+   },
+   "plus_haut_1_an": 239.24001,
+   "plus_bas_1_an": 125.53,
+   "ecart_au_plus_haut_1_an_pct": -45.7,
+   "ecart_au_plus_bas_1_an_pct": 3.4,
+   "ecart_au_plus_haut_10_ans_pct": -45.7,
+   "variation_quotidienne_habituelle_pct": 3.35,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -63.7,
+    "du": "12.2021",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -66.4,
+    "du": "11.2021",
+    "au": "10.2022"
+   },
+   "historique_depuis": "2016-10-03"
+  },
+  {
+   "nom": "JPMorgan",
+   "id": "JPM",
+   "source": "Twelve Data",
+   "date_cours": "2026-12-08",
+   "cours": 311.53,
+   "jours_de_bourse": 2560,
+   "variations_pct": {
+    "1 sem.": -3.9,
+    "1 mois": -6.9,
+    "3 mois": -11.9,
+    "1 an": -1.2,
+    "3 ans": 96.5,
+    "5 ans": 93.8,
+    "10 ans": 270.6
+   },
+   "plus_haut_1_an": 365.17999,
+   "plus_bas_1_an": 282.84,
+   "ecart_au_plus_haut_1_an_pct": -14.7,
+   "ecart_au_plus_bas_1_an_pct": 10.1,
+   "ecart_au_plus_haut_10_ans_pct": -14.7,
+   "variation_quotidienne_habituelle_pct": 1.42,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -39.5,
+    "du": "01.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -44.0,
+    "du": "01.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-10-03"
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "id": "JNJ",
+   "source": "Twelve Data",
+   "date_cours": "2026-12-08",
+   "cours": 267.84,
+   "jours_de_bourse": 2560,
+   "variations_pct": {
+    "1 sem.": 0.8,
+    "1 mois": -3.0,
+    "3 mois": -0.5,
+    "1 an": 32.8,
+    "3 ans": 73.4,
+    "5 ans": 63.0,
+    "10 ans": 141.1
+   },
+   "plus_haut_1_an": 285.75,
+   "plus_bas_1_an": 199.96001,
+   "ecart_au_plus_haut_1_an_pct": -6.3,
+   "ecart_au_plus_bas_1_an_pct": 33.9,
+   "ecart_au_plus_haut_10_ans_pct": -6.3,
+   "variation_quotidienne_habituelle_pct": 1.36,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -23.6,
+    "du": "04.2022",
+    "au": "01.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -27.8,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-10-03"
+  },
+  {
+   "nom": "Alcon",
+   "id": "CH0432492467",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 64.0,
+   "jours_de_bourse": 1929,
+   "variations_pct": {
+    "1 sem.": -0.1,
+    "1 mois": 4.4,
+    "3 mois": 14.7,
+    "1 an": -0.4,
+    "3 ans": 1.4,
+    "5 ans": -17.9,
+    "10 ans": null
+   },
+   "plus_haut_1_an": 67.06,
+   "plus_bas_1_an": 48.75,
+   "ecart_au_plus_haut_1_an_pct": -4.6,
+   "ecart_au_plus_bas_1_an_pct": 31.3,
+   "ecart_au_plus_haut_10_ans_pct": -24.4,
+   "variation_quotidienne_habituelle_pct": 1.72,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -42.4,
+    "du": "09.2024",
+    "au": "05.2026"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -42.4,
+    "du": "09.2024",
+    "au": "05.2026"
+   },
+   "historique_depuis": "2019-04-08"
+  },
+  {
+   "nom": "Geberit",
+   "id": "CH0030170408",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 583.8,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.0,
+    "1 mois": 0.7,
+    "3 mois": 2.8,
+    "1 an": -5.7,
+    "3 ans": 15.1,
+    "5 ans": -20.9,
+    "10 ans": 46.7
+   },
+   "plus_haut_1_an": 654.2,
+   "plus_bas_1_an": 493.4,
+   "ecart_au_plus_haut_1_an_pct": -10.8,
+   "ecart_au_plus_bas_1_an_pct": 18.3,
+   "ecart_au_plus_haut_10_ans_pct": -24.7,
+   "variation_quotidienne_habituelle_pct": 1.37,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -45.5,
+    "du": "12.2021",
+    "au": "11.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -47.0,
+    "du": "08.2021",
+    "au": "11.2022"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Givaudan",
+   "id": "CH0010645932",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 4269.0,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 3.7,
+    "1 mois": 5.3,
+    "3 mois": 31.9,
+    "1 an": 29.3,
+    "3 ans": 25.9,
+    "5 ans": -10.5,
+    "10 ans": 140.5
+   },
+   "plus_haut_1_an": 4269.0,
+   "plus_bas_1_an": 2627.0,
+   "ecart_au_plus_haut_1_an_pct": 0.0,
+   "ecart_au_plus_bas_1_an_pct": 62.5,
+   "ecart_au_plus_haut_10_ans_pct": -11.6,
+   "variation_quotidienne_habituelle_pct": 1.65,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -45.6,
+    "du": "12.2021",
+    "au": "03.2026"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -45.6,
+    "du": "12.2021",
+    "au": "03.2026"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Holcim",
+   "id": "CH0012214059",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 76.3,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 0.0,
+    "1 mois": 4.1,
+    "3 mois": 3.8,
+    "1 an": -0.1,
+    "3 ans": 129.2,
+    "5 ans": 226.5,
+    "10 ans": 175.6
+   },
+   "plus_haut_1_an": 82.1,
+   "plus_bas_1_an": 61.82,
+   "ecart_au_plus_haut_1_an_pct": -7.1,
+   "ecart_au_plus_bas_1_an_pct": 23.4,
+   "ecart_au_plus_haut_10_ans_pct": -7.1,
+   "variation_quotidienne_habituelle_pct": 1.84,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -25.0,
+    "du": "01.2022",
+    "au": "07.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -51.4,
+    "du": "01.2018",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Kühne+Nagel",
+   "id": "CH0025238863",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 229.0,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 2.3,
+    "1 mois": -2.8,
+    "3 mois": 8.0,
+    "1 an": 38.5,
+    "3 ans": -12.6,
+    "5 ans": -16.6,
+    "10 ans": 73.0
+   },
+   "plus_haut_1_an": 245.2,
+   "plus_bas_1_an": 164.3,
+   "ecart_au_plus_haut_1_an_pct": -6.6,
+   "ecart_au_plus_bas_1_an_pct": 39.4,
+   "ecart_au_plus_haut_10_ans_pct": -36.5,
+   "variation_quotidienne_habituelle_pct": 1.77,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -50.8,
+    "du": "01.2024",
+    "au": "09.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -58.9,
+    "du": "09.2021",
+    "au": "09.2025"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Logitech",
+   "id": "CH0025751329",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 85.9,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 3.9,
+    "1 mois": 8.8,
+    "3 mois": 8.1,
+    "1 an": -10.4,
+    "3 ans": 9.9,
+    "5 ans": 13.8,
+    "10 ans": 252.8
+   },
+   "plus_haut_1_an": 101.15,
+   "plus_bas_1_an": 66.64,
+   "ecart_au_plus_haut_1_an_pct": -15.1,
+   "ecart_au_plus_bas_1_an_pct": 28.9,
+   "ecart_au_plus_haut_10_ans_pct": -31.1,
+   "variation_quotidienne_habituelle_pct": 2.32,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -45.7,
+    "du": "01.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -65.4,
+    "du": "06.2021",
+    "au": "10.2022"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Lonza",
+   "id": "CH0013841017",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 709.0,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 4.5,
+    "1 mois": 6.9,
+    "3 mois": 27.5,
+    "1 an": 29.2,
+    "3 ans": 115.4,
+    "5 ans": -4.5,
+    "10 ans": 331.0
+   },
+   "plus_haut_1_an": 709.0,
+   "plus_bas_1_an": 466.7,
+   "ecart_au_plus_haut_1_an_pct": 0.0,
+   "ecart_au_plus_bas_1_an_pct": 51.9,
+   "ecart_au_plus_haut_10_ans_pct": -9.6,
+   "variation_quotidienne_habituelle_pct": 1.4,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -59.2,
+    "du": "12.2021",
+    "au": "10.2023"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -60.3,
+    "du": "09.2021",
+    "au": "10.2023"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Partners Group",
+   "id": "CH0024608827",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 619.2,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -5.0,
+    "1 mois": -7.7,
+    "3 mois": -7.7,
+    "1 an": -35.0,
+    "3 ans": -47.2,
+    "5 ans": -59.4,
+    "10 ans": 27.9
+   },
+   "plus_haut_1_an": 1096.0,
+   "plus_bas_1_an": 589.4,
+   "ecart_au_plus_haut_1_an_pct": -43.5,
+   "ecart_au_plus_bas_1_an_pct": 5.1,
+   "ecart_au_plus_haut_10_ans_pct": -62.6,
+   "variation_quotidienne_habituelle_pct": 2.15,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -61.2,
+    "du": "12.2021",
+    "au": "10.2026"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -64.4,
+    "du": "11.2021",
+    "au": "10.2026"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Richemont",
+   "id": "CH0210483332",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 173.5,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -3.1,
+    "1 mois": 2.3,
+    "3 mois": -5.5,
+    "1 an": 0.9,
+    "3 ans": 49.9,
+    "5 ans": 20.3,
+    "10 ans": 157.2
+   },
+   "plus_haut_1_an": 200.8,
+   "plus_bas_1_an": 130.4,
+   "ecart_au_plus_haut_1_an_pct": -13.6,
+   "ecart_au_plus_bas_1_an_pct": 33.1,
+   "ecart_au_plus_haut_10_ans_pct": -13.6,
+   "variation_quotidienne_habituelle_pct": 1.92,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -36.0,
+    "du": "01.2022",
+    "au": "05.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -50.1,
+    "du": "05.2018",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Sandoz",
+   "id": "CH1243598427",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 85.38,
+   "jours_de_bourse": 797,
+   "variations_pct": {
+    "1 sem.": 4.1,
+    "1 mois": 1.9,
+    "3 mois": 25.2,
+    "1 an": 45.0,
+    "3 ans": 215.8,
+    "5 ans": null,
+    "10 ans": null
+   },
+   "plus_haut_1_an": 86.9,
+   "plus_bas_1_an": 56.5,
+   "ecart_au_plus_haut_1_an_pct": -1.7,
+   "ecart_au_plus_bas_1_an_pct": 51.1,
+   "ecart_au_plus_haut_10_ans_pct": -1.7,
+   "variation_quotidienne_habituelle_pct": 1.9,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -32.1,
+    "du": "02.2025",
+    "au": "04.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -32.1,
+    "du": "02.2025",
+    "au": "04.2025"
+   },
+   "historique_depuis": "2023-10-04"
+  },
+  {
+   "nom": "SGS",
+   "id": "CH1256740924",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 104.55,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.2,
+    "1 mois": 2.6,
+    "3 mois": 12.7,
+    "1 an": 16.6,
+    "3 ans": 42.9,
+    "5 ans": -11.4,
+    "10 ans": 31.1
+   },
+   "plus_haut_1_an": 104.75,
+   "plus_bas_1_an": 82.62,
+   "ecart_au_plus_haut_1_an_pct": -0.2,
+   "ecart_au_plus_bas_1_an_pct": 26.5,
+   "ecart_au_plus_haut_10_ans_pct": -14.6,
+   "variation_quotidienne_habituelle_pct": 1.07,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -42.5,
+    "du": "12.2021",
+    "au": "01.2024"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -42.5,
+    "du": "12.2021",
+    "au": "01.2024"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Sika",
+   "id": "CH0418792922",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 193.2,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 0.9,
+    "1 mois": 4.3,
+    "3 mois": -0.4,
+    "1 an": 22.1,
+    "3 ans": -21.4,
+    "5 ans": -48.3,
+    "10 ans": 135.0
+   },
+   "plus_haut_1_an": 195.7,
+   "plus_bas_1_an": 126.35,
+   "ecart_au_plus_haut_1_an_pct": -1.3,
+   "ecart_au_plus_bas_1_an_pct": 52.9,
+   "ecart_au_plus_haut_10_ans_pct": -49.5,
+   "variation_quotidienne_habituelle_pct": 1.95,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -67.0,
+    "du": "01.2022",
+    "au": "03.2026"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -67.0,
+    "du": "01.2022",
+    "au": "03.2026"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Sonova",
+   "id": "CH0012549785",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 307.4,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 4.5,
+    "1 mois": 6.7,
+    "3 mois": 33.0,
+    "1 an": 53.5,
+    "3 ans": 19.6,
+    "5 ans": -10.7,
+    "10 ans": 159.6
+   },
+   "plus_haut_1_an": 307.4,
+   "plus_bas_1_an": 168.05,
+   "ecart_au_plus_haut_1_an_pct": 0.0,
+   "ecart_au_plus_bas_1_an_pct": 82.9,
+   "ecart_au_plus_haut_10_ans_pct": -22.9,
+   "variation_quotidienne_habituelle_pct": 1.68,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -56.9,
+    "du": "04.2022",
+    "au": "03.2026"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -57.9,
+    "du": "11.2021",
+    "au": "03.2026"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Swiss Life",
+   "id": "CH0014852781",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 998.8,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.4,
+    "1 mois": 2.8,
+    "3 mois": 8.1,
+    "1 an": 14.0,
+    "3 ans": 74.7,
+    "5 ans": 82.2,
+    "10 ans": 250.7
+   },
+   "plus_haut_1_an": 998.8,
+   "plus_bas_1_an": 813.6,
+   "ecart_au_plus_haut_1_an_pct": 0.0,
+   "ecart_au_plus_bas_1_an_pct": 22.8,
+   "ecart_au_plus_haut_10_ans_pct": 0.0,
+   "variation_quotidienne_habituelle_pct": 1.04,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -31.6,
+    "du": "04.2022",
+    "au": "09.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -49.9,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Swiss Re",
+   "id": "CH0126881561",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 151.2,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -2.9,
+    "1 mois": -0.5,
+    "3 mois": 11.5,
+    "1 an": 15.9,
+    "3 ans": 52.9,
+    "5 ans": 69.4,
+    "10 ans": 55.9
+   },
+   "plus_haut_1_an": 159.2,
+   "plus_bas_1_an": 114.45,
+   "ecart_au_plus_haut_1_an_pct": -5.0,
+   "ecart_au_plus_bas_1_an_pct": 32.1,
+   "ecart_au_plus_haut_10_ans_pct": -5.0,
+   "variation_quotidienne_habituelle_pct": 1.28,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -31.6,
+    "du": "02.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -53.2,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Swisscom",
+   "id": "CH0008742519",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 692.5,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 0.9,
+    "1 mois": -3.8,
+    "3 mois": 6.6,
+    "1 an": 24.7,
+    "3 ans": 36.2,
+    "5 ans": 36.7,
+    "10 ans": 57.8
+   },
+   "plus_haut_1_an": 734.5,
+   "plus_bas_1_an": 549.0,
+   "ecart_au_plus_haut_1_an_pct": -5.7,
+   "ecart_au_plus_bas_1_an_pct": 26.1,
+   "ecart_au_plus_haut_10_ans_pct": -5.7,
+   "variation_quotidienne_habituelle_pct": 1.18,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -23.7,
+    "du": "05.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -23.7,
+    "du": "05.2022",
+    "au": "10.2022"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Schindler (bon de participation)",
+   "id": "CH0024638196",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 304.2,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 2.6,
+    "1 mois": -0.7,
+    "3 mois": 20.0,
+    "1 an": 4.9,
+    "3 ans": 50.1,
+    "5 ans": 21.8,
+    "10 ans": 69.6
+   },
+   "plus_haut_1_an": 312.6,
+   "plus_bas_1_an": 248.8,
+   "ecart_au_plus_haut_1_an_pct": -2.7,
+   "ecart_au_plus_bas_1_an_pct": 22.3,
+   "ecart_au_plus_haut_10_ans_pct": -3.2,
+   "variation_quotidienne_habituelle_pct": 1.37,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -39.7,
+    "du": "12.2021",
+    "au": "09.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -50.8,
+    "du": "08.2021",
+    "au": "09.2022"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "Galderma",
+   "id": "CH1335392721",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 193.8,
+   "jours_de_bourse": 679,
+   "variations_pct": {
+    "1 sem.": 2.5,
+    "1 mois": 1.1,
+    "3 mois": 19.1,
+    "1 an": 17.8,
+    "3 ans": null,
+    "5 ans": null,
+    "10 ans": null
+   },
+   "plus_haut_1_an": 196.5,
+   "plus_bas_1_an": 142.1,
+   "ecart_au_plus_haut_1_an_pct": -1.4,
+   "ecart_au_plus_bas_1_an_pct": 36.4,
+   "ecart_au_plus_haut_10_ans_pct": -1.4,
+   "variation_quotidienne_habituelle_pct": 1.8,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -38.8,
+    "du": "02.2025",
+    "au": "04.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -38.8,
+    "du": "02.2025",
+    "au": "04.2025"
+   },
+   "historique_depuis": "2024-03-22"
+  },
+  {
+   "nom": "Amrize",
+   "id": "CH1430134226",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 36.57,
+   "jours_de_bourse": 370,
+   "variations_pct": {
+    "1 sem.": -0.4,
+    "1 mois": 5.3,
+    "3 mois": 5.7,
+    "1 an": -15.9,
+    "3 ans": null,
+    "5 ans": null,
+    "10 ans": null
+   },
+   "plus_haut_1_an": 50.2,
+   "plus_bas_1_an": 29.97,
+   "ecart_au_plus_haut_1_an_pct": -27.2,
+   "ecart_au_plus_bas_1_an_pct": 22.0,
+   "ecart_au_plus_haut_10_ans_pct": -27.2,
+   "variation_quotidienne_habituelle_pct": 2.15,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -40.3,
+    "du": "02.2026",
+    "au": "10.2026"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -40.3,
+    "du": "02.2026",
+    "au": "10.2026"
+   },
+   "historique_depuis": "2025-06-23"
+  },
+  {
+   "nom": "ETF actions suisses (SPI)",
+   "id": "CH0237935652",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 180.32,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.2,
+    "1 mois": 2.0,
+    "3 mois": 7.0,
+    "1 an": 15.9,
+    "3 ans": 34.3,
+    "5 ans": 14.2,
+    "10 ans": 83.0
+   },
+   "plus_haut_1_an": 181.22,
+   "plus_bas_1_an": 148.62,
+   "ecart_au_plus_haut_1_an_pct": -0.5,
+   "ecart_au_plus_bas_1_an_pct": 21.3,
+   "ecart_au_plus_haut_10_ans_pct": -0.5,
+   "variation_quotidienne_habituelle_pct": 0.78,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -23.7,
+    "du": "12.2021",
+    "au": "09.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -27.4,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF MSCI Europe",
+   "id": "IE00B4K48X80",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 99.18,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.8,
+    "1 mois": 2.7,
+    "3 mois": -0.1,
+    "1 an": 15.0,
+    "3 ans": 48.6,
+    "5 ans": 41.4,
+    "10 ans": 111.4
+   },
+   "plus_haut_1_an": 100.42,
+   "plus_bas_1_an": 83.06,
+   "ecart_au_plus_haut_1_an_pct": -1.2,
+   "ecart_au_plus_bas_1_an_pct": 19.4,
+   "ecart_au_plus_haut_10_ans_pct": -1.2,
+   "variation_quotidienne_habituelle_pct": 0.86,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -26.1,
+    "du": "01.2022",
+    "au": "09.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -36.0,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF marchés émergents",
+   "id": "IE00BTJRMP35",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 69.19,
+   "jours_de_bourse": 2353,
+   "variations_pct": {
+    "1 sem.": -2.9,
+    "1 mois": 1.2,
+    "3 mois": -11.0,
+    "1 an": 14.9,
+    "3 ans": 58.0,
+    "5 ans": 23.7,
+    "10 ans": null
+   },
+   "plus_haut_1_an": 79.97,
+   "plus_bas_1_an": 58.11,
+   "ecart_au_plus_haut_1_an_pct": -13.5,
+   "ecart_au_plus_bas_1_an_pct": 19.1,
+   "ecart_au_plus_haut_10_ans_pct": -13.5,
+   "variation_quotidienne_habituelle_pct": 1.68,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -27.3,
+    "du": "01.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -35.6,
+    "du": "01.2018",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2017-07-28"
+  },
+  {
+   "nom": "ETF Nasdaq 100",
+   "id": "IE00B53SZB19",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 1522.4,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -3.2,
+    "1 mois": -2.7,
+    "3 mois": -10.4,
+    "1 an": 3.6,
+    "3 ans": 66.7,
+    "5 ans": 65.2,
+    "10 ans": 476.5
+   },
+   "plus_haut_1_an": 1811.6,
+   "plus_bas_1_an": 1331.6,
+   "ecart_au_plus_haut_1_an_pct": -16.0,
+   "ecart_au_plus_bas_1_an_pct": 14.3,
+   "ecart_au_plus_haut_10_ans_pct": -16.0,
+   "variation_quotidienne_habituelle_pct": 1.36,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -34.9,
+    "du": "12.2021",
+    "au": "12.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -35.1,
+    "du": "11.2021",
+    "au": "12.2022"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF technologie américaine (S&P 500)",
+   "id": "IE00B3WJKG14",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 43.48,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -4.7,
+    "1 mois": -7.4,
+    "3 mois": -16.0,
+    "1 an": 1.7,
+    "3 ans": 82.5,
+    "5 ans": 100.8,
+    "10 ans": 694.9
+   },
+   "plus_haut_1_an": 55.59,
+   "plus_bas_1_an": 36.81,
+   "ecart_au_plus_haut_1_an_pct": -21.8,
+   "ecart_au_plus_bas_1_an_pct": 18.1,
+   "ecart_au_plus_haut_10_ans_pct": -21.8,
+   "variation_quotidienne_habituelle_pct": 1.67,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -35.5,
+    "du": "12.2021",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -35.5,
+    "du": "12.2021",
+    "au": "10.2022"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF santé américaine (S&P 500)",
+   "id": "IE00B43HR379",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 14.992,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 1.4,
+    "1 mois": 0.3,
+    "3 mois": 10.8,
+    "1 an": 23.7,
+    "3 ans": 46.3,
+    "5 ans": 49.0,
+    "10 ans": 218.5
+   },
+   "plus_haut_1_an": 15.318,
+   "plus_bas_1_an": 11.46,
+   "ecart_au_plus_haut_1_an_pct": -2.1,
+   "ecart_au_plus_bas_1_an_pct": 30.8,
+   "ecart_au_plus_haut_10_ans_pct": -2.1,
+   "variation_quotidienne_habituelle_pct": 1.07,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -18.4,
+    "du": "09.2024",
+    "au": "05.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -27.9,
+    "du": "01.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF finance américaine (S&P 500)",
+   "id": "IE00B4JNQZ49",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 16.682,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -1.5,
+    "1 mois": -2.5,
+    "3 mois": -1.9,
+    "1 an": 6.4,
+    "3 ans": 62.9,
+    "5 ans": 53.7,
+    "10 ans": 182.5
+   },
+   "plus_haut_1_an": 17.44,
+   "plus_bas_1_an": 14.228,
+   "ecart_au_plus_haut_1_an_pct": -4.3,
+   "ecart_au_plus_bas_1_an_pct": 17.2,
+   "ecart_au_plus_haut_10_ans_pct": -4.3,
+   "variation_quotidienne_habituelle_pct": 0.96,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -27.2,
+    "du": "01.2022",
+    "au": "10.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -41.8,
+    "du": "02.2020",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF énergie américaine (S&P 500)",
+   "id": "IE00B42NKQ00",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 13.232,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": -1.4,
+    "1 mois": -0.4,
+    "3 mois": -2.9,
+    "1 an": 40.5,
+    "3 ans": 65.3,
+    "5 ans": 153.6,
+    "10 ans": 134.8
+   },
+   "plus_haut_1_an": 14.822,
+   "plus_bas_1_an": 9.117,
+   "ecart_au_plus_haut_1_an_pct": -10.7,
+   "ecart_au_plus_bas_1_an_pct": 45.1,
+   "ecart_au_plus_haut_10_ans_pct": -10.7,
+   "variation_quotidienne_habituelle_pct": 1.6,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -28.3,
+    "du": "06.2022",
+    "au": "07.2022"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -66.9,
+    "du": "05.2018",
+    "au": "03.2020"
+   },
+   "historique_depuis": "2016-11-21"
+  },
+  {
+   "nom": "ETF santé européenne (STOXX 600)",
+   "id": "DE000A0Q4R36",
+   "source": "SIX",
+   "date_cours": "2026-12-08",
+   "cours": 130.94,
+   "jours_de_bourse": 2525,
+   "variations_pct": {
+    "1 sem.": 2.4,
+    "1 mois": 6.4,
+    "3 mois": 19.1,
+    "1 an": 16.1,
+    "3 ans": 27.3,
+    "5 ans": 25.5,
+    "10 ans": 96.3
+   },
+   "plus_haut_1_an": 132.36,
+   "plus_bas_1_an": 107.36,
+   "ecart_au_plus_haut_1_an_pct": -1.1,
+   "ecart_au_plus_bas_1_an_pct": 22.0,
+   "ecart_au_plus_haut_10_ans_pct": -1.1,
+   "variation_quotidienne_habituelle_pct": 1.08,
+   "plus_forte_baisse_5_ans": {
+    "baisse_pct": -26.0,
+    "du": "08.2024",
+    "au": "04.2025"
+   },
+   "plus_forte_baisse_10_ans": {
+    "baisse_pct": -26.0,
+    "du": "08.2024",
+    "au": "04.2025"
+   },
+   "historique_depuis": "2016-11-21"
+  }
+ ],
+ "erreurs": []
+}

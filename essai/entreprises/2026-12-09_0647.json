@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-12-09T06:47:24Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-09 03:41",
+     "source": "Yahoo",
+     "titre": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+     "resume": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven."
+    },
+    {
+     "date": "2026-12-09 02:23",
+     "source": "Yahoo",
+     "titre": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+     "resume": "Several Apple services, including App Store and Apple TV, face issues late Tuesday."
+    },
+    {
+     "date": "2026-12-09 01:25",
+     "source": "Yahoo",
+     "titre": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+     "resume": "Apple continues to produce strong cash flows while other tech giants have been investing heavily in AI data centers."
+    },
+    {
+     "date": "2026-12-09 01:03",
+     "source": "Yahoo",
+     "titre": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+     "resume": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first."
+    },
+    {
+     "date": "2026-12-08 23:19",
+     "source": "Yahoo",
+     "titre": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+     "resume": "Apple (AAPL) has appointed Gunjit Jain as Head of Marketing, India, effective December 1, 2026, drawing on his 18 year tenure at Colgate-Palmolive across multiple consumer markets. Recent headlines around Apple range from the Siri AI content partnership with Postmedia in Canada to fresh (RED) hardwa"
+    },
+    {
+     "date": "2026-12-08 22:50",
+     "source": "Yahoo",
+     "titre": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
+     "resume": "Key TakeawaysQualcomm’s handset chip revenue fell 26% to $5. 1 billion in its September quarter, and IDC now expects smartphone shipments to drop 12."
+    },
+    {
+     "date": "2026-12-08 22:35",
+     "source": "Yahoo",
+     "titre": "Tesla’s China Business Was “at the Epicenter” of the SpaceX Deal’s Collapse, per William Blair. Gary Black Disagrees",
+     "resume": "Key TakeawaysTesla and SpaceX ended their merger talks on Dec. 7."
+    },
+    {
+     "date": "2026-12-08 21:49",
+     "source": "Yahoo",
+     "titre": "How major US stock indexes fared Tuesday 12/8/2026",
+     "resume": "Technology stocks rebounded from a two-day sell-off and powered Wall Street’s gains. The Dow Jones Industrial Average rose 0."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-09 04:21",
+     "source": "Yahoo",
+     "titre": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+     "resume": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips."
+    },
+    {
+     "date": "2026-12-09 03:41",
+     "source": "Yahoo",
+     "titre": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+     "resume": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven."
+    },
+    {
+     "date": "2026-12-09 03:14",
+     "source": "Yahoo",
+     "titre": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
+     "resume": "Morningstar (MORN) just pushed deeper into AI, allowing Direct Advisory Suite and Advisor Workstation users to tap Morningstar research through platforms like Claude, ChatGPT and Microsoft Copilot via new MCP connectors. Recent trading has reflected that story. Morningstar’s share price is up 4.78% "
+    },
+    {
+     "date": "2026-12-09 02:12",
+     "source": "Yahoo",
+     "titre": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
+     "resume": "Microsoft (NASDAQ:MSFT) security chief Hayete Gallot said artificial intelligence is reshaping cybersecurity for both attackers and defenders, urging companies to use AI tools while addressing security gaps and preparing for breaches. Speaking at the 10th Annual Wells Fargo TMT Summit, Gallot, Micr"
+    },
+    {
+     "date": "2026-12-09 01:41",
+     "source": "Yahoo",
+     "titre": "Top 3 AI Stocks With Revenue Growth Up To 21%",
+     "resume": "Global debt has reached a record $372 trillion as governments and AI focused companies compete for funding, which is pushing investors to look harder for mispriced opportunities. Capital is scarce and selective. That creates an opening in AI related businesses that the market may have overlooked. Th"
+    },
+    {
+     "date": "2026-12-09 01:25",
+     "source": "Yahoo",
+     "titre": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+     "resume": "Apple continues to produce strong cash flows while other tech giants have been investing heavily in AI data centers."
+    },
+    {
+     "date": "2026-12-09 01:03",
+     "source": "Yahoo",
+     "titre": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+     "resume": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first."
+    },
+    {
+     "date": "2026-12-09 00:22",
+     "source": "Yahoo",
+     "titre": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+     "resume": "Leopold Aschenbrenner, founder of the artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm’s third-quarter investor letter, dated November 24, 2026, Aschenbrenner argued that the princ"
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-09 05:27",
+     "source": "Yahoo",
+     "titre": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
+     "resume": "Anthropic is well-positioned for continued growth in 2027."
+    },
+    {
+     "date": "2026-12-09 04:40",
+     "source": "Yahoo",
+     "titre": "XRP Has a Quantum Plan. It Still Needs a Better Track Record.",
+     "resume": "XRP fell 8% on Dec. 3. Its record on recovering from crashes is why I'm staying on the sidelines."
+    },
+    {
+     "date": "2026-12-09 04:35",
+     "source": "Yahoo",
+     "titre": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
+     "resume": "The Shiller P/E ratio is flashing a rare warning, but the smartest move for investors may not be what history initially suggests."
+    },
+    {
+     "date": "2026-12-09 04:25",
+     "source": "Yahoo",
+     "titre": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+     "resume": "Investing.com -- NVIDIA Corporation (NVDA) faces a Wednesday, Dec 9 deadline to file its Form 10-Q for the October quarter, after the company announced a delay last week and received a five-day extension."
+    },
+    {
+     "date": "2026-12-09 04:21",
+     "source": "Yahoo",
+     "titre": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+     "resume": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips."
+    },
+    {
+     "date": "2026-12-09 03:52",
+     "source": "Yahoo",
+     "titre": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+     "resume": "The biggest catalyst this week for markets is the Federal Reserve’s policy decision, expected on Wednesday, as markets widely anticipate a 25 bps rate hike."
+    },
+    {
+     "date": "2026-12-09 03:43",
+     "source": "Yahoo",
+     "titre": "Treasuries Gain Across the Curve as Traders Eye AI Trade Risks",
+     "resume": "US Treasuries advanced as concerns surrounding the artificial intelligence stock trade boosted demand for havens."
+    },
+    {
+     "date": "2026-12-09 03:41",
+     "source": "Yahoo",
+     "titre": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+     "resume": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-08 22:51",
+     "source": "Yahoo",
+     "titre": "Citi Is Still on the Hook for Sloppy Internal Controls After 6 Years",
+     "resume": "The bank said that it has made “significant progress.”"
+    },
+    {
+     "date": "2026-12-08 22:23",
+     "source": "Yahoo",
+     "titre": "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell",
+     "resume": "Jamie Dimon was fired from Citigroup at 42. Sixteen months later he put about $57 million, half his money, into Bank One stock. That block is now worth about $831 million in JPMorgan shares, and at 67 he started to sell."
+    },
+    {
+     "date": "2026-12-08 21:39",
+     "source": "Yahoo",
+     "titre": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+     "resume": "Earnings movers include Ollie's Bargain Outlet, AutoZone, Toll Brothers and SailPoint."
+    },
+    {
+     "date": "2026-12-08 21:30",
+     "source": "Yahoo",
+     "titre": "JPMorganChase Declares Common Stock Dividend",
+     "resume": "NEW YORK, December 08, 2026--JPMorgan Chase & Co. (NYSE: JPM) (\"JPMorganChase\" or the \"Firm\") declared a quarterly dividend on the outstanding shares of the common stock of JPMorganChase. Information can be found on the Firm’s Investor Relations website at https://www.jpmorganchase.com/ir/news."
+    },
+    {
+     "date": "2026-12-08 20:22",
+     "source": "Yahoo",
+     "titre": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
+     "resume": "The bank says it has found no evidence of a leak. CEO Jamie Dimon has warned that rushing to guard against AI-powered cyberattacks could lead to more disruptions."
+    },
+    {
+     "date": "2026-12-08 19:30",
+     "source": "Yahoo",
+     "titre": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers",
+     "resume": "Quick Read Bank of America shares have significantly underperformed major Wall Street rivals, falling 14.2% this year while JPMorgan, Goldman Sachs and Morgan Stanley have posted stronger gains. The gap has some shareholders questioning whether CEO Brian Moynihan should step..."
+    },
+    {
+     "date": "2026-12-08 18:47",
+     "source": "Yahoo",
+     "titre": "Stock Market Today: Dow Gains Momentum, Anthropic Cuts Its Losses, But JPMorgan Slumps (Live Coverage)",
+     "resume": "The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading."
+    },
+    {
+     "date": "2026-12-08 18:45",
+     "source": "Yahoo",
+     "titre": "JPMorgan’s Top 10 European Capital Goods Stocks to Buy Now",
+     "resume": "Investing.com -- JPMorgan has named its top-rated stocks in the European Capital Goods sector, assigning an Overweight rating to each. Here is the ranked list, along with the key investment case and price target for each name."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-09 00:23",
+     "source": "Yahoo",
+     "titre": "Hedge Funds are Bullish on This Robotics and Automation Stock Heading into 2027",
+     "resume": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Johnson & Johnson (NYSE:JNJ) ranked 8th on this list. Leopold Aschenbrenner, founder of artificial intelligence-focused investment firm Situational Awareness LP, believes robotics"
+    },
+    {
+     "date": "2026-12-08 22:37",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
+     "resume": "The healthcare giant laid out its plan through 2032, including a drug business on track to top $100 billion in annual sales. Here's what it means for investors."
+    },
+    {
+     "date": "2026-12-08 22:12",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson Targets $100 Billion in Drug Sales by 2032, Double-Digit Growth in 2029",
+     "resume": "Johnson & Johnson (NYSE:JNJ) expects operational sales growth to reach double digits in 2029 and its pharmaceutical business to exceed $100 billion in annual sales by 2032, executives said at the company’s 2026 Enterprise Business Review. Chairman and CEO Joaquin Duato said the company anticipa"
+    },
+    {
+     "date": "2026-12-08 22:07",
+     "source": "Yahoo",
+     "titre": "Jim Cramer Says 17 Stocks Turned $1,000 Into $50 Million and the Winners Were Hiding in Plain Sight",
+     "resume": "Jim Cramer says the market's best compounders are obvious, yet one famous name on his list has gone a decade without paying a dividend or rewarding shareholders. What does that mean for anyone who needs income instead of patience?"
+    },
+    {
+     "date": "2026-12-08 21:30",
+     "source": "Yahoo",
+     "titre": "SERA PROGNOSTICS ANNOUNCES APPOINTMENT OF SANJEEV NARULA TO ITS BOARD OF DIRECTORS",
+     "resume": "Sera Prognostics Inc., The Pregnancy Company® (Nasdaq: SERA), a company focused on improving pregnancy outcomes through proteomics-based testing, today announced the appointment of Sanjeev Narula to its Board of Directors, effective December 7, 2026."
+    },
+    {
+     "date": "2026-12-08 21:27",
+     "source": "Yahoo",
+     "titre": "He’ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here’s the Monthly Dividend Paycheck That Money Can Add",
+     "resume": "A $350,000 closing check feels safer than any brokerage account ever will. Turning it into a monthly paycheck means choosing between a bigger check now and one that survives his 80s, and each extra point of yield carries a hidden price."
+    },
+    {
+     "date": "2026-12-08 21:09",
+     "source": "Yahoo",
+     "titre": "Can Johnson & Johnson (JNJ) Keep Up With Its Cash Flow Story?",
+     "resume": "Johnson & Johnson has delivered a powerful multi year run, and the question now is whether the cash the business can generate really lines up with today’s share price. Recent news around new therapies, robotic systems and long term growth targets sharpens the focus on what the stock might be worth b"
+    },
+    {
+     "date": "2026-12-08 20:58",
+     "source": "Yahoo",
+     "titre": "Sector Update: Healthcare Stocks Lower Late Afternoon",
+     "resume": "Healthcare stocks were softer late Tuesday afternoon, with the NYSE Healthcare Index and the State S"
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
