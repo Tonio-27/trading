@@ -20,9 +20,9 @@
    "liquidites_chf": 84.49,
    "frais_cumules_chf": 6.68,
    "positions": 1,
-   "ordres_en_attente": 0,
+   "ordres_en_attente": 1,
    "operations_executees": 1,
-   "routines_reussies": 27,
+   "routines_reussies": 28,
    "routines_en_panne": 0
   }
  ],
@@ -159,6 +159,20 @@
   }
  ],
  "operations": [
+  {
+   "ordre": "O-0003",
+   "date_decision": "2026-12-10",
+   "sens": "achat",
+   "nom": "Microsoft",
+   "quantite": 6,
+   "statut": "en attente",
+   "date_execution": null,
+   "prix": null,
+   "monnaie": null,
+   "montant_chf": null,
+   "frais_chf": null,
+   "justification": "Idée du 10.12 : Microsoft 17.6 % sous son plus haut, conditions du 7.12 remplies ; feu vert réduit du Gestionnaire de risques (6 actions, limite USD 460, sortie USD 430 ou 5 points de retard sur l'ETF)."
+  },
   {
    "ordre": "O-0002",
    "date_decision": "2026-11-30",

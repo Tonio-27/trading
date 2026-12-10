@@ -15,3 +15,4 @@
 {"id": "V-0015", "titre": "IE00B5BMR087", "nom": "ETF S&P 500", "sens": "baisse", "type": "marche", "date_cours": "20261204", "prix_depart": 791.4, "releve": "2026-12-07_0646.json"}
 {"id": "V-0016", "titre": "CH0432492467", "nom": "Alcon", "sens": "baisse", "type": "relatif", "date_cours": "20261204", "prix_depart": 65.82, "reference_depart": 140.52, "releve": "2026-12-07_0646.json"}
 {"id": "V-0017", "titre": "IE00B4L5Y983", "nom": "ETF MSCI World (référence)", "sens": "baisse", "type": "marche", "date_cours": "20261208", "prix_depart": 138.68, "releve": "2026-12-09_0646.json"}
+{"id": "V-0018", "titre": "NVDA", "nom": "Nvidia", "sens": "hausse", "type": "relatif", "date_cours": "20261209", "prix_depart": 132.82, "reference_depart": 139.56, "releve": "2026-12-10_0646.json"}
