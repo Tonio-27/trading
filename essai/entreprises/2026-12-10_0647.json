@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-12-10T06:47:30Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-09 22:51",
+     "source": "Yahoo",
+     "titre": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
+     "resume": "Cintas Corporation (NASDAQ:CTAS) is placed ninth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental"
+    },
+    {
+     "date": "2026-12-09 22:50",
+     "source": "Yahoo",
+     "titre": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
+     "resume": "Mastercard Incorporated (NYSE:MA) is placed eighth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundament"
+    },
+    {
+     "date": "2026-12-09 22:49",
+     "source": "Yahoo",
+     "titre": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
+     "resume": "Apple Inc. (NASDAQ:AAPL) is placed tenth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value i"
+    },
+    {
+     "date": "2026-12-09 22:48",
+     "source": "Yahoo",
+     "titre": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
+     "resume": "Alphabet Inc. (NASDAQ:GOOGL) is placed seventh on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental v"
+    },
+    {
+     "date": "2026-12-09 22:48",
+     "source": "Yahoo",
+     "titre": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
+     "resume": "Amphenol Corporation (NYSE:APH) is placed sixth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental "
+    },
+    {
+     "date": "2026-12-09 20:42",
+     "source": "Yahoo",
+     "titre": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+     "resume": "A familiar stock market trend could finally be changing."
+    },
+    {
+     "date": "2026-12-09 20:41",
+     "source": "Yahoo",
+     "titre": "A $2 Billion Reason Why Apple Stock In Focus Today",
+     "resume": "Apple says EU found no credible harm as it appeals App Store streaming fine"
+    },
+    {
+     "date": "2026-12-09 20:36",
+     "source": "Yahoo",
+     "titre": "Tech Insiders Are Dumping Billions: Inside the 5 Biggest Executive Stock Sales of December 2026",
+     "resume": "A cloud networking company’s chairperson and chief executive reported selling $327.68 million of her company’s stock between November 25 and December 3, 2026, according to her SEC Form 4 filings, and those sales alone were larger than the total for any other company on this list. Part of the stock s"
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-10 02:03",
+     "source": "Yahoo",
+     "titre": "Investors are bailing on Marvell, but its CEO isn't",
+     "resume": "Marvell’s CEO says the market is misreading its biggest deal ever."
+    },
+    {
+     "date": "2026-12-10 01:17",
+     "source": "Yahoo",
+     "titre": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+     "resume": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role i"
+    },
+    {
+     "date": "2026-12-10 01:17",
+     "source": "Yahoo",
+     "titre": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
+     "resume": "Take-Two Interactive Software (NasdaqGS:TTWO) is bringing Grand Theft Auto VI to Samsung Smart TVs via cloud gaming with no console required. The rollout uses Microsoft’s Xbox cloud gaming on Samsung Gaming Hub, giving access through Xbox Game Pass or pay-as-you-go options. Samsung TV owners will be"
+    },
+    {
+     "date": "2026-12-10 00:13",
+     "source": "Yahoo",
+     "titre": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
+     "resume": "Microsoft (NASDAQ:MSFT) has seen a sharp increase in large Copilot deployments as companies move beyond experimentation with artificial intelligence, according to Kirk Koenigsbauer, corporate vice president and chief operating officer of its Experiences and Devices Group. The number of deployments"
+    },
+    {
+     "date": "2026-12-09 22:11",
+     "source": "Yahoo",
+     "titre": "Microsoft Security Shock Puts Check Point Stock In Focus",
+     "resume": "A single flaw in Microsoft’s .NET Framework has just turned abstract cyber risk into front-page reality, with regulators urging “immediate action” and attackers already probing real systems. That kind of stress test can reshape how boards think about budgets, priorities, and which cybersecurity part"
+    },
+    {
+     "date": "2026-12-09 22:01",
+     "source": "Yahoo",
+     "titre": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
+     "resume": "Wall Street delivered a mixed response to the Federal Reserve's latest rate hike as Micron surged and policymakers signaled further tightening ahead in 2027."
+    },
+    {
+     "date": "2026-12-09 21:45",
+     "source": "Yahoo",
+     "titre": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts",
+     "resume": "In the closing of the recent trading day, Microsoft (MSFT) stood at $457.89, denoting a -3.98% move from the preceding trading day."
+    },
+    {
+     "date": "2026-12-09 21:36",
+     "source": "Yahoo",
+     "titre": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+     "resume": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-10 05:20",
+     "source": "Yahoo",
+     "titre": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead.",
+     "resume": "Billionaire Ray Dalio has spent all year warning that AI stocks are in a bubble, and his firm's latest filing shows him trimming Nvidia and loading up on a very different, already profitable AI stock instead."
+    },
+    {
+     "date": "2026-12-10 05:03",
+     "source": "Yahoo",
+     "titre": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+     "resume": "Cramer’s latest comments mark a notable shift in his market outlook."
+    },
+    {
+     "date": "2026-12-10 05:00",
+     "source": "Yahoo",
+     "titre": "AP Top Financial News at 12:18 a.m. EST",
+     "resume": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance"
+    },
+    {
+     "date": "2026-12-10 05:00",
+     "source": "Yahoo",
+     "titre": "AP Top Extended Financial Headlines at 12:18 a.m. EST",
+     "resume": "Nvidia said Wednesday that it is likely to face large fines and penalties as lawsuits and investigations into possible Chinese smuggling of its chips proceed, including"
+    },
+    {
+     "date": "2026-12-10 04:45",
+     "source": "Yahoo",
+     "titre": "Trump May Have Jensen Huang’s Back, but Americans Sour on Nvidia CEO, AI: Poll",
+     "resume": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang faces growing public skepticism as Americans raise concerns about his leadership and the broader implications of artificial intelligence, even though President Donald Trump supported the embattled executive. Jensen Huang Faces Growing Public Backlash A new"
+    },
+    {
+     "date": "2026-12-10 04:29",
+     "source": "Yahoo",
+     "titre": "Asian stocks climb and US futures fall after the Fed hikes rates",
+     "resume": "HONG KONG (AP) — Shares climbed Thursday in Asia and U. futures fell after the Federal Reserve raised its benchmark rate as widely expected, despite President Donald Trump’s repeated calls for lower rates."
+    },
+    {
+     "date": "2026-12-10 04:24",
+     "source": "Yahoo",
+     "titre": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+     "resume": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market."
+    },
+    {
+     "date": "2026-12-10 04:21",
+     "source": "Yahoo",
+     "titre": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+     "resume": "Investing.com-- Asian shares rose on Thursday, led by technology stocks, as investors looked past the Federal Reserve’s latest interest rate increase and assessed its hawkish policy outlook."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-09 23:08",
+     "source": "Yahoo",
+     "titre": "UPDATED: UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPACITY",
+     "resume": "FREEHOLD, NJ, Dec. 09, 2026 (GLOBE NEWSWIRE) -- UMH Properties, Inc. (NYSE: UMH; TASE: UMH), announced today that it has entered into a Fourth Amendment to its Amended and Restated Credit Agreement (the “Amendment”) to add Bank of America and expand its existing unsecured revolving credit facility ("
+    },
+    {
+     "date": "2026-12-09 22:17",
+     "source": "Yahoo",
+     "titre": "UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPICITY",
+     "resume": "FREEHOLD, NJ, Dec. 09, 2026 (GLOBE NEWSWIRE) -- UMH Properties, Inc. (NYSE: UMH; TASE: UMH), announced today that it has entered into a Fourth Amendment to its Amended and Restated Credit Agreement (the “Amendment”) to add Bank of America and expand its existing unsecured revolving credit facility ("
+    },
+    {
+     "date": "2026-12-09 21:59",
+     "source": "Yahoo",
+     "titre": "How Bank of America’s Message to Wall Street Fell Flat",
+     "resume": "Investors are debating whether the stock is suffering because of the banking leader’s increasingly cautious approach to business."
+    },
+    {
+     "date": "2026-12-09 21:54",
+     "source": "Yahoo",
+     "titre": "Wild market swings are prompting nervous CEOs to rush mergers, JPMorgan warns",
+     "resume": "Fears of an artificial intelligence shakeup are prompting nervous CEOs to rush into mergers, JPMorgan Chase warned Wednesday."
+    },
+    {
+     "date": "2026-12-09 20:48",
+     "source": "Yahoo",
+     "titre": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
+     "resume": "Key TakeawaysBroadcom is 35% below its June closing high, and JPMorgan has kept its Overweight rating and $580 price target, 86% above the Dec. 8 close."
+    },
+    {
+     "date": "2026-12-09 19:22",
+     "source": "Yahoo",
+     "titre": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says",
+     "resume": "Bob Michele, JPMorgan Asset Management's global head of fixed income, discusses his takeaways from the Federal Reserve's decision to raise interest rates by a quarter percentage point and pencil in an additional 50 basis points of increases in 2027."
+    },
+    {
+     "date": "2026-12-09 18:57",
+     "source": "Yahoo",
+     "titre": "JPMorgan's Michele Sees 'Sweet Spot' in AI Investing",
+     "resume": "Bob Michele, JPMorgan Asset Management's global head of fixed income, says he doesn't expect a material slowdown in the AI capital expenditure cycle. He speaks ahead of the Federal Reserve's interest-rate decision on \"The Fed Decides.\""
+    },
+    {
+     "date": "2026-12-09 18:51",
+     "source": "Yahoo",
+     "titre": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
+     "resume": "Key TakeawaysJPMorgan’s Harlan Sur rates Sandisk Overweight with a $281 target, 214% above today’s price, after a 69% fall from its June high. Analysts expect fiscal 2028 earnings 16% above the next twelve months’ earnings, so most of the upside depends on a higher multiple."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-09 23:07",
+     "source": "Yahoo",
+     "titre": "J&J's stock slides again after another big long-term promise",
+     "resume": "Johnson & Johnson’s investor day followed a script shareholders know too well this year. This time, the trigger sits in 2027."
+    },
+    {
+     "date": "2026-12-09 21:35",
+     "source": "SeekingAlpha",
+     "titre": "Johnson & Johnson (JNJ) Enterprise Business Review: Innovation Pipeline and Growth Strategy - Slideshow",
+     "resume": "2026-12-09. The following slide deck was published by Johnson & Johnson in conjunction with this event."
+    },
+    {
+     "date": "2026-12-09 20:46",
+     "source": "Yahoo",
+     "titre": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
+     "resume": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch."
+    },
+    {
+     "date": "2026-12-09 17:42",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson Just Raised Its Growth Target Through 2032",
+     "resume": "Wall Street shrugged at a bigger long-range promise, and the reason sits in next year's numbers. A handful of unproven drugs and a dilution-heavy 2027 decide whether the payoff ever arrives."
+    },
+    {
+     "date": "2026-12-09 15:51",
+     "source": "Yahoo",
+     "titre": "4 “Sleep-Well-at-Night” Healthcare Dividend Stocks for Worry-Free Income",
+     "resume": "Drugs, devices and insurance all keep earning when the economy stalls, but each of these four healthcare blue chips hides a different threat to your paycheck. One faces lawsuits, one a fading blockbuster, and one a cost squeeze."
+    },
+    {
+     "date": "2026-12-09 15:18",
+     "source": "Yahoo",
+     "titre": "J&J Issues 2027 Outlook, Expects Drug Sales to Surpass $100B by 2032",
+     "resume": "JNJ's 2027 outlook points to accelerating growth, with drug sales projected to top $100 billion by 2032."
+    },
+    {
+     "date": "2026-12-09 14:24",
+     "source": "Yahoo",
+     "titre": "ABBV vs. JNJ: Which Drugmaker Has the Edge Heading Into 2027?",
+     "resume": "AbbVie and J&J are gearing up for growth in 2027, backed by blockbuster drugs and new launches. How do they compare on valuation and earnings prospects?"
+    },
+    {
+     "date": "2026-12-09 14:00",
+     "source": "Yahoo",
+     "titre": "Femasys Appoints Karen Zaderej to Board of Directors",
+     "resume": "ATLANTA, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Femasys Inc. (NASDAQ: FEMY), a leading biomedical innovator developing transformative fertility and non-surgical permanent birth control solutions designed to improve the standard of care, expand access, and reduce costs for women worldwide, announced today"
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
