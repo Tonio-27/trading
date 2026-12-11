@@ -1,13 +1,13 @@
 {
   "date_cours": "2026-12-10",
-  "releve": "2026-12-10_2140.json",
-  "releve_utc": "2026-12-10T21:40:39Z",
+  "releve": "2026-12-11_0646.json",
+  "releve_utc": "2026-12-11T06:46:11Z",
   "ordres_en_attente": 0,
   "agents": {
-    "valeur_chf": "9933.37",
+    "valeur_chf": "9935.02",
     "liquidites_chf": "5.62",
     "frais_cumules_chf": "15.98",
-    "performance_pct": "-0.67",
+    "performance_pct": "-0.65",
     "positions": [
       {
         "titre": "IE00B4L5Y983",
@@ -23,10 +23,10 @@
         "titre": "MSFT",
         "nom": "Microsoft",
         "quantite": 6,
-        "cloture": 441.28,
+        "cloture": 441.6,
         "monnaie": "USD",
         "date_cours": "20261210",
-        "valeur_chf": "2274.25",
+        "valeur_chf": "2275.90",
         "prix_douteux": false
       }
     ]
@@ -49,5 +49,5 @@
       }
     ]
   },
-  "ecart_points": "-4.19"
+  "ecart_points": "-4.17"
 }

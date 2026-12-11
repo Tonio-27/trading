@@ -1,0 +1,414 @@
+{
+ "releve_utc": "2026-12-11T06:47:28Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-11 02:45",
+     "source": "Yahoo",
+     "titre": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+     "resume": "2026 marked the global market-cap leaderboard undergoing a seismic transformation. Public markets welcomed two of the most closely watched private businesses through blockbuster listings from a leading AI lab and a prominent space-launch company. Backed by a leadership transition, a consumer-electro"
+    },
+    {
+     "date": "2026-12-11 01:23",
+     "source": "Yahoo",
+     "titre": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+     "resume": "Silicon Labs recently expanded its Renode based Virtual Hardware simulation for EFR32xG24, EFR32xG26, and SiXG301 devices and launched BG24 and BG27 Find Ecosystem solutions certified for Apple Find My, with support for Google's Find Hub planned. The combination of virtual device testing and Find Ec"
+    },
+    {
+     "date": "2026-12-11 01:05",
+     "source": "SeekingAlpha",
+     "titre": "Top 50 High-Quality Dividend Growth Stocks For December 2026",
+     "resume": "The bull case for 50 dividend-growth stocks: all projects at least 10% returns, and 30 appear undervalued; the group trails SCHD since January 2025."
+    },
+    {
+     "date": "2026-12-11 00:20",
+     "source": "Yahoo",
+     "titre": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+     "resume": "Apple's stock has gotten pricey in 2026."
+    },
+    {
+     "date": "2026-12-10 20:33",
+     "source": "Yahoo",
+     "titre": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+     "resume": "The family behind Walmart manages billions in public markets, yet the filing reads less like a stock picker's playbook and more like something an ordinary saver could copy. What does the Walton office actually own, and what does it skip?"
+    },
+    {
+     "date": "2026-12-10 20:29",
+     "source": "Yahoo",
+     "titre": "How the Fed just crushed the stock market",
+     "resume": "If you're looking for the core reason stocks are getting clobbered today, start with the Fed."
+    },
+    {
+     "date": "2026-12-10 20:23",
+     "source": "Yahoo",
+     "titre": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+     "resume": "A familiar technology battle is entering a new phase."
+    },
+    {
+     "date": "2026-12-10 19:52",
+     "source": "Yahoo",
+     "titre": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+     "resume": "Stocks tumbled on Thursday as renewed AI spending worries and rising rate-hike bets weighed on markets, even as November consumer prices eased."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-11 03:40",
+     "source": "Yahoo",
+     "titre": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+     "resume": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia (NVDA) to roughly double its normalized EPS this fiscal year before growing another 72% the followin"
+    },
+    {
+     "date": "2026-12-11 02:45",
+     "source": "Yahoo",
+     "titre": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+     "resume": "2026 marked the global market-cap leaderboard undergoing a seismic transformation. Public markets welcomed two of the most closely watched private businesses through blockbuster listings from a leading AI lab and a prominent space-launch company. Backed by a leadership transition, a consumer-electro"
+    },
+    {
+     "date": "2026-12-11 02:40",
+     "source": "Yahoo",
+     "titre": "Tech leads fresh rout across Asian markets as AI fears grow",
+     "resume": "Technology led sharp losses across Asian markets Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contemplating the prospect of more rate hikes after key data showed consumer price inflation"
+    },
+    {
+     "date": "2026-12-11 01:05",
+     "source": "SeekingAlpha",
+     "titre": "Top 50 High-Quality Dividend Growth Stocks For December 2026",
+     "resume": "The bull case for 50 dividend-growth stocks: all projects at least 10% returns, and 30 appear undervalued; the group trails SCHD since January 2025."
+    },
+    {
+     "date": "2026-12-11 00:54",
+     "source": "Yahoo",
+     "titre": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+     "resume": "Constellation's nuclear deals with Microsoft and Meta stand against GE Vernova's turbines and grid gear, which help generate about 25% of the world's electricity."
+    },
+    {
+     "date": "2026-12-11 00:43",
+     "source": "SeekingAlpha",
+     "titre": "Large Cap Growth Outlook: Positioning For Stabilization",
+     "resume": "Large-cap growth weighs strong AI demand against 2026 volatility; the 2027 buildout hinges on policy and financing, with tech at 50% of the Russell 1000..."
+    },
+    {
+     "date": "2026-12-10 22:46",
+     "source": "Yahoo",
+     "titre": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
+     "resume": "Key TakeawaysKPMG chief economist Diane Swonk puts the chance of a recession in 2027 at 30%, double the usual risk, because the AI trade could unwind. Nvidia would take the first hit, since its growth depends on AI spending by customers like Microsoft, with TSMC making its chips."
+    },
+    {
+     "date": "2026-12-10 22:26",
+     "source": "Yahoo",
+     "titre": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+     "resume": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-11 05:50",
+     "source": "Yahoo",
+     "titre": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+     "resume": "Investing.com -- Asian chip and technology stocks slumped on Friday as mounting concerns over the sustainability of artificial intelligence investment and expectations for further Federal Reserve tightening triggered a renewed selloff across the region’s technology-heavy markets, following steep los"
+    },
+    {
+     "date": "2026-12-11 05:24",
+     "source": "Yahoo",
+     "titre": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
+     "resume": "U.S. market narratives were dominated by Nvidia’s fallout and the Federal Reserve’s decision to hike interest rates, with all three benchmark indexes on track to close the week lower."
+    },
+    {
+     "date": "2026-12-11 04:31",
+     "source": "Yahoo",
+     "titre": "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
+     "resume": "Kospi fell over 4% by midday and tripped a sidecar curb as Wall Street's drop, AI funding fears and a Fed hike hit Seoul."
+    },
+    {
+     "date": "2026-12-11 04:30",
+     "source": "Yahoo",
+     "titre": "Could Planet Labs PBC (PL) Change Its Edge In Satellite Imaging With New AI?",
+     "resume": "Planet Labs PBC (NYSE:PL) has adopted NVIDIA's GeoNeMo AI toolkit for advanced satellite image processing and analysis. The GeoNeMo platform will be used for both on-orbit and ground-based workflows across Planet Labs' Earth observation fleet. Planet Labs plans to apply GeoNeMo to real-time tasks su"
+    },
+    {
+     "date": "2026-12-11 03:46",
+     "source": "Yahoo",
+     "titre": "Asia stocks tumble as AI funding fears hammer chipmakers",
+     "resume": "Investing.com-- Asian stocks fell sharply on Friday, with chipmakers leading losses after concerns over the financing of artificial intelligence infrastructure projects triggered a technology selloff on Wall Street, while expectations of further U.S. interest rate increases added to pressure on risk"
+    },
+    {
+     "date": "2026-12-11 03:40",
+     "source": "Yahoo",
+     "titre": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+     "resume": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia (NVDA) to roughly double its normalized EPS this fiscal year before growing another 72% the followin"
+    },
+    {
+     "date": "2026-12-11 03:21",
+     "source": "Yahoo",
+     "titre": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+     "resume": "SpaceX stock looks like the much better buy right now."
+    },
+    {
+     "date": "2026-12-11 03:20",
+     "source": "Yahoo",
+     "titre": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+     "resume": "Tesla dropped 10% after merger talks were halted, but that may be just the beginning."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-10 22:39",
+     "source": "Yahoo",
+     "titre": "UPS Is Up 14% in a Year. J.P. Morgan Says That’s Enough",
+     "resume": "Key TakeawaysJ. P. Morgan downgraded UPS to Underweight on Dec."
+    },
+    {
+     "date": "2026-12-10 22:08",
+     "source": "SeekingAlpha",
+     "titre": "JPMorgan Chase: Preferred Yields Now Rival Common Stock Earnings Yields",
+     "resume": "The bull case for JPMorgan Chase preferreds: Series MM yields nearly 7% at a roughly 40% discount to par, with JPM's 13.9% CET1 ratio."
+    },
+    {
+     "date": "2026-12-10 21:56",
+     "source": "Yahoo",
+     "titre": "JPMorgan’s longtime No. 2 exec to exit with $115M — as bank still seeks successor to Jamie Dimon",
+     "resume": "Ex-JPM President Daniel Pinto rode out an 18-month vice chair stint to clear his vesting cliff with days to spare — while his final-year pay stays secret."
+    },
+    {
+     "date": "2026-12-10 21:45",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase & Co. (JPM) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "resume": "In the most recent trading session, JPMorgan Chase & Co. (JPM) closed at $303.18, indicating a -3.04% shift from the previous trading day."
+    },
+    {
+     "date": "2026-12-10 21:26",
+     "source": "Yahoo",
+     "titre": "JPMorgan Investment Arm Wins Approval For Office Development",
+     "resume": "J.P. Morgan Asset Management won approval to refurbish and extend 140 Aldersgate, with £60M planned for the City of London office project."
+    },
+    {
+     "date": "2026-12-10 20:23",
+     "source": "Yahoo",
+     "titre": "JPMorgan Issues Stark Warning on UPS Stock for 2027",
+     "resume": "The delivery giant's turnaround faces a potentially costly setback."
+    },
+    {
+     "date": "2026-12-10 20:00",
+     "source": "Yahoo",
+     "titre": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
+     "resume": "JPMorgan's 2027 outlook backs AI stocks and $4,500 gold but leaves out Bitcoin, weeks after tipping it to beat gold."
+    },
+    {
+     "date": "2026-12-10 17:31",
+     "source": "Yahoo",
+     "titre": "JP Morgan unveils plans to build London ‘glass pyramid’",
+     "resume": "JP Morgan has unveiled plans for a 265m glass pyramid that will serve as its new London headquarters."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-11 02:47",
+     "source": "Yahoo",
+     "titre": "3 Things a 70-Year-Old Up $113,000 on Johnson & Johnson Should Weigh After Its 2027 Forecast Fell Short",
+     "resume": "Jim Cramer told his Investing Club to own Johnson & Johnson a week before the company promised double-digit growth in 2029. A retiree who bought 1,000 shares at $153 is up about $113,000 and has to decide how much to keep."
+    },
+    {
+     "date": "2026-12-10 21:55",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson receives FDA approval for TALVEY (talquetamab-tgvs) plus DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), the first and only GPRC5D-targeted regimen, as early as second-line relapsed or refractory multiple myeloma",
+     "resume": "Johnson & Johnson (NYSE:JNJ), a worldwide leader in multiple myeloma therapies, today announced the U.S. Food and Drug Administration (FDA) approved TALVEY (talquetamab-tgvs) in combination with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj) with or without pomalidomide, for the treatment of a"
+    },
+    {
+     "date": "2026-12-10 21:45",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson (JNJ) Dips More Than Broader Market: What You Should Know",
+     "resume": "Johnson & Johnson (JNJ) reached $257.19 at the closing of the latest trading day, reflecting a -3.52% change compared to its last close."
+    },
+    {
+     "date": "2026-12-10 18:33",
+     "source": "Yahoo",
+     "titre": "3 Stocks I’d Buy in a Market Crash",
+     "resume": "Key TakeawaysRealty Income, Verizon and Johnson & Johnson pay dividends from rent, phone and internet bills, and medicines, money that doesn’t depend on the economy feeling good. Realty Income yields 5."
+    },
+    {
+     "date": "2026-12-10 18:09",
+     "source": "Yahoo",
+     "titre": "Why Is Johnson And Johnson (JNJ) Advancing In Lung Cancer And Dermatitis?",
+     "resume": "Johnson & Johnson (NYSE: JNJ) received FDA Fast Track designation for JNJ-1900 in combination with chemoradiotherapy in advanced non-small cell lung cancer. The company reported positive topline Phase 2b results for JNJ-7528 in atopic dermatitis, targeting IL-13 and TSLP with a bispecific antibody. "
+    },
+    {
+     "date": "2026-12-10 17:41",
+     "source": "ChartMill",
+     "titre": "Dow Jones Decliners in Today's Session: Caterpillar Leads",
+     "resume": "Dow Jones decliners in today's session, led by Caterpillar down 6.26%, with NVIDIA, Sherwin-Williams, Alphabet, and Salesforce among the steepest declines."
+    },
+    {
+     "date": "2026-12-10 16:49",
+     "source": "Yahoo",
+     "titre": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+     "resume": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits."
+    },
+    {
+     "date": "2026-12-10 16:45",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson vs. Novo Nordisk: Which Healthcare Stock Is a Better Buy for 2027?",
+     "resume": "Novo Nordisk's net margin stands far above Johnson & Johnson's, yet the diversified giant generated far more free cash flow."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
