@@ -32,31 +32,21 @@
 <div class="pf">
   <header class="pf-section" id="entete">
     <h1>Portefeuille fictif des agents</h1>
-    <p>Écart avec l'ETF de référence : <b class="pf-ecart" data-draw="ecart" data-source="resume" data-field="ecart_points" data-row="0">—</b> point(s). Objectif sur 6 mois : au moins +2 points, frais compris.</p>
+    <p>Écart avec l'ETF de référence depuis que les agents sont investis (clôture du <span data-draw="base-date" data-source="resume" data-field="depuis_date" data-row="0">—</span>) : <b class="pf-ecart" data-draw="ecart" data-source="resume" data-field="ecart_points" data-row="0">—</b> point(s). Objectif sur 6 mois : au moins +2 points, frais compris.</p>
     <p class="pf-muted">Argent fictif, aucun ordre réel. Cours du <span data-draw="date" data-source="resume" data-field="date" data-row="0">—</span>.</p>
     <p class="pf-bandeau" id="bandeau-essai" hidden>Phase d'essai : les agents s'entraînent, le compteur des 6 mois n'a pas encore démarré. Ces chiffres ne comptent pas pour l'objectif.</p>
   </header>
 
   <section class="pf-tete" id="chiffres">
-    <div class="pf-carte"><span class="pf-muted">Agents, valeur en CHF</span><span class="pf-nombre" data-draw="valeur-agents" data-source="resume" data-field="valeur_agents_chf" data-row="0">—</span><span><b data-draw="perf-agents" data-source="resume" data-field="perf_agents_pct" data-row="0">—</b> % depuis le départ</span></div>
-    <div class="pf-carte"><span class="pf-muted">Référence, valeur en CHF</span><span class="pf-nombre" data-draw="valeur-reference" data-source="resume" data-field="valeur_reference_chf" data-row="0">—</span><span><b data-draw="perf-reference" data-source="resume" data-field="perf_reference_pct" data-row="0">—</b> % depuis le départ</span></div>
-    <div class="pf-carte"><span class="pf-muted">Deux poches, valeur en CHF</span><span class="pf-nombre" data-draw="valeur-mixte" data-source="resume" data-field="valeur_mixte_chf" data-row="0">—</span><span><b data-draw="perf-mixte" data-source="resume" data-field="perf_mixte_pct" data-row="0">—</b> % depuis le départ</span></div>
-  </section>
-
-  <section class="pf-section" id="depuis-investissement" hidden>
-    <h2>Depuis que les agents sont investis</h2>
-    <p class="pf-muted">Comparaison à partir de la clôture du <span data-draw="depuis-date" data-source="resume" data-field="depuis_date" data-row="0">—</span>, quand les deux portefeuilles détiennent le même ETF. Elle ne mesure que ce que les agents font depuis : leurs idées et leurs frais.</p>
-    <div class="pf-faits">
-      <div><span class="pf-muted">Agents</span><b><span data-draw="depuis-agents" data-source="resume" data-field="perf_agents_depuis_pct" data-row="0">—</span> %</b></div>
-      <div><span class="pf-muted">Référence</span><b><span data-draw="depuis-reference" data-source="resume" data-field="perf_reference_depuis_pct" data-row="0">—</span> %</b></div>
-      <div><span class="pf-muted">Écart, en points</span><b class="pf-ecart-depuis" data-draw="depuis-ecart" data-source="resume" data-field="ecart_depuis_points" data-row="0">—</b></div>
-    </div>
+    <div class="pf-carte"><span class="pf-muted">Agents, valeur en CHF</span><span class="pf-nombre" data-draw="valeur-agents" data-source="resume" data-field="valeur_agents_chf" data-row="0">—</span><span><b data-draw="perf-agents" data-source="resume" data-field="perf_agents_pct" data-row="0">—</b> % depuis l'investissement</span></div>
+    <div class="pf-carte"><span class="pf-muted">Référence, valeur en CHF</span><span class="pf-nombre" data-draw="valeur-reference" data-source="resume" data-field="valeur_reference_chf" data-row="0">—</span><span><b data-draw="perf-reference" data-source="resume" data-field="perf_reference_pct" data-row="0">—</b> % depuis l'investissement</span></div>
+    <div class="pf-carte"><span class="pf-muted">Deux poches, valeur en CHF</span><span class="pf-nombre" data-draw="valeur-mixte" data-source="resume" data-field="valeur_mixte_chf" data-row="0">—</span><span><b data-draw="perf-mixte" data-source="resume" data-field="perf_mixte_pct" data-row="0">—</b> % depuis l'investissement</span></div>
   </section>
 
   <section class="pf-section" id="courbe">
-    <h2>Agents contre référence, en % depuis le départ</h2>
+    <h2>Agents contre référence, en % depuis l'investissement</h2>
     <div class="pf-legende"><span><i class="pf-trait-agents"></i>Agents</span><span><i class="pf-trait-reference"></i>Référence : ETF MSCI World acheté et conservé</span><span><i class="pf-trait-mixte"></i>Deux poches : moitié ETF, moitié agents</span></div>
-    <p class="pf-muted">« Deux poches » montre ce que donnerait un placement réparti entre l'ETF et les agents. Il est calculé à partir des deux autres courbes ; l'objectif des agents se juge toujours sur leur courbe seule.</p>
+    <p class="pf-muted">Toutes les courbes partent de 0 % à la clôture du jour où les agents ont été investis. « Deux poches » montre ce que donnerait un placement réparti entre l'ETF et les agents ; l'objectif des agents se juge sur leur courbe seule.</p>
     <div class="pf-courbe" data-draw="courbe" data-source="performance"></div>
   </section>
 
@@ -104,11 +94,8 @@ champ('valeur-mixte', (r) => chf(r.valeur_mixte_chf));
 champ('perf-mixte', (r) => signe(r.perf_mixte_pct, 2));
 champ('ecart', (r) => signe(r.ecart_points, 2));
 champ('date', (r) => r.date.split('-').reverse().join('.'));
+champ('base-date', (r) => r.depuis_date ? r.depuis_date.split('-').reverse().join('.') : '—');
 champ('liquidites', (r) => chf(r.liquidites_chf));
-champ('depuis-date', (r) => r.depuis_date ? r.depuis_date.split('-').reverse().join('.') : '—');
-champ('depuis-agents', (r) => r.perf_agents_depuis_pct == null ? '—' : signe(r.perf_agents_depuis_pct, 2));
-champ('depuis-reference', (r) => r.perf_reference_depuis_pct == null ? '—' : signe(r.perf_reference_depuis_pct, 2));
-champ('depuis-ecart', (r) => r.ecart_depuis_points == null ? '—' : signe(r.ecart_depuis_points, 2));
 champ('frais', (r) => chf(r.frais_cumules_chf));
 champ('attente', (r) => String(r.ordres_en_attente));
 champ('routines-ok', (r) => String(r.routines_reussies));
@@ -121,11 +108,6 @@ dash.onData(() => {
     e.classList.toggle('pf-ok', !!r && r.ecart_points >= 2);
     e.classList.toggle('pf-warn', !!r && r.ecart_points >= 0 && r.ecart_points < 2);
     e.classList.toggle('pf-bad', !!r && r.ecart_points < 0);
-  });
-  document.querySelectorAll('#depuis-investissement').forEach((e) => { e.hidden = !(r && r.depuis_date); });
-  document.querySelectorAll('.pf-ecart-depuis').forEach((e) => {
-    const v = r ? r.ecart_depuis_points : null;
-    e.classList.toggle('pf-ok', v != null && v >= 2); e.classList.toggle('pf-warn', v != null && v >= 0 && v < 2); e.classList.toggle('pf-bad', v != null && v < 0);
   });
   document.querySelectorAll('.pf-trait-agents').forEach((e) => { e.style.background = dash.colors[0]; });
   document.querySelectorAll('.pf-trait-reference').forEach((e) => { e.style.background = 'var(--cds-chart-muted)'; });
@@ -178,7 +160,7 @@ dash.draw('courbe', (el) => {
   const marge = Math.max(0.5, (hi - lo) * 0.15);
   const y = d3.scaleLinear().domain([lo - marge, hi + marge]).nice().range([h - m.b, m.t]);
   const svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + w + ' ' + h).attr('role', 'img')
-    .attr('aria-label', 'Performance en pour cent depuis le départ : agents, ETF de référence et portefeuille à deux poches, jour par jour.');
+    .attr('aria-label', 'Performance en pour cent depuis l’investissement des agents : agents, ETF de référence et portefeuille à deux poches, jour par jour.');
   svg.append('g').attr('transform', 'translate(' + m.l + ',0)').call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat((v) => signe(v, 1) + ' %'))
     .call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
   svg.append('g').attr('transform', 'translate(0,' + (h - m.b) + ')').call(d3.axisBottom(x).ticks(Math.min(5, Math.max(1, lignes.length - 1))).tickFormat(d3.utcFormat('%d.%m')).tickSizeOuter(0))

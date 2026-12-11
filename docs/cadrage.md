@@ -147,6 +147,7 @@
 | D-68 | Propositions P-04, P-05 et P-06 du bilan du 4.12.2026 appliquées sur décision d'Antoine : prévisions sur un titre jugées par rapport à l'ETF de référence (correction C-01, verdict au bilan du 8.01.2027 sur au moins 40 notes) ; liste suivie élargie de 15 à 43 titres (19 actions suisses et 9 ETF par secteur ou région ; l'ETF Japon, coté en yens, écarté faute de taux de change) ; bilan des prévisions écrit chaque soir et lu chaque matin par l'analyste. | 5.12.2026 |
 | D-69 | Comparaison aussi mesurée depuis que les agents sont investis (clôture du 30.11.2026, réglage `comparaison_depuis`), sur le tableau de bord et dans les bilans, en plus de la mesure depuis le départ. | 5.12.2026 |
 | D-70 | L'essai est prolongé de plusieurs semaines, sur décision d'Antoine, pour être sûr du fonctionnement avant le départ du compteur des 6 mois. Le GO du compteur reste à donner par Antoine. | 5.12.2026 |
+| D-71 | Sur décision d'Antoine : la comparaison avec la référence se fait **toujours et uniquement depuis que les agents sont investis** (clôture du 30.11.2026 pour l'essai ; au départ du compteur, la date du placement initial). Le tableau de bord, les bilans et les notifications ne montrent plus l'écart depuis le départ. Le journal et les comptes restent complets. Remplace D-69. | 11.12.2026 |
 
 ## Points ouverts
 

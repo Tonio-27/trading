@@ -11,29 +11,23 @@ d = Path(sys.argv[1])
 config = json.loads((Path(__file__).parent.parent / "equipe/config.json").read_text())
 etat = json.loads((d / "etat.json").read_text())
 journal = compta.lire_journal(d)
-capital = sum(Decimal(l["montant_chf"]) for l in journal if l["type"] == "depot" and l["portefeuille"] == "agents")  # le capital vient du journal
-pct = lambda v: float((Decimal(v) / capital * 100 - 100).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+# Seule comparaison (décision d'Antoine du 11.12.2026, D-71) : depuis que les agents sont investis,
+# c'est-à-dire depuis la clôture du jour `comparaison_depuis` de equipe/config.json. Tout est rebasé à 0 % ce jour-là.
+base_jour = config["comparaison_depuis"]
+lignes = list(csv.DictReader(open(d / "performance.csv")))
+base = next(r for r in lignes if r["date_cours"] == base_jour)
+pd = lambda v, b: float((Decimal(str(v)) / Decimal(str(b)) * 100 - 100).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
 
-# Portefeuille « deux poches » : une part confiée aux agents, le reste dans l'ETF de référence, sans rééquilibrage.
-# Il se déduit des deux autres : aucun ordre, aucune ligne de journal en plus.
+# Portefeuille « deux poches » : une part suit les agents, le reste l'ETF de référence, rebasés au même jour.
 part = Decimal(str(config.get("deux_poches_part_agents", 0.5)))
-mixte = lambda a, r: (Decimal(a) * part + Decimal(r) * (1 - part)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+pa = lambda v: pd(v, base["valeur_agents_chf"])
+pr = lambda v: pd(v, base["valeur_reference_chf"])
+pm = lambda a, r: float((part * Decimal(str(pa(a))) + (1 - part) * Decimal(str(pr(r)))).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
 
-performance = []
-with open(d / "performance.csv") as h:
-    for r in csv.DictReader(h):
-        performance.append({"date": r["date_cours"], "agents_pct": pct(r["valeur_agents_chf"]), "reference_pct": pct(r["valeur_reference_chf"]),
-                            "mixte_pct": pct(mixte(r["valeur_agents_chf"], r["valeur_reference_chf"])),
-                            "agents_chf": float(r["valeur_agents_chf"]), "reference_chf": float(r["valeur_reference_chf"])})
-
-# Comparaison depuis que les agents sont investis (clôture du jour de base, réglable dans equipe/config.json)
-base_jour = config.get("comparaison_depuis")
-base = next((r for r in performance if r["date"] == base_jour), None)
-depuis = {}
-if base:
-    pd = lambda v, b: float((Decimal(str(v)) / Decimal(str(b)) * 100 - 100).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
-    a, r = pd(etat["agents"]["valeur_chf"], base["agents_chf"]), pd(etat["reference"]["valeur_chf"], base["reference_chf"])
-    depuis = {"depuis_date": base_jour, "perf_agents_depuis_pct": a, "perf_reference_depuis_pct": r, "ecart_depuis_points": round(a - r, 2)}
+performance = [{"date": r["date_cours"], "agents_pct": pa(r["valeur_agents_chf"]), "reference_pct": pr(r["valeur_reference_chf"]),
+                "mixte_pct": pm(r["valeur_agents_chf"], r["valeur_reference_chf"]),
+                "agents_chf": float(r["valeur_agents_chf"]), "reference_chf": float(r["valeur_reference_chf"])}
+               for r in lignes if r["date_cours"] >= base_jour]
 
 total = Decimal(etat["agents"]["valeur_chf"])
 positions = [{"nom": p["nom"], "quantite": p["quantite"], "cours": p["cloture"], "monnaie": p["monnaie"],
@@ -70,14 +64,14 @@ if f.exists():
         for r in csv.DictReader(h):
             routines[r["statut"]] += 1
 
+va, vr = etat["agents"]["valeur_chf"], etat["reference"]["valeur_chf"]
 resume = [{
-    "date": etat["date_cours"], "phase": config["phase"], "debut_compteur": config.get("debut_compteur"),
-    "valeur_agents_chf": float(etat["agents"]["valeur_chf"]), "perf_agents_pct": float(etat["agents"]["performance_pct"]),
-    "valeur_reference_chf": float(etat["reference"]["valeur_chf"]), "perf_reference_pct": float(etat["reference"]["performance_pct"]),
-    "valeur_mixte_chf": float(mixte(etat["agents"]["valeur_chf"], etat["reference"]["valeur_chf"])),
-    "perf_mixte_pct": pct(mixte(etat["agents"]["valeur_chf"], etat["reference"]["valeur_chf"])),
-    "part_agents_pct": float(part * 100),
-    "ecart_points": float(etat["ecart_points"]), "objectif_points": 2.0, **depuis,
+    "date": etat["date_cours"], "phase": config["phase"], "debut_compteur": config.get("debut_compteur"), "depuis_date": base_jour,
+    "valeur_agents_chf": float(va), "perf_agents_pct": pa(va),
+    "valeur_reference_chf": float(vr), "perf_reference_pct": pr(vr),
+    "valeur_mixte_chf": float((part * Decimal(va) + (1 - part) * Decimal(vr)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
+    "perf_mixte_pct": pm(va, vr), "part_agents_pct": float(part * 100),
+    "ecart_points": round(pa(va) - pr(vr), 2), "objectif_points": 2.0,
     "liquidites_chf": float(etat["agents"]["liquidites_chf"]), "frais_cumules_chf": float(etat["agents"]["frais_cumules_chf"]),
     "positions": len(etat["agents"]["positions"]), "ordres_en_attente": sum(1 for o in operations if o["statut"] == "en attente"),
     "operations_executees": sum(1 for o in operations if o["statut"] == "exécuté"),

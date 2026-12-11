@@ -38,7 +38,7 @@ Lis `equipe/regles.md` et `equipe/config.json`. Dans la suite, `D` désigne le d
 10. **Journal de bord** : `python3 outils/journal_bord.py D matin ok "résumé en une phrase" --ordres-passes N --ordres-executes N --jetons TOTAL` (total des jetons des sous-agents, tel qu'affiché à leur retour).
 11. **Tableau de bord** : `python3 outils/tableau.py D`, puis publie la mise à jour comme indiqué dans `equipe/tableau-de-bord.md`.
 12. **Enregistrement** : `git add -A`, commit avec un message clair en français, `git push`.
-13. **Notification** : seulement si un ordre a été exécuté ou rejeté à l'étape 3, ou passé à l'étape 9 ou 9b. Une seule notification, moins de 200 caractères : l'opération, le titre, le montant, la valeur du portefeuille et l'écart avec la référence.
+13. **Notification** : seulement si un ordre a été exécuté ou rejeté à l'étape 3, ou passé à l'étape 9 ou 9b. Une seule notification, moins de 200 caractères : l'opération, le titre, le montant, la valeur du portefeuille et l'écart avec la référence depuis l'investissement (`ecart_points` de `D/tableau.json`, à relancer après `outils/tableau.py`).
 
 ## En cas de panne
 Aucun ordre. `python3 outils/journal_bord.py D matin panne "cause en une phrase"`, commit et push, puis une notification : « Routine en panne : cause. Aucune opération. »

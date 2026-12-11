@@ -12,7 +12,7 @@ Pourquoi le soir : la bourse suisse n'affiche le prix d'ouverture d'un jour que 
 4. `python3 outils/journal_bord.py D soir ok "résumé en une phrase" --ordres-executes N`.
 5. Tableau de bord : `equipe/tableau-de-bord.md`.
 6. `git add -A`, commit, `git push`.
-7. Notification seulement si un ordre a été exécuté ou rejeté : l'opération, le titre, le montant, la valeur du portefeuille et l'écart avec la référence. Moins de 200 caractères.
+7. Notification seulement si un ordre a été exécuté ou rejeté : l'opération, le titre, le montant, la valeur du portefeuille et l'écart avec la référence depuis l'investissement (`ecart_points` de `D/tableau.json`). Moins de 200 caractères.
 
 En cas de panne : `python3 outils/journal_bord.py D soir panne "cause"`, commit, push, notification.
 Le vendredi, ce relevé est fait par le bilan (`equipe/bilan-vendredi.md`).
