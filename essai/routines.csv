@@ -29,3 +29,4 @@ date_heure_zurich,type,statut,ordres_passes,ordres_executes,jetons_sous_agents,r
 2026-12-10 07:59,matin,ok,1,0,470000,"1 idée (Microsoft) : feu vert réduit, ordre passé de 6 actions à cours limite USD 460, financé par vente d'ETF."
 2026-12-10 22:42,soir,ok,0,2,0,"Exécuté : 6 Microsoft à USD 453.41 (sous la limite de 460), financés par la vente automatique de 19 parts d'ETF à USD 138.92."
 2026-12-11 07:55,matin,ok,0,0,330289,"Aucune idée, aucun ordre. Microsoft conservée (critères de sortie non atteints)."
+2026-12-11 22:42,bilan,ok,0,0,0,"Semaine propre (11 routines). Depuis l'investissement : agents −0.44 %, référence −0.02 %, écart −0.42 pt (Microsoft et frais). 1 leçon, 2 propositions."

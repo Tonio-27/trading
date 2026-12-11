@@ -33,3 +33,10 @@ Relues à chaque lancement. On ajoute en bas, on n'efface jamais.
 - Situation : sur 16 prévisions notées, le scénario neutre était annoncé le plus probable 10 fois et n'est arrivé que 4 fois ; la note moyenne (0.66) est au niveau du hasard.
 - La prochaine fois : pour fixer les seuils et la probabilité du neutre, partir de la variation habituelle du titre (fiche d'historique) et non d'une habitude.
 - Cas à l'appui : prévisions P-0003 à P-0019. Statut : à confirmer (semaine de rebond général, fenêtres qui se chevauchent).
+- L-04, ligne du 11.12.2026 : **nuancée** — une idée est arrivée le 10.12 (Microsoft), après 8 séances sans idée, grâce à des conditions d'entrée écrites à l'avance le 7.12 (L-02 appliquée : condition chiffrée et date de réexamen).
+- L-05, ligne du 11.12.2026 : **confirmée** par le bilan des prévisions (« neutre » annoncé 30 fois, arrivé 16 fois au 11.12) ; l'analyste l'a corrigé lui-même depuis le 7.12.
+
+## L-06 — 11.12.2026 — Acheter un titre « en retrait » pendant une baisse de tout son secteur
+- Situation : Microsoft acheté le 10.12 à USD 453.41 parce qu'il était 17.6 % sous son plus haut ; il a perdu 3 % de plus en deux jours, avec toute la technologie (Wall Street environ −3 % le 10.12), sans nouvelle propre.
+- La prochaine fois : quand un titre est en retrait en même temps que tout son secteur, vérifier que la thèse est propre au titre et pas seulement « le secteur va remonter » ; sinon un ETF du secteur coûte moins cher et répartit le risque.
+- Cas à l'appui : décision et fiche de risques du 10.12. Statut : à confirmer (un seul cas, deux jours de recul).

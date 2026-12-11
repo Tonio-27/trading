@@ -1,53 +1,53 @@
 {
-  "date_cours": "2026-12-10",
-  "releve": "2026-12-11_0646.json",
-  "releve_utc": "2026-12-11T06:46:11Z",
+  "date_cours": "2026-12-11",
+  "releve": "2026-12-11_2140.json",
+  "releve_utc": "2026-12-11T21:40:40Z",
   "ordres_en_attente": 0,
   "agents": {
-    "valeur_chf": "9935.02",
+    "valeur_chf": "9902.96",
     "liquidites_chf": "5.62",
     "frais_cumules_chf": "15.98",
-    "performance_pct": "-0.65",
+    "performance_pct": "-0.97",
     "positions": [
       {
         "titre": "IE00B4L5Y983",
         "nom": "ETF MSCI World (SWDA)",
         "quantite": 65,
-        "cloture": 137.08,
+        "cloture": 136.62,
         "monnaie": "USD",
-        "date_cours": "20261210",
-        "valeur_chf": "7653.50",
+        "date_cours": "20261211",
+        "valeur_chf": "7630.33",
         "prix_douteux": false
       },
       {
         "titre": "MSFT",
         "nom": "Microsoft",
         "quantite": 6,
-        "cloture": 441.6,
+        "cloture": 439.73,
         "monnaie": "USD",
-        "date_cours": "20261210",
-        "valeur_chf": "2275.90",
+        "date_cours": "20261211",
+        "valeur_chf": "2267.01",
         "prix_douteux": false
       }
     ]
   },
   "reference": {
-    "valeur_chf": "10352.47",
+    "valeur_chf": "10321.46",
     "liquidites_chf": "108.56",
     "frais_cumules_chf": "6.68",
-    "performance_pct": "3.52",
+    "performance_pct": "3.21",
     "positions": [
       {
         "titre": "IE00B4L5Y983",
         "nom": "ETF MSCI World (SWDA)",
         "quantite": 87,
-        "cloture": 137.08,
+        "cloture": 136.62,
         "monnaie": "USD",
-        "date_cours": "20261210",
-        "valeur_chf": "10243.91",
+        "date_cours": "20261211",
+        "valeur_chf": "10212.90",
         "prix_douteux": false
       }
     ]
   },
-  "ecart_points": "-4.17"
+  "ecart_points": "-4.18"
 }
