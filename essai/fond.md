@@ -1,47 +1,48 @@
 # Dossier de fond — tendances à 3–12 mois
 
-État au lundi 7 décembre 2026 (précédent : 30.11). Fait fort = page officielle ou article lu ; fait faible = extrait seulement. Les lignes « lecture » sont des interprétations, pas des recommandations.
+État au lundi 14 décembre 2026 (précédent : 7.12). Fait fort = page officielle ou article lu ; fait faible = extrait seulement. Les lignes « lecture » sont des interprétations, pas des recommandations.
 
-**Ce qui a changé depuis le 30.11** : (1) **emploi américain faible** (−6 000 en novembre, chômage 4,0 %) : la hausse de la Fed du 9.12 reste acquise, mais le débat porte désormais sur le nombre de hausses en 2027 (0,89 point attendu d'ici juillet) ; (2) **l'IA redevient le point faible** : report du rapport trimestriel de Nvidia pour « faiblesses importantes » du contrôle interne, OpenAI en retard sur son objectif de chiffre d'affaires, Microsoft pire semaine depuis 2020 ; (3) **rotation vers la Suisse et les valeurs défensives** : SMI +1,9 % sur la semaine et à un record, santé et alimentation en tête ; (4) **dollar plus ferme** (0,8357 → 0,8539 franc) ; (5) **pétrole en recul** (Brent environ 91 à 93 dollars contre plus de 115 fin octobre) ; (6) BNS : probabilité d'une hausse le 10.12 évaluée à 22 %.
+**Ce qui a changé depuis le 7.12** : (1) **la Fed a monté à 4,00 %–4,25 % le 9.12 et prévoit deux hausses de plus en 2027** (médiane 4,6 %) ; 76 % de probabilité d'une hausse en janvier ; (2) **la BNS se rapproche d'une hausse** : taux maintenu à 0 %, mais « premiers signes d'un élargissement de la dynamique inflationniste » ; les économistes attendent une hausse en mars ; (3) **le doute sur l'IA porte désormais sur son financement** (arrêt du chantier de Nscale, loueurs de calcul en chute) : Wall Street −3 % le 10.12, S&P 500 environ −10 % depuis mi-octobre, Nvidia près de −50 % depuis son plus haut ; (4) **pétrole nettement plus bas** : Brent −7,5 % sur la semaine, environ 85 dollars, plus bas depuis août ; (5) **risques politiques écartés ou reportés** : pas de blocage de l'administration américaine (financement jusqu'au 19.03.2027) ; débat sur les fonds propres d'UBS reporté à mars ; (6) le SMI a perdu 2 % sur la semaine, la rotation vers les défensives continue (Nestlé, Alcon, Galderma en hausse le 11.12).
 
-## 1. Taux : la Fed et la BCE montent ; la BNS hésite
-- **Faits forts** : Fed à 3,75 %–4,00 % ; hausse de 0,25 point le 9.12 entièrement intégrée ; **0,89 point** de hausses au total attendu d'ici juillet 2027 ; Citi attend une hausse en janvier ; président de la Fed : Kevin Warsh (cash.ch/Reuters, 7.12). Rendement à 10 ans américain revenu de 5,08 % à environ 5,0 % après l'emploi (cash.ch, 4.12). BCE à 2,50 %, 2,75 % attendu le 17.12. BNS à 0 % : statu quo attendu le 10.12, hausse à 22 % selon les courtiers ; le marché attend une première hausse en mars 2027 (Derivox, 4.12). Banque du Japon : hausse en décembre signalée.
-- **Faits faibles** : sondage Reuters (novembre) : 65 % des économistes voient 2,75 % comme le sommet de la BCE ; Reuters : deux hausses de la Fed en 2027.
-- **Confirmerait** : projections de la Fed relevées le 9.12, inflation américaine forte le 10.12. **Contredirait** : nouveaux chiffres d'emploi négatifs (8.01.2027), projections qui annoncent une pause.
-- **Concernés** : valeurs de croissance chères (Nvidia, Microsoft, Apple, ETF Nasdaq 100, ETF technologie américaine) et or pénalisés ; banques (JPMorgan, UBS, ETF finance américaine) et assurances plutôt aidées.
+## 1. Taux : la Fed, la BCE, la Banque du Japon et la Banque d'Angleterre montent ; la BNS s'en approche
+- **Faits forts** : Fed à 4,00 %–4,25 % (9.12, 12 voix contre 0) ; projections : 4,6 % fin 2027, 17 membres sur 18 au-dessus du taux actuel ; Warsh : inflation « trop élevée » (Fed ; cash.ch). FedWatch : 76 % pour une hausse le 27.01 (cash.ch, 10.12). BNS à 0 % le 10.12, prochaine décision le **18.03.2027** (snb.ch). BCE : hausse à 2,75 % attendue jeudi 17.12, prévisions d'inflation 2027 probablement relevées ; Bantleon attend 3,0 % début 2027 ; Lagarde part le 7.02 (cash.ch/Reuters, 13.12). Banque du Japon et Banque d'Angleterre : +0,25 point attendu cette semaine ; JPMorgan : +0,60 point en moyenne dans les pays industrialisés d'ici fin mars (cash.ch, 14.12).
+- **Confirmerait** : BCE ferme avec prévisions relevées le 17.12 ; inflation PCE (23.12) et emploi (8.01) solides. **Contredirait** : nouveau recul de l'emploi américain, pétrole durablement sous 85 dollars, crise financière liée à l'IA.
+- **Concernés** : valeurs de croissance chères (Nvidia, Microsoft, Apple, ETF Nasdaq 100, ETF technologie américaine) et or pénalisés ; banques et assurances plutôt aidées (JPMorgan, UBS, Zurich, ETF finance américaine), sauf crise de crédit.
 
-## 2. Inflation : élevée aux États-Unis et en zone euro, modérée en Suisse
-- **Faits forts** : États-Unis 3,8 % (PCE, octobre) ; zone euro 3,7 % en novembre (4,0 % en octobre) ; Suisse 1,4 % en novembre (1,5 % en octobre), au-dessus de la prévision de la BNS (1,2 %). Hausse des salaires américains ralentie (cash.ch, 4.12). **Fait faible** : salaires américains +3,0 % sur un an, plus bas depuis mai 2021.
-- **Lecture** : la baisse du pétrole et des salaires américains va dans le sens d'un reflux ; elle n'a pas encore changé l'attente des banques centrales.
-- **Confirmerait le reflux** : inflation américaine du 10.12 plus faible qu'attendu, Brent sous 90 dollars. **Contredirait** : nouvelle flambée du pétrole (Iran, Houthis).
+## 2. Inflation : élevée aux États-Unis et en zone euro, en hausse en Suisse
+- **Faits forts** : États-Unis : prix à la consommation 3,7 % en novembre, 2,9 % hors énergie et alimentation (cash.ch, 10.12) ; zone euro 3,7 % en novembre, près de 4 % attendu jusqu'au printemps (Commerzbank) ; Suisse 1,4 % en novembre, la BNS voit un élargissement (10.12).
+- **Lecture** : la chute du pétrole devrait faire baisser l'inflation en 2027 (effet de base), mais les banques centrales veulent éviter qu'elle s'installe dans les salaires et les prix.
+- **Confirmerait le reflux** : Brent sous 85 dollars, PCE du 23.12 plus faible qu'attendu. **Contredirait** : escalade autour d'Ormuz (Brent 100–115 dollars selon CBA), hausse des salaires.
 - **Concernés** : tous via les taux ; Nestlé (coûts) ; ETF Euro Stoxx 50, ETF MSCI Europe.
 
-## 3. Croissance et bénéfices : économie américaine solide mais emploi qui cale ; doutes sur la rentabilité de l'IA
-- **Faits forts** : emploi américain −6 000 en novembre, premier recul depuis juillet (cash.ch, 4.12) ; ISM de l'industrie meilleur qu'attendu (2.12). OpenAI en retard sur son objectif interne de chiffre d'affaires (*Wall Street Journal*, via cash.ch) ; Nvidia a perdu 2 500 milliards de dollars de valeur depuis octobre, les valeurs d'infrastructure IA du S&P 500 −22 % ; les banques freinent des prêts aux entreprises IA en Asie (cash.ch/Reuters, 7.12). Swiss Re abaisse son objectif de bénéfice 2027 (pression sur les prix de la réassurance).
-- **Faits faibles** : révisions de −78 000 emplois sur septembre et octobre ; Nvidia a battu les attentes de 6 % au dernier trimestre (fichier entreprises).
-- **Confirmerait le ralentissement** : emploi de décembre (8.01) encore négatif. **Contredirait** : résultats de mi-janvier (JPMorgan le 14.01) et de Broadcom (9.12) solides, 10-Q de Nvidia approuvé sans réserve.
-- **Concernés** : Nvidia, Microsoft, ABB, Logitech, ETF Nasdaq 100, ETF technologie américaine ; Swiss Re, Swiss Life.
+## 3. Croissance et bénéfices : économie américaine solide, mais l'investissement dans l'IA devient le point faible
+- **Faits forts** : Fed : croissance 2026 relevée à 2,9 % ; Tankan japonais au plus haut depuis 1991 (cash.ch, 14.12) ; Nscale interrompt son chantier faute de financement ; Nvidia exprime des inquiétudes sur le financement du secteur (cash.ch, 11.12) ; Broadcom solide (+8,7 % le 11.12). BNS : croissance suisse 1,7 % en 2026, environ 1,5 % en 2027.
+- **Faits faibles** : Rosenberg : la moitié de la croissance américaine de 2026 vient des centres de calcul ; Morgan Stanley attend tout de même 1 600 milliards de dollars d'investissements des grands clouds en 2027 ; Kashkari : « pas de bulle complète ».
+- **Confirmerait le ralentissement** : baisse des investissements annoncée par les grands clouds, résultats de Micron et Oracle (cette semaine) décevants, emploi négatif le 8.01. **Contredirait** : résultats de janvier solides (JPMorgan 14.01, Microsoft 26.01, Apple 27.01).
+- **Concernés** : Nvidia, Microsoft, ABB, Logitech, ETF Nasdaq 100, ETF technologie américaine ; à l'inverse, défensives (Nestlé, Novartis, Roche, Alcon, Swisscom).
 
-## 4. Valorisation : la Suisse au plus haut, la technologie américaine en repli
-- **Faits forts** (fiche d'historique du 7.12) : ETF MSCI World à 5,9 % sous son plus haut d'un an ; Nestlé, Zurich et Roche à leur plus haut d'un an ; SMI à un record (cash.ch). Microsoft −8,7 % et Nvidia −7,8 % sur la semaine ; ETF Nasdaq 100 +1,7 % sur la semaine malgré −2,6 % vendredi.
-- **Lecture** : les investisseurs payent la sécurité (santé, alimentation, assurance) et vendent l'IA ; les défensives suisses ne sont plus bon marché.
-- **Confirmerait** : nouveaux reculs de la technologie après la Fed. **Contredirait** : rebond de la technologie si Nvidia dépose son 10-Q et si la Fed rassure.
-- **Concernés** : ETF MSCI World (référence), ETF S&P 500, ETF actions suisses (SPI), Nestlé, Roche, Novartis, Zurich, Alcon, Sandoz, Galderma.
+## 4. Valorisation : la technologie américaine corrige, la Suisse défensive reste chère
+- **Faits forts** (fiche d'historique du 14.12) : ETF MSCI World −8,5 % sous son plus haut d'un an (−2,8 % sur la semaine) ; ETF Nasdaq 100 −16,0 % ; ETF technologie américaine −22,3 % ; Microsoft −20,9 % ; Nvidia −46,7 % ; Partners Group −46,6 % (plus bas d'un an) ; ETF actions suisses −2,1 % ; Givaudan, Nestlé, Sonova, SGS à moins de 2 % de leur plus haut.
+- **Lecture** : le marché paie la sécurité et vend l'IA et les marchés privés ; un rebond de la technologie supposerait que le financement de l'IA se calme.
+- **Confirmerait** : nouveaux reculs de la technologie, Nasdaq vers −20 % (Novogratz, extrait). **Contredirait** : reprise durable comme le 11.12 au soir (Nasdaq 100 +1,28 %).
+- **Concernés** : ETF MSCI World (référence), Microsoft (position), ETF S&P 500, ETF actions suisses, Partners Group.
 
 ## 5. Franc et dollar
-- **Faits forts** (taux BCE) : 1 dollar = 0,8357 franc le 27.11, **0,8539** le 4.12 ; 1 euro = 0,9157 puis **0,9223**. Indice du dollar au plus haut depuis 21 mois (cash.ch, 3.12). Ce matin, 0,8531 franc (cash.ch).
-- **Lecture** : l'écart de taux tire le dollar ; c'est un appui pour la valeur en francs de la référence. **Confirmerait** : Fed ferme, BNS inchangée le 10.12. **Contredirait** : hausse surprise de la BNS, crise qui pousse vers le franc.
-- **Concernés** : tous les titres en dollars ou en euros (dont la référence).
+- **Faits forts** (taux BCE) : 1 dollar = 0,8539 franc le 4.12, **0,8592** le 11.12 ; 1 euro = 0,9223 puis **0,9297**. Le franc a faibli après la BNS (écart de taux), puis s'est repris de 1,1 % contre le dollar vendredi matin (cash.ch). Euro au plus bas depuis 20 mois contre le dollar (1,0754) la semaine dernière (cash.ch, 14.12).
+- **Lecture** : l'écart de taux soutient le dollar, donc la valeur en francs des positions en dollars. **Contredirait** : hausse de la BNS en mars, fuite vers le franc en cas de crise de l'IA.
+- **Concernés** : ETF MSCI World, Microsoft et tous les titres en dollars ou en euros.
 
-## 6. Or : stabilisé
-- **Faits forts** : environ 3 650 à 3 770 dollars l'once cette semaine (cash.ch) ; ETF or +5,2 % sur la semaine (fiche d'historique), −0,05 % vendredi.
-- **Confirmerait une baisse** : Fed ferme, dollar fort. **Contredirait** : emploi et inflation faibles, aggravation au Moyen-Orient, nouvelle chute de la technologie. **Concerné** : ETF or (ZKB Gold).
+## 6. Or : en léger recul
+- **Faits forts** : environ 3 714 dollars l'once ce matin, −1,6 % sur la semaine (cash.ch) ; ETF or −22,5 % sous son plus haut d'un an (fiche d'historique).
+- **Confirmerait une baisse** : banques centrales fermes, dollar fort. **Contredirait** : escalade au Moyen-Orient, krach de la technologie. **Concerné** : ETF or (ZKB Gold).
 
 ## 7. Grands risques
-- **Nvidia et l'IA** : 10-Q à déposer d'ici le 9.12, audition à huis clos de Huang le 10.12, Trump qui prend ses distances, note sous surveillance chez S&P. Nouveau : sécurité informatique et cryptographie face à l'IA (NSA), krach du bitcoin.
-- **Moyen-Orient et pétrole** : guerre avec l'Iran, attaques contre des pétroliers et des installations saoudiennes ; Brent 90 à 93 dollars.
-- **Droits de douane** : consultation jusqu'au 5.01.2027 (Suisse et UE jusqu'à 15 %).
-- **Suisse** : fonds propres d'UBS au Conseil national le 16.12 ; cyberattaque probable chez Roche (ampleur inconnue).
+- **IA et son financement** : Nscale, endettement des grands clouds, loueurs de calcul ; Nvidia (enquêtes, note S&P sous surveillance, audition de Lutnick le 17.12).
+- **Moyen-Orient** : guerre avec l'Iran ; incidents au Koweït et à Ormuz le week-end du 13.12 (affirmations iraniennes, démenti américain).
+- **Dette française** sous la pression des hausses de la BCE (près de 120 % du PIB, cash.ch/Reuters).
+- **Droits de douane** : consultation américaine jusqu'au 5.01.2027 ; accord Chine – États-Unis expire le 10.01.2027.
+- **Microsoft** : deuxième panne mondiale en un mois (Azure, 13–14.12 ; extraits).
+- **Suisse** : fonds propres d'UBS en suspens jusqu'en mars ; cyberattaques chez Nestlé (menace vers le 26.12) et Roche.
 
 ## Sources principales
-cash.ch, fil du 4.12 — https://www.cash.ch/news/top-news/borsen-ticker-schweizer-aktienmarkt-schliesst-mit-gewinnen-schwergewichte-stutzen-leitindex-alcon-tagessieger-am-smi-swiss-re-halt-rote-laterne-olpreise-geben-nach-990359 · cash.ch, fil du 7.12 — https://www.cash.ch/news/top-news/borsen-ticker-swiss-market-index-vorborslich-im-minus-us-futures-tiefer-gestellt-bitcoin-mit-erholungszeichen-nvidia-sorgen-belasten-borsen-in-asien-dollar-ruckt-leicht-vor-olpreise-geben-nach-990805 · BNS : https://www.cash.ch/news/top-news/weshalb-die-snb-beim-zinsentscheid-im-dezember-uberraschen-kann-990078 · Fed : https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm · BCE : https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html · Relevé de prix et fiche d'historique du 7.12 (dossier `essai/`).
+cash.ch : clôture de New York du 11.12 — https://www.cash.ch/news/aktien-new-york-schluss-nasdaq-erholt-sich-etwas-dow-schwachelt-992435 · fil du 14.12 — https://www.cash.ch/news/top-news/borsen-ticker-swiss-market-index-vorborslich-leicht-tiefer-us-futures-im-plus-olpreis-verteuert-sich-goldpreis-leicht-schwacher-bitcoin-gibt-weiter-nach-992617 · BCE — https://www.cash.ch/news/top-news/hartnackige-inflation-setzt-die-europaische-zentralbank-unter-zugzwang-992272 · semaine — https://www.cash.ch/news/top-news/blick-in-die-neue-handelswoche-diskussion-ob-eine-ki-blase-moglicherweise-gerade-platzt-dominiert-das-marktgeschehen-992352 · Fed — https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm · BNS — https://www.snb.ch/fr/publications/communication/press-releases-restricted/pre_20261210 et https://www.snb.ch/en/services-events/digital-services/event-schedule · BCE — https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html · Relevé de prix et fiche d'historique du 14.12 (dossier `essai/`).
