@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-14T06:47:16Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-14 04:25",
+     "source": "Yahoo",
+     "titre": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
+     "resume": "Apple shares are up 25% so far this year, eclipsing most major technology stocks and outperforming the S&P 500."
+    },
+    {
+     "date": "2026-12-14 02:06",
+     "source": "Yahoo",
+     "titre": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+     "resume": "Apple substantially out-earned Intel on total revenue over the last eight quarters, but Intel's own sales have been climbing."
+    },
+    {
+     "date": "2026-12-14 01:50",
+     "source": "Yahoo",
+     "titre": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
+     "resume": "Key TakeawaysNvidia earned $183. 3 billion of GAAP net income in the first three quarters of its current fiscal year, more than Apple earned in all of fiscal 2026."
+    },
+    {
+     "date": "2026-12-14 00:07",
+     "source": "Yahoo",
+     "titre": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
+     "resume": "Macy's shareholders sat on fat profits because selling meant writing a check to the IRS. Then the stock got cut in half. Jim Cramer says that tax-driven hesitation is the real trap, and the rules differ sharply depending on where you hold your shares."
+    },
+    {
+     "date": "2026-12-13 23:00",
+     "source": "Yahoo",
+     "titre": "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
+     "resume": "Analysts see just 1.3% upside for Apple stock despite a record 2027 launch slate. Bulls and bears explain why."
+    },
+    {
+     "date": "2026-12-13 21:33",
+     "source": "Yahoo",
+     "titre": "QUAL’s Quality Screen Left $52,380 of a $300,000 Position on the Table Against IVV Over 10 Years",
+     "resume": "A retiree picked the fund with the reassuring name and watched ten good years unfold. Yet a plain index fund quietly did better, and the reason has little to do with fees or the strength of the companies."
+    },
+    {
+     "date": "2026-12-13 21:03",
+     "source": "SeekingAlpha",
+     "titre": "Getting Positive On The Chips Trade: I Am Long Nvidia And Chip ETFs",
+     "resume": "Nvidia looks attractive for a medium-term trade after holding support near $123â$125, despite persistent controversy and data-center concerns."
+    },
+    {
+     "date": "2026-12-13 17:47",
+     "source": "Yahoo",
+     "titre": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
+     "resume": "A growing concern has prompted an unusual response from Silicon Valley."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-14 05:20",
+     "source": "Yahoo",
+     "titre": "IndiGo cancels flights citing global Microsoft outage, shares down",
+     "resume": "Investing.com-- Shares of India’s InterGlobe Aviation (NSE:INGL), the operator of IndiGo, fell on Monday after a global Microsoft Azure outage disrupted the airline’s systems, forcing flight cancellations and schedule adjustments."
+    },
+    {
+     "date": "2026-12-14 04:39",
+     "source": "Yahoo",
+     "titre": "‘We Will Undoubtedly Regret It’: Daniel Newman Slams ‘Doomer Campaign’ by Frontier Labs as ‘Destructive’ to Promise of AI",
+     "resume": "Futurum Group CEO Daniel Newman accused the top artificial intelligence labs of a multiyear fear campaign that puts power and money in the hands of a few companies. A Doomer Campaign Newman said in a post on X Sunday that “nothing has been more destructive to the promise of AI than the multi-year do"
+    },
+    {
+     "date": "2026-12-14 04:00",
+     "source": "Yahoo",
+     "titre": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+     "resume": "HANOI, Vietnam, December 14, 2026--Global technology and IT services provider FPT and GitHub, a Microsoft-owned company, has launched the FPT x GitHub Copilot Center of Excellence. The program aims to accelerate AI-powered engineering and advance the adoption of agentic AI by establishing a systemat"
+    },
+    {
+     "date": "2026-12-14 00:05",
+     "source": "Yahoo",
+     "titre": "“More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
+     "resume": "Key TakeawaysThe Fed raised rates by a quarter point on Dec. 9, its second hike of the year, and Chair Kevin Warsh called the US economy strong."
+    },
+    {
+     "date": "2026-12-13 23:50",
+     "source": "Yahoo",
+     "titre": "Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge",
+     "resume": "Key TakeawaysGalaxy Digital CEO Mike Novogratz said the market is in a bubble that will get bigger before a 20% to 25% fast fall in the Nasdaq. Nvidia trades at 9."
+    },
+    {
+     "date": "2026-12-13 23:34",
+     "source": "Yahoo",
+     "titre": "Story of the MOST important startup in the world.",
+     "resume": "No more small boy spreadsheets, build your business on the free HubSpot CRM: https://mfmpod.link/hrdFor more quality videos subscribe here → https://tinyurl.com/46rjnckx🔔 Turn on notifications to stay updated with new uploads"
+    },
+    {
+     "date": "2026-12-13 22:51",
+     "source": "Yahoo",
+     "titre": "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
+     "resume": "Key TakeawaysDavid Rosenberg of Rosenberg Research said half of this year’s US growth came from data center construction and AI spending, and that the stock market expects that spending to be cut next year. At the Dec."
+    },
+    {
+     "date": "2026-12-13 22:23",
+     "source": "Yahoo",
+     "titre": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
+     "resume": "Steve Ballmer bought 945,000 Microsoft shares on margin in 1989, when he was 33 and the stock had lost 27% in a month. They would be worth about $60 billion at Friday's close. The same loan taken out in February 2000 would have hit the forced-sale line in three months."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-14 05:46",
+     "source": "Yahoo",
+     "titre": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia",
+     "resume": "Key TakeawaysNvidia (NVDA) stands to benefit from Morgan Stanley’s forecast of $1. 6 trillion in hyperscaler capital spending in 2027."
+    },
+    {
+     "date": "2026-12-14 05:25",
+     "source": "Yahoo",
+     "titre": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands",
+     "resume": "Nvidia's chip demand is strong, but the investigations around it make a one-year forecast harder than a five-year one."
+    },
+    {
+     "date": "2026-12-14 04:58",
+     "source": "Yahoo",
+     "titre": "“A Lot of Things Down 50, 60, 70 Percent Since the Spring,” per Jim Chanos. Is the Selloff Done?",
+     "resume": "Key TakeawaysShort seller Jim Chanos warns that the AI selloff could spread in 2027, with some stocks already down 50% to 70% since the spring. Nvidia (NVDA) trades near a five-year valuation low despite expectations for earnings to more than triple by January 2028."
+    },
+    {
+     "date": "2026-12-14 04:39",
+     "source": "Yahoo",
+     "titre": "‘We Will Undoubtedly Regret It’: Daniel Newman Slams ‘Doomer Campaign’ by Frontier Labs as ‘Destructive’ to Promise of AI",
+     "resume": "Futurum Group CEO Daniel Newman accused the top artificial intelligence labs of a multiyear fear campaign that puts power and money in the hands of a few companies. A Doomer Campaign Newman said in a post on X Sunday that “nothing has been more destructive to the promise of AI than the multi-year do"
+    },
+    {
+     "date": "2026-12-14 04:38",
+     "source": "Yahoo",
+     "titre": "‘Big Short’ Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang — But Says Too Soon To Call Bottom In NVDA Stock",
+     "resume": "‘Big Short’ Investor Steve Eisman Has A Warning For Nvidia Bulls: ‘The Bottom Can’t Be Predicted Yet’"
+    },
+    {
+     "date": "2026-12-14 04:33",
+     "source": "Yahoo",
+     "titre": "No AI Disruption: This Moat Stock Is Up 23% During the Nasdaq Correction",
+     "resume": "S&P Global stock is a strong antidote for the tech stock correction"
+    },
+    {
+     "date": "2026-12-14 04:33",
+     "source": "Yahoo",
+     "titre": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
+     "resume": "In the same keynote, Amazon pitched its own AI chips as the cheaper choice."
+    },
+    {
+     "date": "2026-12-14 04:30",
+     "source": "Yahoo",
+     "titre": "Gene Munster Warns Against Restricting Open Weight AI Models as Congress Moves to Tighten Rules: ‘AI Is Working Under the Hood To Retool the Economy’",
+     "resume": "Quick Read Gene Munster of Deepwater Asset Management argues that keeping Nvidia’s open-weight AI models available could give more entrepreneurs the tools to build businesses, attract investment and create jobs. His comments come as bipartisan lawmakers consider new AI restrictions,..."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-14 05:12",
+     "source": "Yahoo",
+     "titre": "Top 3 Dividend Stocks To Watch In December 2026",
+     "resume": "Central banks in Europe, Japan and the UK are preparing more interest rate hikes, which keeps pressure on growth stocks and makes reliable cash payouts look more attractive. Investors hunting steady income plus potential dividend growth are paying closer attention to large, established dividend paye"
+    },
+    {
+     "date": "2026-12-14 02:02",
+     "source": "Yahoo",
+     "titre": "JPMorgan Is Bullish on Memory Stocks but Starts Pricing in the Downturn",
+     "resume": "JPMorgan stays bullish on memory stocks but sees chip prices peaking in 2027. Here is what changes for investors."
+    },
+    {
+     "date": "2026-12-13 21:33",
+     "source": "Yahoo",
+     "titre": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
+     "resume": "One cryptic post sparked a fresh pricing clash."
+    },
+    {
+     "date": "2026-12-13 20:48",
+     "source": "Yahoo",
+     "titre": "Her Credit Card’s Annual Fee Went Up, and She’s Ready to Cancel. Asking to Downgrade to a No-Fee Card Instead Can Keep Her Oldest Account Open and Her Credit Score Intact",
+     "resume": "Closing the card with the climbing annual fee feels like the clean fix, until your oldest account takes your credit history with it. There is a quieter move that issuers allow, but it comes with trade-offs worth knowing before you call."
+    },
+    {
+     "date": "2026-12-13 19:04",
+     "source": "Yahoo",
+     "titre": "REGENXBIO (RGNX) Stock Fair Value Falls After Analysts Trim Targets On Pipeline Updates",
+     "resume": "REGENXBIO’s updated fair value estimate has moved from US$23.33 to US$20.50, which marks a moderate reset in the implied price target based on refreshed modeling. Street research paints a mixed but generally constructive backdrop, with firms adjusting targets as they factor in RGX-202, the late stag"
+    },
+    {
+     "date": "2026-12-13 15:07",
+     "source": "Yahoo",
+     "titre": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month",
+     "resume": "Citi's overhaul is nearly done, its capital cushion is thick, and the payout looks tiny next to earnings. So why is the stock sliding, and what single regulatory decision could cap future dividend raises?"
+    },
+    {
+     "date": "2026-12-13 14:50",
+     "source": "Yahoo",
+     "titre": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave",
+     "resume": "Key TakeawaysMuch of the debt behind AI’s data centers sits with private lenders and bond buyers, outside banks like JPMorgan. An AI bust would hit borrowers like CoreWeave and Oracle, and lenders like Blackstone, before it reached the big banks."
+    },
+    {
+     "date": "2026-12-13 10:21",
+     "source": "Yahoo",
+     "titre": "Ex-Citadel trader put up to $140K of her savings into a $29 ‘dry shampoo for clothes.’ Four months in, she has $500K in sales",
+     "resume": "Ex-Citadel trader Maria Cabral Menezes put up to $140,000 of her savings into WashWise. Now Amazon drives 40% of daily revenue, and her warehouse is an investor."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-13 22:30",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
+     "resume": "Johnson & Johnson (NYSE: JNJ) today announced results from the Phase 2 cAMeLot-1 study evaluating bleximenib, an investigational oral menin inhibitor, in patients with relapsed or refractory (R/R) acute myeloid leukemia (AML) with KMT2A rearrangements (KMT2Ar) or NPM1 mutations (NPM1m).1 In this hea"
+    },
+    {
+     "date": "2026-12-13 20:04",
+     "source": "Yahoo",
+     "titre": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
+     "resume": "Six blue-chip payers look underwhelming on day one, and a high-yield alternative promises far more income right away. Which choice holds up better by 67, once inflation and years of raises (or none) enter the math?"
+    },
+    {
+     "date": "2026-12-13 16:28",
+     "source": "Yahoo",
+     "titre": "I'm Putting My Next $1,000 Into This Pharma ETF",
+     "resume": "We're in a golden age for drug innovation."
+    },
+    {
+     "date": "2026-12-13 14:49",
+     "source": "Yahoo",
+     "titre": "Want Growing Dividend Income? Invest in These 4 Stocks That Raise Payouts Year After Year",
+     "resume": "One of these four blue chips has already announced its 2027 raise, and another has lifted its payout for 70 straight years. Their free cash flow tells you which ones can keep the checks growing, and which risks could test them."
+    },
+    {
+     "date": "2026-12-13 14:03",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson announces IMAAVY (nipocalimab-aahu) achieved and maintained hemoglobin improvements with a 60% steroid reduction through nearly one year in warm autoimmune hemolytic anemia",
+     "resume": "Johnson & Johnson (NYSE: JNJ) today announced new findings from the open-label extension (OLE)a of the Phase 2/3 ENERGY study of IMAAVY (nipocalimab-aahu), the first and only U.S. Food and Drug Administration (FDA) approved treatment for warm autoimmune hemolytic anemia (wAIHA). Data show continued "
+    },
+    {
+     "date": "2026-12-13 03:18",
+     "source": "Yahoo",
+     "titre": "5 Best Corporate Breakup Plays: Upcoming Stock Spinoffs in 2027",
+     "resume": "On Wall Street, one plus one can sometimes equal three, especially when it comes to corporate breakups. Large conglomerates often house some fast-growing and highly profitable businesses that fail to get the attention they deserve from investors due to the slower growth of the parent company’s other"
+    },
+    {
+     "date": "2026-12-12 23:13",
+     "source": "Yahoo",
+     "titre": "Should FDA Cancer Drug Approvals Require Action From Johnson & Johnson (JNJ) Investors?",
+     "resume": "Johnson & Johnson reported a cluster of major hematology and oncology updates, including new FDA approvals for TALVEY combinations and TECVAYLI monotherapy, plus strong clinical data across multiple myeloma programs and bladder cancer and atopic dermatitis studies. The same period shows Johnson & Jo"
+    },
+    {
+     "date": "2026-12-12 17:12",
+     "source": "Yahoo",
+     "titre": "A Couple Wants $6,000 a Month From $1.2 Million. Here’s the Yield It Takes, and the Portfolio That Gets There Without Reaching for Junk",
+     "resume": "One circled number on a kitchen table, $6,000 a month, pushes a retired couple toward the riskiest corner of the income market. A six-stock blue-chip mix suggests another path, but it leaves a gap they must plan around."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}

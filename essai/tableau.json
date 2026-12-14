@@ -5,14 +5,14 @@
    "phase": "essai",
    "debut_compteur": null,
    "depuis_date": "2026-11-30",
-   "valeur_agents_chf": 9902.96,
-   "perf_agents_pct": -0.44,
+   "valeur_agents_chf": 9903.88,
+   "perf_agents_pct": -0.43,
    "valeur_reference_chf": 10321.46,
    "perf_reference_pct": -0.02,
-   "valeur_mixte_chf": 10112.21,
+   "valeur_mixte_chf": 10112.67,
    "perf_mixte_pct": -0.23,
    "part_agents_pct": 50.0,
-   "ecart_points": -0.42,
+   "ecart_points": -0.41,
    "objectif_points": 2.0,
    "liquidites_chf": 5.62,
    "frais_cumules_chf": 15.98,
@@ -112,14 +112,14 @@
    "cours": 136.62,
    "monnaie": "USD",
    "valeur_chf": 7630.33,
-   "poids_pct": 77.1
+   "poids_pct": 77.0
   },
   {
    "nom": "Microsoft",
    "quantite": 6,
-   "cours": 439.73,
+   "cours": 439.91,
    "monnaie": "USD",
-   "valeur_chf": 2267.01,
+   "valeur_chf": 2267.93,
    "poids_pct": 22.9
   },
   {
