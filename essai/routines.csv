@@ -33,3 +33,4 @@ date_heure_zurich,type,statut,ordres_passes,ordres_executes,jetons_sous_agents,r
 2026-12-14 07:57,matin,ok,0,0,383711,"Aucune idée, aucun ordre. Microsoft conservée. 1 pari du Veilleur (référence en hausse)."
 2026-12-14 22:42,soir,ok,0,0,0,Aucun ordre en attente. Performance du 14.12 notée.
 2026-12-15 07:58,matin,ok,1,0,460391,"Critère de sortie de Microsoft atteint (USD 428.19 < 430) : ordre de vente des 6 actions passé, exécution à l'ouverture de New York."
+2026-12-15 22:41,soir,ok,0,1,0,"Vente des 6 Microsoft exécutée à l'ouverture (USD 434.00, CHF 2'261.43, frais CHF 2.61) ; argent à replacer dans l'ETF demain matin."

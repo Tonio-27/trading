@@ -1,25 +1,25 @@
 {
  "resume": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "phase": "essai",
    "debut_compteur": null,
    "depuis_date": "2026-11-30",
-   "valeur_agents_chf": 9860.54,
-   "perf_agents_pct": -0.87,
-   "valeur_reference_chf": 10323.31,
-   "perf_reference_pct": 0.0,
-   "valeur_mixte_chf": 10091.93,
-   "perf_mixte_pct": -0.44,
+   "valeur_agents_chf": 9813.9,
+   "perf_agents_pct": -1.34,
+   "valeur_reference_chf": 10213.22,
+   "perf_reference_pct": -1.06,
+   "valeur_mixte_chf": 10013.56,
+   "perf_mixte_pct": -1.2,
    "part_agents_pct": 50.0,
-   "ecart_points": -0.87,
+   "ecart_points": -0.28,
    "objectif_points": 2.0,
-   "liquidites_chf": 5.62,
-   "frais_cumules_chf": 15.98,
-   "positions": 2,
-   "ordres_en_attente": 1,
-   "operations_executees": 3,
-   "routines_reussies": 34,
+   "liquidites_chf": 2264.44,
+   "frais_cumules_chf": 18.59,
+   "positions": 1,
+   "ordres_en_attente": 0,
+   "operations_executees": 4,
+   "routines_reussies": 35,
    "routines_en_panne": 0
   }
  ],
@@ -111,32 +111,32 @@
    "mixte_pct": -0.43,
    "agents_chf": 9860.75,
    "reference_chf": 10323.31
+  },
+  {
+   "date": "2026-12-15",
+   "agents_pct": -1.34,
+   "reference_pct": -1.06,
+   "mixte_pct": -1.2,
+   "agents_chf": 9813.9,
+   "reference_chf": 10213.22
   }
  ],
  "positions": [
   {
    "nom": "ETF MSCI World (SWDA)",
    "quantite": 65,
-   "cours": 135.68,
+   "cours": 133.74,
    "monnaie": "USD",
-   "valeur_chf": 7631.71,
-   "poids_pct": 77.4
-  },
-  {
-   "nom": "Microsoft",
-   "quantite": 6,
-   "cours": 428.19,
-   "monnaie": "USD",
-   "valeur_chf": 2223.21,
-   "poids_pct": 22.5
+   "valeur_chf": 7549.46,
+   "poids_pct": 76.9
   },
   {
    "nom": "Liquidités",
    "quantite": null,
    "cours": null,
    "monnaie": "CHF",
-   "valeur_chf": 5.62,
-   "poids_pct": 0.1
+   "valeur_chf": 2264.44,
+   "poids_pct": 23.1
   }
  ],
  "operations": [
@@ -146,12 +146,12 @@
    "sens": "vente",
    "nom": "Microsoft",
    "quantite": 6,
-   "statut": "en attente",
-   "date_execution": null,
-   "prix": null,
-   "monnaie": null,
-   "montant_chf": null,
-   "frais_chf": null,
+   "statut": "exécuté",
+   "date_execution": "2026-12-15",
+   "prix": 434.0,
+   "monnaie": "USD",
+   "montant_chf": 2261.43,
+   "frais_chf": 2.61,
    "justification": "Critère de sortie du 10.12 atteint : clôture du 14.12 à USD 428.19, sous USD 430. Feu vert du Gestionnaire de risques ; argent replacé dans l'ETF de référence ensuite."
   },
   {
