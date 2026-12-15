@@ -5,21 +5,21 @@
    "phase": "essai",
    "debut_compteur": null,
    "depuis_date": "2026-11-30",
-   "valeur_agents_chf": 9860.75,
-   "perf_agents_pct": -0.86,
+   "valeur_agents_chf": 9860.54,
+   "perf_agents_pct": -0.87,
    "valeur_reference_chf": 10323.31,
    "perf_reference_pct": 0.0,
-   "valeur_mixte_chf": 10092.03,
-   "perf_mixte_pct": -0.43,
+   "valeur_mixte_chf": 10091.93,
+   "perf_mixte_pct": -0.44,
    "part_agents_pct": 50.0,
-   "ecart_points": -0.86,
+   "ecart_points": -0.87,
    "objectif_points": 2.0,
    "liquidites_chf": 5.62,
    "frais_cumules_chf": 15.98,
    "positions": 2,
-   "ordres_en_attente": 0,
+   "ordres_en_attente": 1,
    "operations_executees": 3,
-   "routines_reussies": 33,
+   "routines_reussies": 34,
    "routines_en_panne": 0
   }
  ],
@@ -125,9 +125,9 @@
   {
    "nom": "Microsoft",
    "quantite": 6,
-   "cours": 428.23,
+   "cours": 428.19,
    "monnaie": "USD",
-   "valeur_chf": 2223.42,
+   "valeur_chf": 2223.21,
    "poids_pct": 22.5
   },
   {
@@ -140,6 +140,20 @@
   }
  ],
  "operations": [
+  {
+   "ordre": "O-0005",
+   "date_decision": "2026-12-15",
+   "sens": "vente",
+   "nom": "Microsoft",
+   "quantite": 6,
+   "statut": "en attente",
+   "date_execution": null,
+   "prix": null,
+   "monnaie": null,
+   "montant_chf": null,
+   "frais_chf": null,
+   "justification": "Critère de sortie du 10.12 atteint : clôture du 14.12 à USD 428.19, sous USD 430. Feu vert du Gestionnaire de risques ; argent replacé dans l'ETF de référence ensuite."
+  },
   {
    "ordre": "O-0004",
    "date_decision": "2026-12-10",
