@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-15T06:48:24Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-15 01:33",
+     "source": "Yahoo",
+     "titre": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+     "resume": "A monthly income fund never missed a payment in over a decade, and the checks more than repaid the original stake. So why does the final tally tell a more complicated story about what a retiree really keeps?"
+    },
+    {
+     "date": "2026-12-14 22:44",
+     "source": "Yahoo",
+     "titre": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+     "resume": "In a post on Substack, the investor highlighted what he called the “Big Bad China myth.”"
+    },
+    {
+     "date": "2026-12-14 21:09",
+     "source": "Yahoo",
+     "titre": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+     "resume": "Financial stocks dragged on the broader market today, while Anthropic outperformed tech stocks thanks to several new Buy ratings."
+    },
+    {
+     "date": "2026-12-14 20:54",
+     "source": "Yahoo",
+     "titre": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "resume": "Tech stocks were lower late Monday afternoon, with the State Street Technology Select Sector SPDR ET"
+    },
+    {
+     "date": "2026-12-14 18:56",
+     "source": "Yahoo",
+     "titre": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+     "resume": "Apple Inc. is indefinitely delaying a set of artificial intelligence-based listening and conversation analysis features for its smartwatches after the technology sparked controversy over its privacy implications."
+    },
+    {
+     "date": "2026-12-14 18:46",
+     "source": "Yahoo",
+     "titre": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
+     "resume": "Better late than never? Apple (AAPL) inked its first offshore wind deal, a 100MW power purchase agreement with German energy giant EnBW, trailing similar moves by tech peers Microsoft (MSFT), Alphabet (GOOGL) and Amazon (AMZN) by several years. The iPhone maker's deal secures around 10% of EnBW's pl"
+    },
+    {
+     "date": "2026-12-14 18:46",
+     "source": "Yahoo",
+     "titre": "Apple Signs Deal With German Offshore Wind Power Firm Windkraft",
+     "resume": "Better late than never? Apple (AAPL) inked its first offshore wind deal, a 100MW power purchase agreement with German energy giant EnBW, trailing similar moves by tech peers Microsoft (MSFT), Alphabet (GOOGL) and Amazon (AMZN) by several years. The iPhone maker's deal secures around 10% of EnBW's pl"
+    },
+    {
+     "date": "2026-12-14 18:25",
+     "source": "Yahoo",
+     "titre": "Nvidia Is Vulnerable. The Case for Another 25% Downside.",
+     "resume": "Nvidia shares face a potential drop to the $100 support level if the stock falls below its Nov. 20 weekly low of $124.50."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-15 05:07",
+     "source": "Yahoo",
+     "titre": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+     "resume": "The software giant's best rebounds came before 2000, and its last three drops this size went very differently."
+    },
+    {
+     "date": "2026-12-15 05:03",
+     "source": "Yahoo",
+     "titre": "Satya Nadella's Microsoft outage hit 51,000 IndiGo flyers",
+     "resume": "India’s largest airline canceled 287 flights after a Microsoft cloud failure. It’s the second big Microsoft outage in about a month."
+    },
+    {
+     "date": "2026-12-15 02:17",
+     "source": "Yahoo",
+     "titre": "Wall Street makes bold call on Anthropic stock after 46% rally",
+     "resume": "Analysts see considerable opportunity in the ChatGPT rival, but its financial commitments raise a difficult question."
+    },
+    {
+     "date": "2026-12-15 01:46",
+     "source": "Yahoo",
+     "titre": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+     "resume": "Picture someone breaking into your house and taking a safe. They can’t get into it at the time, so they hide it until they have the means to open it. Essentially, this is what is happening now with cyberattacks. Adversaries, including some nations, are stealing encrypted information with the goal of"
+    },
+    {
+     "date": "2026-12-15 01:33",
+     "source": "Yahoo",
+     "titre": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+     "resume": "A monthly income fund never missed a payment in over a decade, and the checks more than repaid the original stake. So why does the final tally tell a more complicated story about what a retiree really keeps?"
+    },
+    {
+     "date": "2026-12-15 01:06",
+     "source": "Yahoo",
+     "titre": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+     "resume": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh."
+    },
+    {
+     "date": "2026-12-15 00:50",
+     "source": "Yahoo",
+     "titre": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
+     "resume": "Investing.com-- U.S. stock index futures rose slightly on Monday evening as upbeat earnings from Oracle helped spur some buying into battered technology and artificial intelligence stocks."
+    },
+    {
+     "date": "2026-12-15 00:13",
+     "source": "Yahoo",
+     "titre": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
+     "resume": "Microsoft (NasdaqGS:MSFT) experienced a multi region Azure Storage outage traced to an internal agent glitch, rather than a cyberattack. The disruption affected customers across several cloud regions before services were restored, raising fresh questions about Azure Storage resilience. Microsoft eng"
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-15 05:07",
+     "source": "Yahoo",
+     "titre": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+     "resume": "The software giant's best rebounds came before 2000, and its last three drops this size went very differently."
+    },
+    {
+     "date": "2026-12-15 04:20",
+     "source": "Yahoo",
+     "titre": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)",
+     "resume": "Nvidia's stock buyback program and explosive earnings growth could be the overlooked catalysts that send shares soaring in 2027."
+    },
+    {
+     "date": "2026-12-15 03:33",
+     "source": "Yahoo",
+     "titre": "Coca-Cola Has Raised Its Dividend 64 Years in a Row. Here's Where I Think the Payout Will Be in 5 Years.",
+     "resume": "The streak looks safe, but the size of the next five raises is what matters to anyone buying today."
+    },
+    {
+     "date": "2026-12-15 03:31",
+     "source": "Yahoo",
+     "titre": "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
+     "resume": "Investing.com-- Asian share markets fell on Tuesday with semiconductor stocks leading declines, as persistent concerns over artificial intelligence valuations and spending weighed on investor sentiment, offsetting a positive earnings surprise from Oracle on Wall Street."
+    },
+    {
+     "date": "2026-12-15 03:25",
+     "source": "Yahoo",
+     "titre": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
+     "resume": "ARK Investment Management sold 42,518 Nvidia shares worth $5.3 million, while buying 333,808 shares in Crispr Therapeutics AG worth $13.2 million on Monday."
+    },
+    {
+     "date": "2026-12-15 03:17",
+     "source": "Yahoo",
+     "titre": "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
+     "resume": "Wall Street is also having trouble digesting another major headwind for Nvidia stock."
+    },
+    {
+     "date": "2026-12-15 03:14",
+     "source": "Yahoo",
+     "titre": "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand",
+     "resume": "AI data centers are turning into the new power grid for the digital world, and the Nvidia scandal is throwing a spotlight on who supplies the brains and plumbing behind that build out. When leadership at a giant like Nvidia is under pressure and power hungry chips hit real world limits, the door ope"
+    },
+    {
+     "date": "2026-12-15 03:03",
+     "source": "Yahoo",
+     "titre": "Oracle's next move could rattle more than its own stock",
+     "resume": "Oracle’s results after the close of Dec. 14 could move chip stocks, bond funds and the 401(k)s that hold them."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-15 03:13",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase (JPM) Faces New Defamation Claim Over Trump Account Closures",
+     "resume": "JPMorgan Chase (NYSE:JPM) now faces a new defamation claim from Donald Trump linked to prior account closures at the bank. The new allegation adds to existing legal friction between Trump and the lender over how his personal and business banking ties were handled. Trump’s filing questions JPMorgan C"
+    },
+    {
+     "date": "2026-12-15 03:13",
+     "source": "Yahoo",
+     "titre": "‘Someone’s Gonna Get Hurt,’ Jamie Dimon Just Warned About AI Data Center Debt. Here’s What His 2006 Subprime Call Did to a 62-Year-Old With $100,000 in Bank Stocks",
+     "resume": "Jamie Dimon told CNBC that JPMorgan has \"walked away from a lot of data center deals\" and that \"someone's gonna get hurt.\" The last lending boom he walked away from was subprime in 2006. Here is what $100,000 in each of four big bank stocks became."
+    },
+    {
+     "date": "2026-12-15 01:17",
+     "source": "Yahoo",
+     "titre": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+     "resume": "The investing world lost its most famous buy-and-hold advocate on December 1, when the Oracle of Omaha, Warren Buffett, died at 96. His approach will outlive him: buy wonderful businesses at sensible prices, then give them years to compound. For anyone planning the next five years, that is still the"
+    },
+    {
+     "date": "2026-12-15 00:54",
+     "source": "Yahoo",
+     "titre": "Why Ormat Technologies Stock Crushed the Market on Monday",
+     "resume": "An analyst upgraded his recommendation on the geothermal power producer."
+    },
+    {
+     "date": "2026-12-15 00:15",
+     "source": "Yahoo",
+     "titre": "Cyber Concerns Magnify Huntington Bank’s Worst Year Since 2009",
+     "resume": "This year the stock has fallen 25%, placing it on track for its largest annual decline since 2009 and one of its worst years as a public company, according to FactSet."
+    },
+    {
+     "date": "2026-12-14 23:40",
+     "source": "Yahoo",
+     "titre": "JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High",
+     "resume": "JPMorgan stock is nearing a bear market after a 19% drop from its August high. Here is why shares are falling."
+    },
+    {
+     "date": "2026-12-14 23:30",
+     "source": "Yahoo",
+     "titre": "Bank of America vs. JPMorgan Chase: Which Bank Stock Is a Better Buy for 2027?",
+     "resume": "Bank of America's revenue grew 7% last year while JPMorgan Chase earned $57 billion, but which banking giant deserves a place in your portfolio for 2027?"
+    },
+    {
+     "date": "2026-12-14 22:30",
+     "source": "Yahoo",
+     "titre": "JPMorgan tracks binge drinking and bankruptcies in America’s betting boom",
+     "resume": "A JPMorgan strategist tracked America’s betting boom, from huge investor gains to rising household stress."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-15 01:59",
+     "source": "Yahoo",
+     "titre": "Bristol-Myers (BMY) Takes a Nasty Hit After Trial Setback",
+     "resume": "Bristol-Myers Squibb Company (NYSE:BMY) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Bristol-Myers extended its losing streak to a third consecutive day on Monday, slashing 8.4 percent to close at $54.87 after its treatment candidate failed to meet its main goal of pre"
+    },
+    {
+     "date": "2026-12-15 01:18",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson (JNJ) Just Raised Its Long-Term Outlook. Is It a 5-Year Buy?",
+     "resume": "Johnson & Johnson (NYSE:JNJ) ranks sixth on our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay still matters. Over that stretch, the stock market’s long-run […]"
+    },
+    {
+     "date": "2026-12-15 00:20",
+     "source": "Fintel",
+     "titre": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
+     "resume": ""
+    },
+    {
+     "date": "2026-12-14 22:35",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson vs. Eli Lilly: Which Healthcare Stock Is a Better Buy for 2027?",
+     "resume": "Johnson & Johnson's diversified medicines and medtech mix contrasts with Eli Lilly's obesity and diabetes franchise, but which balance of stability and growth suits a 2027 portfolio?"
+    },
+    {
+     "date": "2026-12-14 22:30",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell engaging antibody in essential thrombocythemia",
+     "resume": "Johnson & Johnson (NYSE: JNJ) today announced data from a Phase 1 study evaluating JNJ-9968, an investigational, first-in-class mutant calreticulin (CALRmut)×CD3 T-cell-engaging antibody, in patients with CALRmut essential thrombocythemia (ET) that is predominantly refractory, resistant or intoleran"
+    },
+    {
+     "date": "2026-12-14 22:00",
+     "source": "Yahoo",
+     "titre": "If a Bear Market Comes, These Healthcare Dividend Stocks Are the Safe Place to Be",
+     "resume": "The S&P 500 just dropped more than 7% in a month, and retirees who depend on income are watching nervously. Four healthcare payers kept raising dividends through 2020 and 2022, and one of them even gained while the market sank."
+    },
+    {
+     "date": "2026-12-14 21:33",
+     "source": "Yahoo",
+     "titre": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He’d Buy",
+     "resume": "Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI infrastructure projects. The Dow Jones Industrial Average lost 1,586 points, and the S&P 500 fell 2.9%. The sell-off came one day after the Federal Reserv"
+    },
+    {
+     "date": "2026-12-14 20:59",
+     "source": "Yahoo",
+     "titre": "J&J’s Tim Schmid to step down as chair of medtech",
+     "resume": "Schmid’s retirement caps a 30-year career at J&J, where he led plans to separate the orthopedics business and guided the Ottava robotic surgery system to FDA authorization."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}

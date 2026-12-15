@@ -1,10 +1,10 @@
 {
   "date_cours": "2026-12-14",
-  "releve": "2026-12-14_2140.json",
-  "releve_utc": "2026-12-14T21:40:46Z",
+  "releve": "2026-12-15_0647.json",
+  "releve_utc": "2026-12-15T06:47:03Z",
   "ordres_en_attente": 0,
   "agents": {
-    "valeur_chf": "9860.75",
+    "valeur_chf": "9860.54",
     "liquidites_chf": "5.62",
     "frais_cumules_chf": "15.98",
     "performance_pct": "-1.39",
@@ -23,10 +23,10 @@
         "titre": "MSFT",
         "nom": "Microsoft",
         "quantite": 6,
-        "cloture": 428.23,
+        "cloture": 428.19,
         "monnaie": "USD",
         "date_cours": "20261214",
-        "valeur_chf": "2223.42",
+        "valeur_chf": "2223.21",
         "prix_douteux": false
       }
     ]
