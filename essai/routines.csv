@@ -35,3 +35,4 @@ date_heure_zurich,type,statut,ordres_passes,ordres_executes,jetons_sous_agents,r
 2026-12-15 07:58,matin,ok,1,0,460391,"Critère de sortie de Microsoft atteint (USD 428.19 < 430) : ordre de vente des 6 actions passé, exécution à l'ouverture de New York."
 2026-12-15 22:41,soir,ok,0,1,0,"Vente des 6 Microsoft exécutée à l'ouverture (USD 434.00, CHF 2'261.43, frais CHF 2.61) ; argent à replacer dans l'ETF demain matin."
 2026-12-16 07:55,matin,ok,1,0,324692,"Aucune idée ; placement des CHF 2'264.44 de liquidités dans l'ETF de référence (O-0006), exécution au relevé du soir."
+2026-12-16 22:43,soir,ok,0,1,0,"Placement exécuté : 19 parts de l'ETF de référence à USD 133.20 (CHF 2'204.99, frais CHF 6.74) ; Apple non relevé (erreur 502), titre non détenu."
