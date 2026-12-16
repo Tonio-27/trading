@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-16T06:47:09Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-16 01:30",
+     "source": "Yahoo",
+     "titre": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+     "resume": "Quick Read The AI Boom Is Driving Up Smartphone Chip and Memory Costs, Threatening to Make Affordable Phones Harder to Find. Global Smartphone Chip Shipments Could Fall 20% in 2026 as Qualcomm, MediaTek and Other Suppliers Prioritize Premium Processors and..."
+    },
+    {
+     "date": "2026-12-16 00:57",
+     "source": "Yahoo",
+     "titre": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+     "resume": "Kevin Sinfield has run the marathon distance 87 times, each of which has gone into his Apple Watch and iPhone, to raise more than £13 million for charity. Here’s what happened when he met the chief executive responsible for those products"
+    },
+    {
+     "date": "2026-12-15 23:49",
+     "source": "SeekingAlpha",
+     "titre": "Apple: A Closer Look At Its Growth Equation And Margin Pressures",
+     "resume": "The bear case on Apple: revenue growth may slow over the next 3 years and memory costs could pressure 2027 margins; shares trade at 36x forward earnings."
+    },
+    {
+     "date": "2026-12-15 23:00",
+     "source": "Yahoo",
+     "titre": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+     "resume": "Microsoft, Google, and Apple claimed the top three slots. The US has the most representation, while China, with 48 brands on the list, firmly holds the third position globally."
+    },
+    {
+     "date": "2026-12-15 22:12",
+     "source": "Yahoo",
+     "titre": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+     "resume": "Yahoo Finance's Deirdre Bosa discusses the latest developments in AI and technology, including OpenAI's (OPAI.PVT) release of \"SkyDive\", which watches your Mac screen live and clicks, types, and navigates apps as you use the program. Bosa runs through a demo, showing off all the new bells and whistl"
+    },
+    {
+     "date": "2026-12-15 22:05",
+     "source": "Yahoo",
+     "titre": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
+     "resume": "Apple appears well-positioned for further growth in 2027, supported by resilient iPhone demand and continued expansion of its Services business."
+    },
+    {
+     "date": "2026-12-15 21:58",
+     "source": "Yahoo",
+     "titre": "Nvidia stock hits lowest level since May 2025",
+     "resume": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap."
+    },
+    {
+     "date": "2026-12-15 21:45",
+     "source": "Yahoo",
+     "titre": "Here's Why Apple (AAPL) Fell More Than Broader Market",
+     "resume": "In the latest trading session, Apple (AAPL) closed at $327.68, marking a -1.5% move from the previous day."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-16 05:40",
+     "source": "Yahoo",
+     "titre": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
+     "resume": "Eight leading technology companies back a National Security Agency push to accelerate post-quantum cryptography migration after artificial intelligence discoveries, leaving financial institutions facing quantum-safe deadlinesSINGAPORE, SG / ACCESS Newswire / December 16, 2026 / Eight of the world's "
+    },
+    {
+     "date": "2026-12-16 00:30",
+     "source": "Yahoo",
+     "titre": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+     "resume": "Quick Read Anthony Pompliano Says Government Financial Assistance Is Driving Up the Cost of College, Groceries and Housing. The Investor Argues That Subsidies and Other Government Interventions Can Increase Demand Without Fixing Supply Constraints, Pushing Essential Costs Higher. Paying More..."
+    },
+    {
+     "date": "2026-12-16 00:15",
+     "source": "Yahoo",
+     "titre": "3 AI Stocks With Revenue Growth Up To 35%",
+     "resume": "AI is colliding with real world infrastructure. A senior Federal Reserve official has warned that data center construction and AI related cyber risks are creating a new kind of fragility for the US economy. That strain on power, chips, and cloud capacity is exactly where the biggest AI infrastructur"
+    },
+    {
+     "date": "2026-12-15 23:00",
+     "source": "Yahoo",
+     "titre": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+     "resume": "Microsoft, Google, and Apple claimed the top three slots. The US has the most representation, while China, with 48 brands on the list, firmly holds the third position globally."
+    },
+    {
+     "date": "2026-12-15 22:39",
+     "source": "Yahoo",
+     "titre": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+     "resume": "Key TakeawaysAI scientist Gary Marcus said on CNBC’s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is “basically none. ”Microsoft’s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $"
+    },
+    {
+     "date": "2026-12-15 22:30",
+     "source": "Yahoo",
+     "titre": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+     "resume": "JPMorgan added Microsoft stock to its focus list after a 24% drop, saying OpenAI fears hitting Azure are overdone."
+    },
+    {
+     "date": "2026-12-15 22:19",
+     "source": "Yahoo",
+     "titre": "This startup's AI agent prompts the user instead of waiting",
+     "resume": "Wabi Founder and CEO Eugenia Kuyda joins Yahoo Finance's Deirdre Bosa to discuss how the AI personal-assistant startup flips the agent model, prompting users with possible tasks and appealing to mainstream consumers."
+    },
+    {
+     "date": "2026-12-15 22:16",
+     "source": "Yahoo",
+     "titre": "Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance",
+     "resume": "On Dec. 15, 2026, Oracle's cloud infrastructure growth powered results above expectations, keeping AI capacity demand firmly in focus."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-16 05:20",
+     "source": "Yahoo",
+     "titre": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
+     "resume": "Nvidia and Micron have become a lot more affordable due to the recent correction, and their fundamentals point to a big rebound in 2027."
+    },
+    {
+     "date": "2026-12-16 05:03",
+     "source": "Yahoo",
+     "titre": "Bank of America aggressively revamps Nvidia stock target for 2027",
+     "resume": "Dip buyers face a major test before 2027."
+    },
+    {
+     "date": "2026-12-16 04:50",
+     "source": "Yahoo",
+     "titre": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+     "resume": "Broader concerns around technology names persisted early this week, even as Nvidia shares plunged to a 20-month low."
+    },
+    {
+     "date": "2026-12-16 04:45",
+     "source": "Yahoo",
+     "titre": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
+     "resume": "The New York Times reported that Nvidia CEO Jensen Huang admitted during a closed-door congressional hearing last week to having sexual relationships with more foreign nationals than previously acknowledged, including at least one woman in Taiwan. CNN’s Will Ripley reports from Taipei on AC360."
+    },
+    {
+     "date": "2026-12-16 04:30",
+     "source": "Yahoo",
+     "titre": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
+     "resume": "Time to take losses and move on. We’re pulling our Nvidia pick."
+    },
+    {
+     "date": "2026-12-16 04:21",
+     "source": "Yahoo",
+     "titre": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
+     "resume": "IntelliNews summary: ByteDance, Alibaba and Tencent had ordered more than 3mn RTX Pro 5500 cards worth over $35bn at list prices. Nvidia had already stopped shipping H200s to China in November and is not seeking licences for a successor."
+    },
+    {
+     "date": "2026-12-16 04:09",
+     "source": "Yahoo",
+     "titre": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+     "resume": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners."
+    },
+    {
+     "date": "2026-12-16 04:03",
+     "source": "Yahoo",
+     "titre": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+     "resume": "Investing.com-- Most Asian stock markets fell on Wednesday as persistent concerns over artificial intelligence valuations weighed on technology shares, while the U.S. Federal Reserve’s hawkish outlook further dampened risk appetite."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-16 01:19",
+     "source": "Yahoo",
+     "titre": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+     "resume": "Key TakeawaysJPMorgan added Coherent to its Analyst Focus List on Dec. 14 with a $385 target, 53% above the Dec."
+    },
+    {
+     "date": "2026-12-16 01:08",
+     "source": "Fintel",
+     "titre": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
+     "resume": ""
+    },
+    {
+     "date": "2026-12-15 22:30",
+     "source": "Yahoo",
+     "titre": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+     "resume": "JPMorgan added Microsoft stock to its focus list after a 24% drop, saying OpenAI fears hitting Azure are overdone."
+    },
+    {
+     "date": "2026-12-15 21:16",
+     "source": "Yahoo",
+     "titre": "JPMorganChase Declares Preferred Stock Dividends",
+     "resume": "NEW YORK, December 15, 2026--JPMorgan Chase & Co. (NYSE: JPM) (\"JPMorganChase\" or the \"Firm\") has declared dividends on the outstanding shares of the Firm’s Series CC preferred stock. Information can be found on the Firm’s Investor Relations website at https://www.jpmorganchase.com/ir/news."
+    },
+    {
+     "date": "2026-12-15 21:13",
+     "source": "Yahoo",
+     "titre": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
+     "resume": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about."
+    },
+    {
+     "date": "2026-12-15 21:05",
+     "source": "Yahoo",
+     "titre": "GoodRx to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "SANTA MONICA, Calif., December 15, 2026--GoodRx Holdings, Inc. (Nasdaq: GDRX) (\"GoodRx\" or the \"Company\"), the trusted platform for prescription access and affordability in the U.S., today announced that executives from the Company will participate in a fireside chat at the 45th Annual J.P. Morgan H"
+    },
+    {
+     "date": "2026-12-15 21:05",
+     "source": "Yahoo",
+     "titre": "4DMT to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "EMERYVILLE, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- 4D Molecular Therapeutics (Nasdaq: FDMT, 4DMT or the Company), a leading late-stage biotechnology company advancing durable and disease-targeted therapeutics with the potential to transform treatment paradigms and provide unprecedented benefits t"
+    },
+    {
+     "date": "2026-12-15 20:16",
+     "source": "Yahoo",
+     "titre": "Higher Rates Favor Bigger Players: How to Play These Hard-Hit Small Bank Stocks",
+     "resume": "Six small- and micro-cap banks saw sharp price declines on Monday as higher rates spooked investors. Profitability, growth, and valuation across peers like 1st Source and First United highlight Community Bancorp’s standout five-year run despite the rich valuation."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-15 20:05",
+     "source": "Yahoo",
+     "titre": "A Retired Couple Wants Income That Keeps Up With Prices. Here’s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month",
+     "resume": "Inflation-protected bonds sound like the perfect shield for retirement income, but their monthly checks can swing and shrink when prices cool. Pair them with four dividend payers, and each piece comes with its own catch."
+    },
+    {
+     "date": "2026-12-15 18:58",
+     "source": "Yahoo",
+     "titre": "Why Did Bristol-Myers Squibb Stock Fall?",
+     "resume": "Bristol Myers Squibb (BMY) stock fell 8.4% on Monday, December 14, 2026, after an experimental blood thinner it is developing with Johnson & Johnson failed a late-stage trial. The S&P 500 fell 1.2% the same day. The drug is still being tested, so the failure takes nothing away from what the company "
+    },
+    {
+     "date": "2026-12-15 16:57",
+     "source": "Yahoo",
+     "titre": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+     "resume": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease."
+    },
+    {
+     "date": "2026-12-15 15:51",
+     "source": "Yahoo",
+     "titre": "Why Eli Lilly Shows No Sign of a Stock Split in 2027",
+     "resume": "A four-figure share price, a 400% five-year run, and no split since the Clinton era. Lilly's board has been quietly signaling where its attention and cash really go, and it may tell investors more than any ratio could."
+    },
+    {
+     "date": "2026-12-15 15:11",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson (JNJ) Could Be 8% Overvalued Following Fresh Pipeline Updates",
+     "resume": "Fresh clinical data has put Johnson & Johnson (JNJ) back in focus for many investors. New readouts across leukemia, autoimmune anemia and multiple myeloma raise practical questions about how its late stage pipeline might influence the stock. Over the past month, Johnson & Johnson’s share price has g"
+    },
+    {
+     "date": "2026-12-15 14:52",
+     "source": "Yahoo",
+     "titre": "Down 8% on a Failed Trial, Is It Time to Buy the Bristol Myers Stock Dip?",
+     "resume": "Bristol Myers just lost its best hope to replace Eliquis, while partner Johnson & Johnson barely flinched. The stock now looks cheap on paper, but a bigger rival for income investors may be hiding in plain sight."
+    },
+    {
+     "date": "2026-12-15 14:37",
+     "source": "Yahoo",
+     "titre": "Guggenheim Raises Its Johnson & Johnson Target to $295. Is It Still Too Low?",
+     "resume": "Key TakeawaysGuggenheim raised its Johnson & Johnson price target to $295 from $281 today after a weekend of strong myeloma data. The new target sits 14% above the current price."
+    },
+    {
+     "date": "2026-12-15 14:36",
+     "source": "Yahoo",
+     "titre": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
+     "resume": "Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find out what the market is really watching."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
