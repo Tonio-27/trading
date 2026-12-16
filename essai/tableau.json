@@ -17,9 +17,9 @@
    "liquidites_chf": 2264.44,
    "frais_cumules_chf": 18.59,
    "positions": 1,
-   "ordres_en_attente": 0,
+   "ordres_en_attente": 1,
    "operations_executees": 4,
-   "routines_reussies": 35,
+   "routines_reussies": 36,
    "routines_en_panne": 0
   }
  ],
@@ -140,6 +140,20 @@
   }
  ],
  "operations": [
+  {
+   "ordre": "O-0006",
+   "date_decision": "2026-12-16",
+   "sens": "achat",
+   "nom": "ETF MSCI World (SWDA)",
+   "quantite": 0,
+   "statut": "en attente",
+   "date_execution": null,
+   "prix": null,
+   "monnaie": null,
+   "montant_chf": null,
+   "frais_chf": null,
+   "justification": "Placement des liquidités non utilisées (règle tout investi par défaut)."
+  },
   {
    "ordre": "O-0005",
    "date_decision": "2026-12-15",

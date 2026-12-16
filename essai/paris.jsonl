@@ -18,3 +18,4 @@
 {"id": "V-0018", "titre": "NVDA", "nom": "Nvidia", "sens": "hausse", "type": "relatif", "date_cours": "20261209", "prix_depart": 132.82, "reference_depart": 139.56, "releve": "2026-12-10_0646.json"}
 {"id": "V-0019", "titre": "IE00B4L5Y983", "nom": "ETF MSCI World (référence)", "sens": "hausse", "type": "marche", "date_cours": "20261211", "prix_depart": 136.62, "releve": "2026-12-14_0645.json"}
 {"id": "V-0020", "titre": "IE00B4L5Y983", "nom": "ETF MSCI World (référence)", "sens": "baisse", "type": "marche", "date_cours": "20261214", "prix_depart": 135.68, "releve": "2026-12-15_0647.json"}
+{"id": "V-0021", "titre": "IE00B4L5Y983", "nom": "ETF MSCI World (référence)", "sens": "baisse", "type": "marche", "date_cours": "20261215", "prix_depart": 133.74, "releve": "2026-12-16_0645.json"}
