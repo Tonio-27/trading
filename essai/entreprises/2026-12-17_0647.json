@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-17T06:47:06Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-17 05:50",
+     "source": "Yahoo",
+     "titre": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+     "resume": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner."
+    },
+    {
+     "date": "2026-12-17 03:03",
+     "source": "Yahoo",
+     "titre": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
+     "resume": "The iPhone maker's $8.5 billion commitment equals less than two weeks of sales for the memory chipmaker."
+    },
+    {
+     "date": "2026-12-17 02:35",
+     "source": "Yahoo",
+     "titre": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+     "resume": "Apple vowed to funnel its tariff refunds back into American factories, and a Virginia chip plant now holds the first receipt. But the fine print raises a question about who really benefits, and when shoppers will see any of it."
+    },
+    {
+     "date": "2026-12-17 02:11",
+     "source": "Yahoo",
+     "titre": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
+     "resume": "Micron stock jumped on an $8.5 billion Apple deal. Can Thursday's earnings report keep the rally going after a few green days?"
+    },
+    {
+     "date": "2026-12-17 01:30",
+     "source": "Yahoo",
+     "titre": "Apple, Not Nvidia, Could Trigger Nasdaq 100's 6% Drop Before Christmas, Strategist Warns: 'Eventually the Market Comes for Everyone'",
+     "resume": "Quick Read BTIG’s Jonathan Krinsky says the Nasdaq 100 has set off a rare warning sign that has shown up in past bear markets. After it appeared before, the index fell a median 6% over the next 10 days. Apple..."
+    },
+    {
+     "date": "2026-12-17 01:05",
+     "source": "Yahoo",
+     "titre": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
+     "resume": "BTIG's Jonathan Krinsky says an S&P 500 bottom is not in yet, with an April price gap near 6,600 still to be filled."
+    },
+    {
+     "date": "2026-12-17 01:03",
+     "source": "Yahoo",
+     "titre": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
+     "resume": "Buying now and swapping later sounds like a safe bet. The return dates say otherwise, with one exception."
+    },
+    {
+     "date": "2026-12-17 00:45",
+     "source": "Yahoo",
+     "titre": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+     "resume": "Investing.com-- U.S. stock index futures rose on Wednesday evening after a sharp rebound in artificial intelligence stocks helped lift Wall Street from near eight-month lows."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-17 05:50",
+     "source": "Yahoo",
+     "titre": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+     "resume": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner."
+    },
+    {
+     "date": "2026-12-17 05:12",
+     "source": "Yahoo",
+     "titre": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
+     "resume": "Intel (NasdaqGS: INTC) agreed a packaging partnership with Toray Engineering to work on advanced AI chip assembly constraints for major cloud clients. The collaboration targets throughput limits in high bandwidth AI packages that affect deployment schedules for customers such as Google and Microsoft"
+    },
+    {
+     "date": "2026-12-17 04:25",
+     "source": "Yahoo",
+     "titre": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+     "resume": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market n"
+    },
+    {
+     "date": "2026-12-17 03:34",
+     "source": "Yahoo",
+     "titre": "Why AI Agents Making Money Is Scarier Than You Think",
+     "resume": "Why AI Agents Making Money Is Scarier Than You Think"
+    },
+    {
+     "date": "2026-12-17 02:22",
+     "source": "Yahoo",
+     "titre": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+     "resume": "Trump called the White House Accord on Super Intelligence, first announced in September, a “resounding success.”"
+    },
+    {
+     "date": "2026-12-17 02:16",
+     "source": "Yahoo",
+     "titre": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
+     "resume": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed power projects in Texas, directly supporting energy demand from cloud computing opera"
+    },
+    {
+     "date": "2026-12-17 01:35",
+     "source": "Yahoo",
+     "titre": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
+     "resume": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI Commitments In a Truth Social post, Trump called the agreement a \"resounding success"
+    },
+    {
+     "date": "2026-12-16 20:57",
+     "source": "Yahoo",
+     "titre": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
+     "resume": "Oracle posted blowout cloud growth and a record backlog, yet its cash flow is deeply negative and a chipmaker may be bankrolling its customers. Can a rebound survive that tension, or is the stock still a bet on promises?"
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-17 05:50",
+     "source": "Yahoo",
+     "titre": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+     "resume": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner."
+    },
+    {
+     "date": "2026-12-17 05:45",
+     "source": "Yahoo",
+     "titre": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
+     "resume": "Investing.com-- Anthropic is in talks with lenders to raise $17 billion to buy advanced artificial intelligence chips from Nvidia, Bloomberg reported on Wednesday, citing people familiar with the matter."
+    },
+    {
+     "date": "2026-12-17 05:20",
+     "source": "Yahoo",
+     "titre": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
+     "resume": "After cheering Nvidia's sell-off, Burry is now betting on its recovery."
+    },
+    {
+     "date": "2026-12-17 04:50",
+     "source": "Yahoo",
+     "titre": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
+     "resume": "The world's leading AI chipmaker is now relatively cheap."
+    },
+    {
+     "date": "2026-12-17 04:41",
+     "source": "Yahoo",
+     "titre": "SanDisk (SNDK) Is Turning Heads Again. Here’s Why",
+     "resume": "SanDisk Corp. (NASDAQ:SNDK) is one of the 10 Stocks Racking Up Double-Digit Gains. SanDisk bounced back by 11.87 percent on Wednesday to finish at $92.01 apiece, mirroring a broader market rally over potential improvements in the US-China semiconductor trade relations. This followed a report from Ch"
+    },
+    {
+     "date": "2026-12-17 04:30",
+     "source": "Yahoo",
+     "titre": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
+     "resume": "Quick Read Counterpoint Research says China’s AI chips are about two years behind Nvidia, but its AI models trail U.S. rivals by only two to four months. Polymarket traders give Nvidia a 17% chance of resuming AI chip shipments to..."
+    },
+    {
+     "date": "2026-12-17 04:25",
+     "source": "Yahoo",
+     "titre": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+     "resume": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market n"
+    },
+    {
+     "date": "2026-12-17 04:08",
+     "source": "Yahoo",
+     "titre": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
+     "resume": "Nvidia reportedly stopped sales of U.S.-approved chips to China as scrutiny mounts."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-17 04:55",
+     "source": "Yahoo",
+     "titre": "MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027",
+     "resume": "The bank’s extreme bear case sees DRAM supply growing nearly twice as fast as demand if AI spending slows."
+    },
+    {
+     "date": "2026-12-17 04:23",
+     "source": "Yahoo",
+     "titre": "Tronox (TROX) Stock Sees Fair Value Cut As Analysts Flag Debt And TiO2 Pressure",
+     "resume": "Tronox Holdings is back under the microscope as analysts trim fair value estimates from about US$3.91 to about US$3.36 and reset price targets into a tighter US$1 to US$4.50 range. The shift reflects a more cautious stance as many firms highlight leverage, an oversupplied titanium dioxide market and"
+    },
+    {
+     "date": "2026-12-17 04:10",
+     "source": "Yahoo",
+     "titre": "Why Wall Street Is Turning Bullish on Coherent Stock",
+     "resume": "Three major brokerages just piled into the same optical networking stock, even as AI spending growth cools. One segment of the business holds nearly all the promised upside, and a hefty cash burn is the catch."
+    },
+    {
+     "date": "2026-12-17 00:07",
+     "source": "Yahoo",
+     "titre": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+     "resume": "Tax-loss selling is about to loosen its grip on the market, according to one CNBC regular. But a bigger force may keep pushing stocks down after the calendar flips, and one IRS rule could quietly cost retirement savers."
+    },
+    {
+     "date": "2026-12-16 23:43",
+     "source": "Yahoo",
+     "titre": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
+     "resume": "Federal prosecutors allege that major banks denied financial services to customers over their political or religious beliefs."
+    },
+    {
+     "date": "2026-12-16 23:18",
+     "source": "Yahoo",
+     "titre": "How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story",
+     "resume": "JPMorgan Chase is contending with rising cybersecurity and AI related threats, a softer outlook for AI driven lending and deposits, and fresh leadership uncertainty after president and COO Daniel Pinto announced his departure. The mix of elevated digital security spending, changing AI investment app"
+    },
+    {
+     "date": "2026-12-16 23:07",
+     "source": "Yahoo",
+     "titre": "Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk",
+     "resume": "A sportsbook app draws from the same checking account that pays your car loan and credit card. A JPMorgan study of states with online betting shows which bill slips first, and Dave Ramsey thinks he knows why."
+    },
+    {
+     "date": "2026-12-16 21:11",
+     "source": "Yahoo",
+     "titre": "Beta Bionics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "IRVINE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Beta Bionics, Inc. (Nasdaq: BBNX), a pioneering leader in the development of advanced diabetes management solutions, today announced that management will present at the 45th Annual J.P. Morgan Healthcare Conference on Wednesday, January 13, 2027, at "
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-16 21:30",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
+     "resume": "NEW BRUNSWICK, N.J., December 16, 2026--Johnson & Johnson (NYSE: JNJ) will host a conference call for investors at 8:30 a.m. (Eastern Time) on Tuesday, January 26th to review fourth-quarter results. Joaquin Duato, Chairman and Chief Executive Officer, Joseph J. Wolk, Executive Vice President and Chi"
+    },
+    {
+     "date": "2026-12-16 19:28",
+     "source": "Yahoo",
+     "titre": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here’s What Each Approach Pays a Month, and Which One Lasts",
+     "resume": "One spouse refuses to sell a single share, while the other says that rule wastes money. With retirement close and $1 million at stake, the monthly gap between their plans is real, but so is a 2022-style market drop that tests both."
+    },
+    {
+     "date": "2026-12-16 19:28",
+     "source": "Yahoo",
+     "titre": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
+     "resume": "Stock Preachers News Commentary - Stocks bounced hard Wednesday afternoon, with all four major indexes higher on the day even as the week-to-date tally stayed negative. The S&P 500 traded at 6,976.03 as of 1:55 p.m. ET Wednesday, up 1.20% on the day but down 1.28% on the week. The Nasdaq Composite g"
+    },
+    {
+     "date": "2026-12-16 19:13",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson (JNJ) Reports Positive Early Data In Rare Blood Cancers",
+     "resume": "Johnson & Johnson (NYSE:JNJ) reported positive Phase 1 data for JNJ-9968, a CALRmut×CD3 T-cell-engaging antibody in essential thrombocythemia. The company shared encouraging Phase 2 results for bleximenib in relapsed or refractory acute myeloid leukemia, an area of high unmet need. Both JNJ-9968 and"
+    },
+    {
+     "date": "2026-12-16 19:07",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson Is Up 21% in a Year. Morgan Stanley Sees Another 21%",
+     "resume": "Key TakeawaysMorgan Stanley raised its Johnson & Johnson price target to $310 from $292 on Dec. 15 and kept its Overweight rating."
+    },
+    {
+     "date": "2026-12-16 19:00",
+     "source": "Yahoo",
+     "titre": "Regeneron could benefit as multiple myeloma treatment shifts towards tolerability, UBS says",
+     "resume": "Regeneron Pharmaceuticals Inc (NASDAQ:REGN) could benefit as multiple myeloma treatment shifts towards better-tolerated drugs, with patients living longer and spending more time on therapy, according to UBS. The bank said Regeneron's investigational BCMA-targeting drug linvoseltamab (linvo)..."
+    },
+    {
+     "date": "2026-12-16 15:47",
+     "source": "Yahoo",
+     "titre": "This Vanguard Bond ETF Yields Over 4.5% but Its Total Return Is Just 1.18% This Year",
+     "resume": "A bond fund that pays monthly can beat a blue-chip dividend stock on safety, yet one tax rule and one payout that never stays put can flip the verdict for retirees. Which income stream actually keeps more of your money?"
+    },
+    {
+     "date": "2026-12-16 15:22",
+     "source": "Yahoo",
+     "titre": "Workforce Analytics Market Outlook 2026-2031 | Privacy and Regulatory Requirements Create Adoption Challenges",
+     "resume": "Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Workforce Analytics - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. The global workforce analytics market is estimated to reach USD 2.92 billion in 2026, up from USD 2"
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
