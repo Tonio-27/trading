@@ -1,16 +1,16 @@
 {
  "resume": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "phase": "essai",
    "debut_compteur": null,
    "depuis_date": "2026-11-30",
-   "valeur_agents_chf": 9745.48,
-   "perf_agents_pct": -2.02,
-   "valeur_reference_chf": 10147.5,
-   "perf_reference_pct": -1.7,
-   "valeur_mixte_chf": 9946.49,
-   "perf_mixte_pct": -1.86,
+   "valeur_agents_chf": 10026.44,
+   "perf_agents_pct": 0.8,
+   "valeur_reference_chf": 10438.5,
+   "perf_reference_pct": 1.12,
+   "valeur_mixte_chf": 10232.47,
+   "perf_mixte_pct": 0.96,
    "part_agents_pct": 50.0,
    "ecart_points": -0.32,
    "objectif_points": 2.0,
@@ -19,7 +19,7 @@
    "positions": 1,
    "ordres_en_attente": 0,
    "operations_executees": 5,
-   "routines_reussies": 38,
+   "routines_reussies": 39,
    "routines_en_panne": 0
   }
  ],
@@ -127,15 +127,23 @@
    "mixte_pct": -1.86,
    "agents_chf": 9745.48,
    "reference_chf": 10147.5
+  },
+  {
+   "date": "2026-12-17",
+   "agents_pct": 0.8,
+   "reference_pct": 1.12,
+   "mixte_pct": 0.96,
+   "agents_chf": 10026.44,
+   "reference_chf": 10438.5
   }
  ],
  "positions": [
   {
    "nom": "ETF MSCI World (SWDA)",
    "quantite": 84,
-   "cours": 132.44,
+   "cours": 136.72,
    "monnaie": "USD",
-   "valeur_chf": 9692.77,
+   "valeur_chf": 9973.73,
    "poids_pct": 99.5
   },
   {
