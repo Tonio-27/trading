@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-18T06:47:13Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-18 02:42",
+     "source": "Yahoo",
+     "titre": "Asian stock markets head into weekend on AI-backed rally",
+     "resume": "Markets across Asia rose Friday as tech firms tracked a standout day on Wall Street fuelled by renewed optimism in the AI buildout, sparking hopes for an end-of-year Santa Claus rally.With the mood towards AI once again positive, Wall Street enjoyed one of its best days for weeks, with the Nasdaq su"
+    },
+    {
+     "date": "2026-12-18 01:13",
+     "source": "Yahoo",
+     "titre": "What Micron Technology (MU) Said on Its Q1 Earnings Call",
+     "resume": "Micron Technology (NASDAQ:MU) expects DRAM markets to remain tighter in 2027 and 2028 than in 2026, even as the memory chipmaker adjusts its NAND outlook and prepares for higher costs from new factory startups, executives said on the company’s fiscal first-quarter 2027 post-earnings call. President"
+    },
+    {
+     "date": "2026-12-18 00:12",
+     "source": "Yahoo",
+     "titre": "Micron Technology Q1 Earnings Call Highlights",
+     "resume": "Micron Technology (NASDAQ:MU) reported record fiscal first-quarter revenue and earnings, as higher memory prices and demand from data centers helped offset signs of weakness in consumer markets. Revenue rose 17% from the prior quarter to $63.6 billion, while non-GAAP diluted earnings per share incr"
+    },
+    {
+     "date": "2026-12-18 00:07",
+     "source": "Yahoo",
+     "titre": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+     "resume": "Three straight days of morning rallies fizzled by the closing bell, a pattern that has surfaced only a handful of times in 36 years. Each earlier case landed in a brutal market, so what does it mean for your Nasdaq-heavy funds now?"
+    },
+    {
+     "date": "2026-12-17 23:19",
+     "source": "Yahoo",
+     "titre": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+     "resume": "Micron Technology announced an expanded partnership with Apple to produce advanced LPDDR5X memory for Apple’s in-house 5G modems at its Manassas, Virginia facility, backed by about $8.5b in purchase commitments and targeted production starting in 2028. The deal ties Apple’s modem roadmap directly to"
+    },
+    {
+     "date": "2026-12-17 23:12",
+     "source": "SeekingAlpha",
+     "titre": "Apple: The Reasons Why It Is Worth Holding For 2027",
+     "resume": "Apple combines growth and shareholder returns with high valuation, iPhone dependence, and macroeconomic concerns."
+    },
+    {
+     "date": "2026-12-17 23:07",
+     "source": "Yahoo",
+     "titre": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+     "resume": "Today, Dec. 17, 2026, Apple edged higher as the broader tech rally pulled investors toward chip and AI names, with memory giant Micron's deal in view."
+    },
+    {
+     "date": "2026-12-17 22:57",
+     "source": "Yahoo",
+     "titre": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
+     "resume": "Some Berkshire board members have seen their role as privilege and relished their ability to interact with Buffett. But they may see their role as more of a job now that Buffett isn’t around."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-18 05:14",
+     "source": "Yahoo",
+     "titre": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+     "resume": "Paychex recently made its WISE workforce intelligence engine available as a connector for Claude, allowing clients to query HCM data in natural language, generate reports and communications, and automate recurring HR and payroll workflows while keeping existing role based permissions in place. The m"
+    },
+    {
+     "date": "2026-12-18 03:47",
+     "source": "Yahoo",
+     "titre": "Businesses have a costly reason to take AI automation seriously",
+     "resume": "The real cost of a digital breakdown often shows up long after the systems come back."
+    },
+    {
+     "date": "2026-12-17 23:22",
+     "source": "Yahoo",
+     "titre": "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+     "resume": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle’s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog."
+    },
+    {
+     "date": "2026-12-17 23:17",
+     "source": "Yahoo",
+     "titre": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
+     "resume": "The Fair Value estimate for Cerebras Systems has shifted from US$210.18 to US$200.92, signaling a modest reset in how analysts are framing upside for the stock. Recent research blends confidence in Q3 delivery, new contracts and capacity plans with caution about sector wide multiple compression in A"
+    },
+    {
+     "date": "2026-12-17 23:17",
+     "source": "Yahoo",
+     "titre": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
+     "resume": "Ben Ungvari says fee-sharing meme coin pairs helped push tokenized stock wallets from 400,000 to 1.9 million."
+    },
+    {
+     "date": "2026-12-17 23:07",
+     "source": "Yahoo",
+     "titre": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+     "resume": "Today, Dec. 17, 2026, Apple edged higher as the broader tech rally pulled investors toward chip and AI names, with memory giant Micron's deal in view."
+    },
+    {
+     "date": "2026-12-17 23:02",
+     "source": "Yahoo",
+     "titre": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+     "resume": "Key TakeawaysGoldman Sachs’ Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better placed than Meta to pass that test, since its cash left after capex has held steady."
+    },
+    {
+     "date": "2026-12-17 22:53",
+     "source": "Yahoo",
+     "titre": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+     "resume": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for mandatory federal antitrust review. The guidance closes a regulatory loophole that major technology firms, "
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-18 05:40",
+     "source": "Yahoo",
+     "titre": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
+     "resume": "S3 Partners founder Bob Sloan believes short covering could fuel further rallies as bearish investors buy back shares to lock in profits."
+    },
+    {
+     "date": "2026-12-18 05:24",
+     "source": "Yahoo",
+     "titre": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?",
+     "resume": "Claiming the loss means going a month without a stock that jumped 31% in one day in November."
+    },
+    {
+     "date": "2026-12-18 05:05",
+     "source": "Yahoo",
+     "titre": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus",
+     "resume": "On Thursday, all three U.S. benchmark indexes closed higher due to a sustained rally in technology stocks."
+    },
+    {
+     "date": "2026-12-18 04:51",
+     "source": "Yahoo",
+     "titre": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
+     "resume": "He cautioned against abandoning AI too soon, highlighting how Google and Amazon shares averaged 146 times their August 2004 prices at their respective 2026 peaks."
+    },
+    {
+     "date": "2026-12-18 04:35",
+     "source": "Yahoo",
+     "titre": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
+     "resume": "Nvidia Corp. (NASDAQ:NVDA) options volume reportedly jumped during Commerce Secretary Howard Lutnick‘s Senate testimony on Thursday, well above the subdued session when CEO Jensen Huang testified. A Tale of Two Hearings About 3.5 million Nvidia options traded during Lutnick’s testimony, compared wit"
+    },
+    {
+     "date": "2026-12-18 04:33",
+     "source": "Yahoo",
+     "titre": "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
+     "resume": "Elon Musk’s brief response has added another layer to an already complicated technology story."
+    },
+    {
+     "date": "2026-12-18 04:23",
+     "source": "Yahoo",
+     "titre": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+     "resume": "TOKYO (AP) — Asian shares were mostly higher Friday following a sharp rally on Wall Street as prices for stock in Nvidia and other companies tied to the artificial intelligence boom surged.Japan's benchmark Nikkei 225 jumped 1."
+    },
+    {
+     "date": "2026-12-18 04:22",
+     "source": "Yahoo",
+     "titre": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results",
+     "resume": "Nvidia has reportedly proposed taking roughly the first $5 per hour and the overseas cloud providers would keep revenue above that level, Bloomberg reported."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-18 04:24",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
+     "resume": "JPMorgan Chase (NYSE:JPM) appointed former U.S. House Speaker Paul Ryan to its board of directors and Risk Committee. Ryan joins as an independent director, adding federal policy and legislative experience to JPMorgan Chase's governance bench. The appointment places a high profile political figure d"
+    },
+    {
+     "date": "2026-12-18 02:17",
+     "source": "Yahoo",
+     "titre": "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
+     "resume": "One sudden reversal exposes a major market crack."
+    },
+    {
+     "date": "2026-12-17 21:30",
+     "source": "Yahoo",
+     "titre": "Cytek Biosciences to present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "FREMONT, Calif., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Cytek Biosciences, Inc. (Nasdaq: CTKB), a leading cell analysis solutions company, today announced the company will be participating in the upcoming 45th Annual J.P. Morgan Healthcare Conference in San Francisco, CA. CEO Wenbin Jiang and CFO William"
+    },
+    {
+     "date": "2026-12-17 21:23",
+     "source": "Yahoo",
+     "titre": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+     "resume": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips."
+    },
+    {
+     "date": "2026-12-17 21:05",
+     "source": "Yahoo",
+     "titre": "Regeneron Announces Presentation at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "TARRYTOWN, N.Y., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Regeneron Pharmaceuticals, Inc. (NASDAQ: REGN) will webcast its presentation at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027. The presentation is scheduled for 2:15 p.m. Pacific Time (5:15 p.m. Eastern Time) and may "
+    },
+    {
+     "date": "2026-12-17 21:02",
+     "source": "Yahoo",
+     "titre": "GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference",
+     "resume": "GRAIL, Inc. (Nasdaq: GRAL), a healthcare company whose mission is to detect cancer early when it can be cured, today announced that company management will present at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Wednesday, Jan. 13 at 11:15 a.m. PT."
+    },
+    {
+     "date": "2026-12-17 20:11",
+     "source": "ChartMill",
+     "titre": "Top Dow Jones Gainers in Today's US Session",
+     "resume": "Dow Jones top gainers in today's US session, led by NVIDIA (NVDA), Alphabet (GOOGL), Cisco (CSCO), Microsoft (MSFT) and Caterpillar (CAT)."
+    },
+    {
+     "date": "2026-12-17 17:40",
+     "source": "ChartMill",
+     "titre": "Dow Jones Top Gainers in Today's US Session: NVIDIA Leads",
+     "resume": "NVIDIA led Dow Jones components in today's US session with a 9.97% gain, while Alphabet, Microsoft and Caterpillar also posted notable advances."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-17 22:36",
+     "source": "Yahoo",
+     "titre": "Nanobiotix Provides Operational Update and Next Steps for the JNJ-1900 (NBTXR3) Development Program",
+     "resume": "PARIS and CAMBRIDGE, Mass., Dec. 17, 2026 (GLOBE NEWSWIRE) -- NANOBIOTIX (Euronext: NANO - NASDAQ: NBTX - the “Company”), a late-stage clinical biotechnology company developing new categories of physics-based nanotherapeutics, today provided an operational update on the JNJ-1900 (NBTXR3)1 global dev"
+    },
+    {
+     "date": "2026-12-17 20:21",
+     "source": "Yahoo",
+     "titre": "Home Depot or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
+     "resume": "Key TakeawaysHome Depot yields 2. 8% and Johnson & Johnson 2."
+    },
+    {
+     "date": "2026-12-17 18:47",
+     "source": "Yahoo",
+     "titre": "Drugmakers, Medical Device Makers and Health Insurers: The Monthly Income From $350,000 in Health Care Dividend Stocks",
+     "resume": "Five health care giants can turn a $350,000 portfolio into a steady monthly check, but each one hides a catch, from patent cliffs to talc lawsuits to a stalled payout. Which trade-offs are you actually buying?"
+    },
+    {
+     "date": "2026-12-17 16:29",
+     "source": "Yahoo",
+     "titre": "Medtronic invests in IVL firm Spectrumedics",
+     "resume": "The agreement gives Medtronic rights to distribute Spectrumedics’ intravascular lithotripsy device internationally and includes an option to acquire the startup."
+    },
+    {
+     "date": "2026-12-17 16:04",
+     "source": "Yahoo",
+     "titre": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+     "resume": "Armed with one of the year’s larger venture funding rounds, the company joins a slew of biotechs in a race to find a better treatment for COPD."
+    },
+    {
+     "date": "2026-12-17 15:47",
+     "source": "Yahoo",
+     "titre": "I Bonds Offer Their Highest Fixed Rate in 20 Years but Dividend Stocks Have a Different Advantage",
+     "resume": "A government-backed bond now out-yields Coca-Cola, Exxon, and PepsiCo, yet yield is only one test of retirement income. Safety, taxes, and a 30-year inflation fight may point retirees toward a different choice."
+    },
+    {
+     "date": "2026-12-17 15:27",
+     "source": "Yahoo",
+     "titre": "How Much Could You Make If Stryker Stock Rebounds?",
+     "resume": "If you own Stryker or have been thinking about buying it, the hard part is knowing whether the fall is over. The stock closed Wednesday, December 16, 2026, about a quarter below its late-February high, back at a price where it has bounced before. Another bounce is possible, but the more recent tries"
+    },
+    {
+     "date": "2026-12-17 14:56",
+     "source": "Yahoo",
+     "titre": "He’ll Retire to Mexico on Dividends. His $600,000 Portfolio Pays in Dollars, but His Bills Will Come in Pesos",
+     "resume": "A retiree's dividend checks never change, yet the same payout can buy thousands fewer pesos in a matter of months. Six income stocks anchor this Mexico plan, but one invisible number decides whether the terrace life holds up."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
