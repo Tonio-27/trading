@@ -38,3 +38,4 @@ date_heure_zurich,type,statut,ordres_passes,ordres_executes,jetons_sous_agents,r
 2026-12-16 22:43,soir,ok,0,1,0,"Placement exécuté : 19 parts de l'ETF de référence à USD 133.20 (CHF 2'204.99, frais CHF 6.74) ; Apple non relevé (erreur 502), titre non détenu."
 2026-12-17 07:54,matin,ok,0,0,330046,"Aucune idée, aucun ordre ; portefeuille investi dans l'ETF de référence."
 2026-12-17 22:41,soir,ok,0,0,0,Aucun ordre en attente ; 2 titres non utilisables (non détenus).
+2026-12-18 07:54,matin,ok,0,0,327501,"Aucune idée, aucun ordre ; portefeuille investi dans l'ETF de référence."
