@@ -40,3 +40,11 @@ Relues à chaque lancement. On ajoute en bas, on n'efface jamais.
 - Situation : Microsoft acheté le 10.12 à USD 453.41 parce qu'il était 17.6 % sous son plus haut ; il a perdu 3 % de plus en deux jours, avec toute la technologie (Wall Street environ −3 % le 10.12), sans nouvelle propre.
 - La prochaine fois : quand un titre est en retrait en même temps que tout son secteur, vérifier que la thèse est propre au titre et pas seulement « le secteur va remonter » ; sinon un ETF du secteur coûte moins cher et répartit le risque.
 - Cas à l'appui : décision et fiche de risques du 10.12. Statut : à confirmer (un seul cas, deux jours de recul).
+- L-06, ligne du 18.12.2026 : **confirmée** par Microsoft — achetée le 10.12 pendant la baisse de toute la technologie, a baissé avec elle jusqu'au seuil de sortie (15.12), puis est remontée avec elle (USD 452.44 le 18.12). Deux cas : statut « appuyée par 2 cas ».
+- L-01, ligne du 18.12.2026 : **nuancée** — la journée en liquidités du 15 au 16.12 (argent de Microsoft) a rapporté +0.15 point, parce que le marché a baissé ce jour-là. Un seul jour : ne change rien à la leçon.
+
+## L-07 — 18.12.2026 — Un seuil de sortie trop proche de la variation habituelle se déclenche sur un simple mouvement du secteur
+- Situation : seuil de sortie de Microsoft fixé à USD 430, soit −5.2 % du prix d'achat, pour un titre qui varie d'environ ±2.2 % par jour (fiche d'historique). Deux mauvaises séances de la technologie l'ont déclenché le 14.12 ; trois jours plus tard le titre était revenu au prix d'achat. Le critère relatif (5 points de retard sur l'ETF) n'a jamais été atteint.
+- Ce qu'on a fait : appliqué la règle écrite d'avance (juste en soi : on ne déplace pas un critère après coup). Coût de la sortie par rapport à garder le titre : environ CHF 10, plus CHF 2.61 de frais.
+- La prochaine fois : fixer le seuil de sortie en fonction de la variation habituelle du titre (au moins 3 à 4 fois sa variation journalière) et de préférence par rapport à la référence, pour ne pas vendre sur un mouvement de tout le marché.
+- Cas à l'appui : décisions du 10.12 et du 15.12.2026. Statut : à confirmer (un seul cas).
