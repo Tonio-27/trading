@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-21T06:47:04Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-21 03:42",
+     "source": "Yahoo",
+     "titre": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+     "resume": "Investing.com -- Asian stocks edged higher on Monday, tracking Wall Street’s recovery as renewed optimism around artificial intelligence supported technology shares, while investors largely looked past fresh US efforts to restrict China’s access to advanced chips."
+    },
+    {
+     "date": "2026-12-21 02:38",
+     "source": "Yahoo",
+     "titre": "Asian stocks start week on front foot to extend rebound",
+     "resume": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a strong Friday on Wall Street that saw the Nasdaq pile on almost two percent and the"
+    },
+    {
+     "date": "2026-12-20 22:09",
+     "source": "Yahoo",
+     "titre": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
+     "resume": "Robert Kiyosaki's bplist00 post on X fuels AI fears after his crypto exit. Weigh bear and bull cases against current cryptography facts."
+    },
+    {
+     "date": "2026-12-20 18:30",
+     "source": "Yahoo",
+     "titre": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
+     "resume": "Micron has the earnings momentum and a major Apple deal, but the missing contract details could limit its stock’s upside."
+    },
+    {
+     "date": "2026-12-20 18:07",
+     "source": "Yahoo",
+     "titre": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+     "resume": "Consumer sentiment just hit its best reading in ten months, and Wall Street is cheering. Retirees living off a seven-figure portfolio should look past the headline to a quieter statistic buried in the same survey, one that shapes what their savings can buy."
+    },
+    {
+     "date": "2026-12-20 17:03",
+     "source": "Yahoo",
+     "titre": "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
+     "resume": "A retiree with $400,000 wants a paycheck that lands every month, but this fund's checks have swung by hundreds of dollars within a single year. What does the payout really look like, and what does the big number leave out?"
+    },
+    {
+     "date": "2026-12-20 13:05",
+     "source": "Yahoo",
+     "titre": "Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy?",
+     "resume": "Key TakeawaysDan Ives named Apple his single best buy and said AI will make up 15% to 20% of its services within two to three years. On fiscal 2026’s services revenue, that comes to about $18 billion to $25 billion a year."
+    },
+    {
+     "date": "2026-12-20 12:30",
+     "source": "Yahoo",
+     "titre": "Jeff Bezos and Liverpool: Is Silicon Valley coming for football?",
+     "resume": "Nobody can create another Liverpool FC."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-21 04:13",
+     "source": "Yahoo",
+     "titre": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’",
+     "resume": "Microsoft Corp. (NASDAQ:MSFT) CEO Satya Nadella warned that defenders cannot keep up as artificial intelligence makes cyberattacks cheaper and faster, and called for a structural edge to close the gap. Attackers Move Faster Than Fixes In a post on X Sunday, Nadella pointed to JPMorgan Chase & Co. CE"
+    },
+    {
+     "date": "2026-12-20 22:22",
+     "source": "SeekingAlpha",
+     "titre": "Tracking Philippe Laffont's Coatue Management Portfolio - Q3 2026 Update",
+     "resume": "Coatue Management's 13F portfolio rose from approximately $48.6 billion to $54.5 billion in Q3 2026; its five largest positions made up roughly 33%."
+    },
+    {
+     "date": "2026-12-20 21:41",
+     "source": "SeekingAlpha",
+     "titre": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
+     "resume": "Nvidia and chip stocks rebounded, but the AI rally still needs to prove durable; hyperscalers could recover toward prior highs in January and February."
+    },
+    {
+     "date": "2026-12-20 18:17",
+     "source": "Yahoo",
+     "titre": "CrowdStrike leads a stock rally few saw coming",
+     "resume": "Two big banks made bullish calls on CrowdStrike."
+    },
+    {
+     "date": "2026-12-20 17:35",
+     "source": "Yahoo",
+     "titre": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
+     "resume": "Constellation and Vistra could both gain as AI lifts electricity demand, but their different strategies may lead to different outcomes for investors."
+    },
+    {
+     "date": "2026-12-20 17:13",
+     "source": "Yahoo",
+     "titre": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
+     "resume": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruption, and the financial payoff is far less direct than investors might assume."
+    },
+    {
+     "date": "2026-12-20 17:03",
+     "source": "Yahoo",
+     "titre": "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
+     "resume": "A retiree with $400,000 wants a paycheck that lands every month, but this fund's checks have swung by hundreds of dollars within a single year. What does the payout really look like, and what does the big number leave out?"
+    },
+    {
+     "date": "2026-12-20 16:30",
+     "source": "Yahoo",
+     "titre": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
+     "resume": "IREN's $9.7 billion Microsoft deal is worth nearly twice the company on paper, but delays, losses, and a $6 billion funding gap explain why the stock has crashed over 80%."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-21 05:49",
+     "source": "Yahoo",
+     "titre": "‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against Its Debt",
+     "resume": "Eisman warned that an AI-driven credit crunch could trigger a recession and a deeper consumer crisis."
+    },
+    {
+     "date": "2026-12-21 05:03",
+     "source": "Yahoo",
+     "titre": "Nvidia stock faces an $80 billion question",
+     "resume": "Behind booming chip sales lies one big catch."
+    },
+    {
+     "date": "2026-12-21 04:50",
+     "source": "Yahoo",
+     "titre": "Home Depot Stock in 2030: The Bull, Base, and Bear Cases",
+     "resume": "What investors are willing to pay for this retailer’s earnings could matter more than a housing recovery."
+    },
+    {
+     "date": "2026-12-21 04:20",
+     "source": "Yahoo",
+     "titre": "A Once-in-a-Decade Opportunity: 1 Dividend King Trading at Its Lowest Price Since 2013",
+     "resume": "Hormel's stock is back to 2013 prices while its dividend is about 3.5 times bigger, and I think that gap deserves a close look from patient income investors."
+    },
+    {
+     "date": "2026-12-21 03:31",
+     "source": "Yahoo",
+     "titre": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
+     "resume": "Bernstein said Nvidia would see several advantages over cloud players if it rented its own chips."
+    },
+    {
+     "date": "2026-12-21 03:30",
+     "source": "Yahoo",
+     "titre": "Bernie Sanders Says 'Extraordinary Danger' to Humanity Demands AI Nationalization: Calls Out 'Irresponsible and Greedy Big Tech Oligarchs'",
+     "resume": "Quick Read Sen. Bernie Sanders (I-Vt.) is calling for nationalizing the artificial intelligence industry, arguing that its rapid growth poses an extraordinary danger to society and that its benefits should extend beyond wealthy technology executives. Sanders amplified an argument from..."
+    },
+    {
+     "date": "2026-12-21 02:47",
+     "source": "Yahoo",
+     "titre": "Jim Cramer names 3 crushed stocks to buy amid market sell-off",
+     "resume": "Three bruised leaders now offer a sturdier setup."
+    },
+    {
+     "date": "2026-12-21 02:38",
+     "source": "Yahoo",
+     "titre": "Asian stocks start week on front foot to extend rebound",
+     "resume": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a strong Friday on Wall Street that saw the Nasdaq pile on almost two percent and the"
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-21 03:20",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase’s $32 Billion Cushion Against Bad Loans",
+     "resume": "This financial giant appears ready for a weaker economy, and its reserves are only part of the reason."
+    },
+    {
+     "date": "2026-12-21 01:30",
+     "source": "Yahoo",
+     "titre": "Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report",
+     "resume": "Quick Read JPMorgan CEO Jamie Dimon is accelerating the bank’s shift to quantum-resistant encryption, targeting July 1, 2027, for upgrades to key systems as concerns grow over future cybersecurity threats. The transition comes after warnings from the National Security Agency..."
+    },
+    {
+     "date": "2026-12-20 17:36",
+     "source": "Yahoo",
+     "titre": "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway",
+     "resume": "Key TakeawaysJPMorgan upgraded Wells Fargo to Overweight on December 17, two days after the stock touched a 52-week low, and kept its $92 price target. JPMorgan called Wells Fargo’s efficiency ratio “the weakest in our coverage universe,” and that gap is exactly the improvement it is betting on."
+    },
+    {
+     "date": "2026-12-20 16:07",
+     "source": "Yahoo",
+     "titre": "Goldman Sachs Has Raised Its Dividend Over 7-Fold in 10 Years. Here’s What $100,000 Pays Retirees Now",
+     "resume": "Goldman's dividend growth looks spectacular, but the income it hands retirees today is modest, and one shrinking buffer could decide whether the raises continue. Here is the number to watch before you buy."
+    },
+    {
+     "date": "2026-12-20 15:23",
+     "source": "Yahoo",
+     "titre": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+     "resume": "Index funds had to buy Anthropic before Monday, and the stock ran hard into the deadline. History shows what often happens to Nasdaq-100 newcomers once the forced buyers finish, and a lock-up calendar could make this debut harder."
+    },
+    {
+     "date": "2026-12-20 10:49",
+     "source": "Yahoo",
+     "titre": "Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang",
+     "resume": "Key TakeawaysThe Justice Department’s Dec. 16 debanking report named JPMorgan, Bank of America, Wells Fargo, Capital One and TD."
+    },
+    {
+     "date": "2026-12-20 08:09",
+     "source": "Yahoo",
+     "titre": "Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious",
+     "resume": "Amarin is back in focus after JPMorgan reset its modeled fair value from US$12.50 to US$10.00, a roughly 20% cut that reshapes how some investors may think about the stock. The new US$10.00 price target sits alongside more cautious analyst commentary that factors in updated assumptions and closer at"
+    },
+    {
+     "date": "2026-12-20 07:31",
+     "source": "Yahoo",
+     "titre": "U.S. Senate confirms Trump’s CFPB pick as major workforce cuts loom",
+     "resume": "Investing.com -- The U.S. Senate on Sunday confirmed Capital One executive Brian Johnson to lead the Consumer Financial Protection Bureau (CFPB), reviving uncertainty over the agency’s future."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-20 22:07",
+     "source": "Yahoo",
+     "titre": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
+     "resume": "A failed stroke trial rattled one of the biggest dividend payers in pharma, while its rival quietly lined up a bigger payout. Which income stock deserves a retiree's money depends on a trade-off most yield hunters overlook."
+    },
+    {
+     "date": "2026-12-20 17:34",
+     "source": "Yahoo",
+     "titre": "Did Johnson & Johnson Beat the S&P 500 Over a Decade? $1,000 From 2016 Is Worth Less Than $3,000 Today",
+     "resume": "Johnson & Johnson hiked its dividend every year, dodged a talc bankruptcy ruling, and spun off Kenvue, yet one benchmark kept pulling ahead. Find out when the stock finally broke through and whether this year's surge can last."
+    },
+    {
+     "date": "2026-12-20 15:14",
+     "source": "Yahoo",
+     "titre": "At 80, She Never Wants to Sell a Share Again. How a $600,000 Portfolio Built Only for Income Covers Her Bills",
+     "resume": "She has weathered every crash and refuses to sell another share, so her $600,000 must pay the bills on its own. Chasing big yields could shrink her paycheck, and one quieter choice may protect her heirs."
+    },
+    {
+     "date": "2026-12-20 03:29",
+     "source": "SeekingAlpha",
+     "titre": "Top Value Biotechs To Accumulate In 2027",
+     "resume": "I favor six ex-US, ex-China biotech platforms offering value through licensing milestones and royalties rather than relying on acquisition."
+    },
+    {
+     "date": "2026-12-19 20:06",
+     "source": "Yahoo",
+     "titre": "Why Is Johnson & Johnson (JNJ) Backing $285 Million In Biologics And Robotics?",
+     "resume": "Johnson & Johnson (NYSE: JNJ) backed Airfield Bio's US$285m launch focused on biologic therapies for COPD and asthma. The company reported positive clinical results for its OTTAVAT robotic surgical system in bariatric procedures, highlighting safety outcomes. Support for Airfield Bio extends Johnson"
+    },
+    {
+     "date": "2026-12-19 19:08",
+     "source": "Yahoo",
+     "titre": "Their House Is Paid Off and Two Pensions Cover the Bills. A $350,000 Dividend Portfolio Is Their Travel Fund",
+     "resume": "With the house paid off and two pensions covering every bill, this couple can chase growth instead of yield. But pension income quietly reshapes their tax bill, and one Medicare surcharge line could change how they spend those dividends."
+    },
+    {
+     "date": "2026-12-19 18:07",
+     "source": "Yahoo",
+     "titre": "The Same $2,000 Monthly Dividend Check Can Take Very Different Nest Eggs. Four Portfolios, Four Price Tags",
+     "resume": "Two investors chase the same $2,000 monthly dividend check, yet one needs far less money to get there. The cheaper route hides a trade-off that could matter more than the price tag once rates, taxes, and inflation enter the picture."
+    },
+    {
+     "date": "2026-12-19 15:07",
+     "source": "Yahoo",
+     "titre": "Retirees Can Lock In $52,000 a Year From $1 Million in 30-Year Treasuries. Here’s What Dividend Stocks Pay by 2056",
+     "resume": "A Treasury coupon can't be cut, but it can't grow either. Six dividend payers offer the opposite bargain, and the gap between safe, growing, and risky income may decide how a retiree's next three decades look."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
