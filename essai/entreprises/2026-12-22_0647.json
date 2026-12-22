@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-22T06:47:10Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-22 02:03",
+     "source": "Yahoo",
+     "titre": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+     "resume": "Buffett's famous one-sentence portfolio came with a brand name attached, but the two funds that copy it here carry a quirk he never mentioned. One sleeve is shorter than he described, and the other rides almost entirely on stocks."
+    },
+    {
+     "date": "2026-12-21 23:20",
+     "source": "Yahoo",
+     "titre": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+     "resume": "Apple may be moving in the right direction, but it could be too early."
+    },
+    {
+     "date": "2026-12-21 21:51",
+     "source": "Yahoo",
+     "titre": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+     "resume": "Apple rewarded patient shareholders handsomely, but the same stock now trades at a premium with memory costs squeezing margins and a new CEO betting on foldables and Siri AI. Can the next decade possibly keep pace?"
+    },
+    {
+     "date": "2026-12-21 21:37",
+     "source": "Yahoo",
+     "titre": "Cybersecurity firm warns iPhone users to act now to avoid hacks",
+     "resume": "Kaspersky identifies exploit kits targeting vulnerable iPhones to hack online wallets."
+    },
+    {
+     "date": "2026-12-21 20:50",
+     "source": "Yahoo",
+     "titre": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
+     "resume": "Securing a critical component years in advance is smart, but it might not help shareholders anytime soon."
+    },
+    {
+     "date": "2026-12-21 20:06",
+     "source": "Yahoo",
+     "titre": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?",
+     "resume": "Apple (NasdaqGS:AAPL) will let rival smartwatches reply to iPhone notifications in Japan, loosening a long held Apple Watch advantage. The change follows similar functionality adjustments Apple made for users in the European Union under regional regulatory pressure. Third party wearable makers gain "
+    },
+    {
+     "date": "2026-12-21 20:00",
+     "source": "Yahoo",
+     "titre": "VOO Lost 93% Measured In Nvidia Over Ten Years",
+     "resume": "Over ten years, $10,000 in VOO became $38,000 with dividends, while the same money in Nvidia became $574,000, so measured in Nvidia the fund lost 93%. But the fund owned Nvidia before it became a star: at the end of 2019 it was 0.54% of VOO, and today it is 5.82%, or $58,200 of every $1 million in t"
+    },
+    {
+     "date": "2026-12-21 19:52",
+     "source": "Yahoo",
+     "titre": "Last chance for millions of iPhone buyers to claim cash from Apple’s $250M Siri settlement",
+     "resume": "Apple has been accused of misleading consumers about the artificial intelligence capabilities of its Siri voice assistant."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-22 02:09",
+     "source": "Yahoo",
+     "titre": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+     "resume": "In recent days, Microsoft CEO Satya Nadella has warned that AI driven cyberattacks are raising security costs, calling this a potential permanent tax on businesses and urging tighter controls on powerful models alongside earlier access for defenders. These comments spotlight Microsoft’s effort to fu"
+    },
+    {
+     "date": "2026-12-22 01:17",
+     "source": "Yahoo",
+     "titre": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+     "resume": "Microsoft AI chief Mustafa Suleyman said Britain should \"massively increase inheritance tax\" so most people start \"broadly afresh.\" Under U.S. law today, a 68-year-old widow with $2 million owes no federal estate tax, and her two children's main tax is about $264,000 of income tax on her IRA, spread"
+    },
+    {
+     "date": "2026-12-22 01:09",
+     "source": "Yahoo",
+     "titre": "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
+     "resume": "AI-driven cyber threats are moving faster than many defenses, and Microsoft’s public push for tougher rules and “verification by design” has turned cybersecurity and software verification from a niche interest into front-page risk. Investors are now watching which businesses could benefit from that "
+    },
+    {
+     "date": "2026-12-22 00:05",
+     "source": "Yahoo",
+     "titre": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+     "resume": "The special committees of the respective companies could not come to a comprehensive agreement."
+    },
+    {
+     "date": "2026-12-21 22:20",
+     "source": "Yahoo",
+     "titre": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+     "resume": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026."
+    },
+    {
+     "date": "2026-12-21 21:55",
+     "source": "Yahoo",
+     "titre": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+     "resume": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+     "date": "2026-12-21 21:50",
+     "source": "Yahoo",
+     "titre": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+     "resume": "Key TakeawaysCloudflare shares rose 6% today after Microsoft CEO Satya Nadella warned that AI could make cyber defense a “permanent tax” on businesses. CrowdStrike, Zscaler and Fortinet rose on the same warning, but Cloudflare’s 39% revenue growth is faster than any of theirs."
+    },
+    {
+     "date": "2026-12-21 21:36",
+     "source": "Yahoo",
+     "titre": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
+     "resume": "Key TakeawaysJPMorgan Asset Management’s Oksana Aronov said the real limit on AI spending is how fast the payoff arrives, after the Fed raised rates for the second time this year on Dec. 9."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-22 05:10",
+     "source": "Yahoo",
+     "titre": "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+     "resume": "On the surface, NVIDIA’s story over the period looked reassuring. Quarterly figures on record showed revenue at US$115.8b and net income at US$65.3b, with net margin slightly higher than a year earlier. Investors who held NVIDIA from the start of the year are down 24.8%, including dividends. If you "
+    },
+    {
+     "date": "2026-12-22 05:04",
+     "source": "Yahoo",
+     "titre": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
+     "resume": "Investing.com -- Tansun Technology shares fell on Tuesday after China’s securities regulator imposed penalties on the fintech company and two executives over the way it disclosed an agreement to purchase Nvidia chips."
+    },
+    {
+     "date": "2026-12-22 04:46",
+     "source": "Yahoo",
+     "titre": "Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup",
+     "resume": "Investor activists are pushing Nvidia Corp. (NASDAQ:NVDA) to strengthen board accountability and disclose lobbying expenses, adding fresh scrutiny to CEO Jensen Huang and the chipmaker’s China-related national security challenges. NVDA Shareholders Demand Transparency Activists submitted two shareho"
+    },
+    {
+     "date": "2026-12-22 04:44",
+     "source": "Yahoo",
+     "titre": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+     "resume": "Nvidia, Anthropic, and SpaceX could all outperform in 2027."
+    },
+    {
+     "date": "2026-12-22 04:34",
+     "source": "Yahoo",
+     "titre": "‘Why Do Democrats Hate Him So Much?’ Tech Analyst Defends Jensen Huang Amid Nvidia-Hugging Face Deal Backlash",
+     "resume": "Tech analyst Daniel Newman pushed back on Democratic senators’ call for a Justice Department look at Nvidia Corp.‘s (NASDAQ:NVDA) planned $12.93 billion Hugging Face acquisition, calling it a policy-driven effort to take over artificial intelligence. Newman Fires Back Newman, the CEO of Futurum Grou"
+    },
+    {
+     "date": "2026-12-22 04:33",
+     "source": "Yahoo",
+     "titre": "Howard Lutnick gives Nvidia stock investors a reason to cheer",
+     "resume": "The chip index tells a different story about Lutnick’s testimony than the headlines did."
+    },
+    {
+     "date": "2026-12-22 04:18",
+     "source": "Yahoo",
+     "titre": "Asian shares mostly fall after US approves chip exports controls on China",
+     "resume": "HONG KONG (AP) — Shares mostly fell in Asia on Tuesday, despite gains on Wall Street, after the U. Congress passed restrictions on chip exports to China."
+    },
+    {
+     "date": "2026-12-22 04:07",
+     "source": "Yahoo",
+     "titre": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
+     "resume": "Through its ARK Innovation ETF, Cathie Wood’s asset management firm purchased 570,260 shares in Archer Aviation worth $1.7 million on Monday."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-21 23:51",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+     "resume": "JPMorgan Chase & Co (JPM) and Bank of America Corp. (BAC) will keep their current surcharges for glo"
+    },
+    {
+     "date": "2026-12-21 23:30",
+     "source": "Yahoo",
+     "titre": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+     "resume": "Investing.com -- The Federal Reserve announced Monday that it will cap 2027 capital surcharges for JPMorgan Chase & Co (NYSE:JPM) and Bank of America Corp (NYSE:BAC) at 2026 levels, sparing both lenders from scheduled increases next year. The temporary freeze keeps the additional buffer flat through"
+    },
+    {
+     "date": "2026-12-21 22:36",
+     "source": "SeekingAlpha",
+     "titre": "JPMorgan Chase Series GG Preferreds: Attractive Income From A Strong Credit Profile",
+     "resume": "The bull case for JPMorgan Chase: Series GG preferreds yield 6.8% near $17.47, roughly 30% below par, with about a 14.5-year modified duration."
+    },
+    {
+     "date": "2026-12-21 21:30",
+     "source": "Yahoo",
+     "titre": "GMR Solutions Inc. to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "LEWISVILLE, Texas, December 21, 2026--GMR Solutions Inc. (NYSE: GMRS), the nation’s largest provider of emergency medical services, today announced that Company management will present at the 45th Annual J.P. Morgan Healthcare Conference on Wednesday, January 13, 2027 at 7:30 a.m. Pacific Time. A li"
+    },
+    {
+     "date": "2026-12-21 21:05",
+     "source": "Yahoo",
+     "titre": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "Jazz Pharmaceuticals plc (NASDAQ: JAZZ) today announced that company management will participate in the 45th Annual J.P. Morgan Healthcare Conference. Renee Gala, president and chief executive officer of Jazz Pharmaceuticals, will provide an overview of the company's strategy and a business update o"
+    },
+    {
+     "date": "2026-12-21 19:53",
+     "source": "SeekingAlpha",
+     "titre": "Tracking Ole Andreas Halvorsen's Viking Global Portfolio - Q3 2026 Update",
+     "resume": "Viking Globalâs 13F portfolio fell from $35.1B to $32.7B in Q3 2026, while holdings declined from 90 to 79; Mastercard became a 2.50% stake."
+    },
+    {
+     "date": "2026-12-21 17:59",
+     "source": "Yahoo",
+     "titre": "Elon Musk’s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here’s the One Shift Behind the Call",
+     "resume": "SpaceX now earns more from AI compute than from rockets or Starlink, and one JPMorgan analyst thinks that pivot justifies a price far beyond what Wall Street expects. The math behind it hinges on a single bet Musk keeps repeating."
+    },
+    {
+     "date": "2026-12-21 16:24",
+     "source": "Yahoo",
+     "titre": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
+     "resume": "Broadcom Leads JPMorgan's 2027 Chip Picks as Custom AI Processors Gain Ground"
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-21 20:47",
+     "source": "Yahoo",
+     "titre": "Here’s What $300,000 in 3 Big Pharma Dividend Stocks Pays Retirees Each Month in 2027",
+     "resume": "Three drugmakers face a patent cliff, talc litigation, and pricing fights, yet their checks keep coming. One of them pays only eight months a year, and the gaps matter more than most retirees expect."
+    },
+    {
+     "date": "2026-12-21 19:47",
+     "source": "Yahoo",
+     "titre": "Here’s What $300,000 in Coca-Cola, Johnson & Johnson and PepsiCo Pays Retirees Each Month",
+     "resume": "One of these three dividend staples pays roughly half the income, while another holds a rare AAA credit rating. Before you split your nest egg evenly, see which risks hide behind each familiar brand and why the checks arrive in clusters."
+    },
+    {
+     "date": "2026-12-21 18:00",
+     "source": "Yahoo",
+     "titre": "How Much You Need Invested to Collect $1,000 a Month From These Dividend Stocks",
+     "resume": "Chasing a bigger yield can shrink the check you need to write, but one popular double-digit payer just slashed its dividend and left income-focused investors short. Before you size a position, see which tier actually protects your $12,000 a year."
+    },
+    {
+     "date": "2026-12-21 16:00",
+     "source": "Yahoo",
+     "titre": "How Much Eli Lilly Stock Should You Own Now?",
+     "resume": "Eli Lilly stock is priced richly, though it is no longer at the extremes of recent years. At Friday's close of $1,315, you were paying about 43 times what the company earned per share over the past four quarters. Three times since the start of 2019, the stock fell somewhere between about 23% and 35%"
+    },
+    {
+     "date": "2026-12-21 15:49",
+     "source": "Yahoo",
+     "titre": "NBTX Stock Sinks on Revised Timeline for J&J-Partnered Cancer Drug",
+     "resume": "Nanobiotix's shares tumble after the pivotal JNJ-1900 study's primary completion shifted to late 2028."
+    },
+    {
+     "date": "2026-12-21 15:41",
+     "source": "Yahoo",
+     "titre": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+     "resume": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected."
+    },
+    {
+     "date": "2026-12-21 14:55",
+     "source": "Yahoo",
+     "titre": "Veraxa Biotech stock rises on J&J T-cell engager deal",
+     "resume": "Investing.com -- Veraxa Biotech AG (NASDAQ:VRXA) stock rose 3.9% in premarket trading Monday after the company announced a strategic collaboration agreement with Johnson & Johnson (NYSE:JNJ) to develop multiple T-cell engager (TCE) therapeutics."
+    },
+    {
+     "date": "2026-12-21 14:49",
+     "source": "Yahoo",
+     "titre": "AstraZeneca Looks to Rekindle Pipeline Momentum in 2027",
+     "resume": "AZN eyes a pipeline comeback in 2027 with more than 20 key phase III readouts following clinical setbacks in 2026."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
