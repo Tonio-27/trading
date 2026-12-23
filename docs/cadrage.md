@@ -148,6 +148,7 @@
 | D-69 | Comparaison aussi mesurée depuis que les agents sont investis (clôture du 30.11.2026, réglage `comparaison_depuis`), sur le tableau de bord et dans les bilans, en plus de la mesure depuis le départ. | 5.12.2026 |
 | D-70 | L'essai est prolongé de plusieurs semaines, sur décision d'Antoine, pour être sûr du fonctionnement avant le départ du compteur des 6 mois. Le GO du compteur reste à donner par Antoine. | 5.12.2026 |
 | D-71 | Sur décision d'Antoine : la comparaison avec la référence se fait **toujours et uniquement depuis que les agents sont investis** (clôture du 30.11.2026 pour l'essai ; au départ du compteur, la date du placement initial). Le tableau de bord, les bilans et les notifications ne montrent plus l'écart depuis le départ. Le journal et les comptes restent complets. Remplace D-69. | 11.12.2026 |
+| D-72 | Sur décision d'Antoine (23.12.2026), propositions P-07 à P-09 appliquées. P-07 (outil) : l'ETF santé européenne est retiré de la liste (42 titres) ; `outils/prix.py` rend « non utilisable » un titre suisse sans cours à la dernière séance, reprend le matin la vraie clôture précédente dans le relevé d'une séance antérieure, et signale sans bloquer un cours inchangé. P-08 (méthode) : une idée engage au moins CHF 1'500, préférence aux titres en francs, gain espéré d'au moins 2 fois les frais du cycle complet (4 ordres). P-09 (méthode) : sortie d'abord sur un retard en points sur l'ETF ; seuil en prix à au moins 3 fois la variation d'un jour habituelle. Valables pour l'avenir seulement. | 23.12.2026 |
 
 ## Points ouverts
 

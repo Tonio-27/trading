@@ -36,13 +36,14 @@
 - `outils/compta.py` : commandes `init`, `ordre`, `executer`, `etat`, `verifier`. Les données vivent dans `donnees/` (journal, état, performance).
 - Le journal `donnees/journal.jsonl` ne se modifie jamais à la main : `python3 outils/compta.py verifier` détecte toute retouche.
 - Frais : `outils/frais.json` (tarifs Interactive Brokers relevés le 22.11.2026). Un changement de tarif ne vaut que pour les opérations futures.
-- Tests : `python3 outils/test_compta.py`, `test_ordres.py`, `test_previsions.py` et `test_origine.py` doivent tous afficher « TOUT EST JUSTE » avant toute mise en service d'une modification.
+- Tests : `python3 outils/test_compta.py`, `test_ordres.py`, `test_previsions.py`, `test_origine.py` et `test_prix.py` (contrôles P-07 rejoués sur les vrais relevés de `essai/prix/`) doivent tous afficher « TOUT EST JUSTE » avant toute mise en service d'une modification.
 - Ordres : `--limite` (cours limité), `--financer-par` (vente automatique d'ETF pour financer un achat), `--maximum` (placement de toutes les liquidités dans l'ETF de référence).
 
 ## Information des agents
 - Sites lisibles et règle de confiance : `equipe/sources.md`. Lecture d'une page : `python3 outils/lire.py ADRESSE`.
 - Résultats et presse des actions américaines : `python3 outils/entreprises.py D/titres.json D/entreprises` (clé Finnhub de l'environnement).
 - Notation des prévisions et des paris : `outils/previsions.py` (`importer` lit les lignes « PRÉVISION : » et « PARI : » dans les fichiers des agents, `noter` les compare à la réalité, `ajouter` pour une saisie à la main). Tests : `python3 outils/test_previsions.py`.
+- Contrôles du relevé (P-07, D-72) : dans `outils/prix.py`, `comparer_releve()` — un titre suisse dont la date de cours est en retard sur la majorité est « non utilisable » ; le matin, la « clôture précédente » renvoyée par la bourse suisse égale la clôture du jour, le programme reprend donc la vraie dans le dernier relevé d'une séance antérieure (`cloture_precedente_source`) ; un cours inchangé n'est qu'une « remarque ». Hors des heures des routines (bourse ouverte), des titres peu échangés peuvent apparaître « non utilisables » : c'est normal.
 - Historique des cours sur 10 ans : `python3 outils/historique.py D/titres.json D/historique` (durée : `ANNEES` en tête du programme).
 - Origine du résultat : `python3 outils/origine.py noter D` chaque soir, `python3 outils/origine.py rapport D` pour le bilan. Test : `python3 outils/test_origine.py`.
 

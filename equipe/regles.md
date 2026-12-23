@@ -13,6 +13,18 @@ Argent **fictif**. Aucun ordre réel, aucune connexion à un courtier.
 - Une idée d'achat est financée par la vente d'une partie de cet ETF (le programme calcule lui-même combien de parts vendre).
 - Garder plus de 5 % du portefeuille en liquidités est un **pari baissier** : il doit être écrit dans la décision du jour, appuyé par une prévision « marche » où le scénario défavorable est plus probable que le favorable, et accepté par le Gestionnaire de risques. Il vaut 5 jours de bourse, puis doit être renouvelé.
 
+## Taille et frais d'une idée (P-08, D-72)
+- Une idée engage **au moins CHF 1'500** : en dessous, ses frais pèsent trop lourd pour espérer battre l'ETF.
+- À idée égale, préférer un titre coté en **francs** (pas de frais de change).
+- Compter les frais du **cycle complet** : vente d'ETF, achat, revente, rachat d'ETF, soit 4 ordres, environ CHF 20 à 25
+  (mesuré : CHF 25 pour l'idée Microsoft, 10 au 16.12.2026). Une idée dont le gain espéré n'atteint pas **au moins 2 fois** ces frais
+  est écartée d'office.
+
+## Sortie d'une position (P-09, D-72)
+- Le critère de sortie principal est **relatif** : un retard fixé en points sur l'ETF de référence depuis l'entrée (par exemple 5 points).
+- Un seuil en prix est permis en plus, mais il doit être à **au moins 3 fois la variation d'un jour habituelle** du titre
+  (fiche d'historique) sous le prix d'entrée, pour ne pas vendre sur un simple mouvement de tout le marché (leçon L-07).
+
 ## Honnêteté
 - Les agents ne calculent rien : valeur, frais, change et performance viennent de `outils/compta.py`.
 - Aucun prix cité de mémoire. Un prix vient du relevé du jour (`<dossier>/prix/`), avec sa date.
@@ -22,6 +34,6 @@ Argent **fictif**. Aucun ordre réel, aucune connexion à un courtier.
 
 ## Esprit
 - Objectif : battre l'ETF MSCI World d'au moins 2 points sur 6 mois, frais compris.
-- « Ne rien faire » est la décision normale. Une opération doit justifier que le gain espéré dépasse nettement ses frais (compter CHF 5 à 7 par ordre, soit un aller-retour d'environ CHF 12).
+- « Ne rien faire » est la décision normale. Une opération doit justifier que le gain espéré dépasse nettement ses frais (compter CHF 5 à 7 par ordre ; une idée complète coûte 4 ordres, voir « Taille et frais d'une idée »).
 - Horizon : semaines à mois. Pas d'achat-vente dans la journée.
 - Écrire en français clair, sans jargon. Court.

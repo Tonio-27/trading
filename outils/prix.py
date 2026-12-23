@@ -34,7 +34,7 @@ def lire(url, essais=2):
 
 def controler(p, aujourd_hui):
     """Ajoute les alertes et le verdict « utilisable ». Ne corrige jamais un prix."""
-    alertes = []
+    alertes = list(p.pop("alertes_releve", []))   # alertes posées en comparant les titres du relevé (P-07)
     age = (aujourd_hui - datetime.strptime(p["date_cours"], "%Y%m%d").date()).days
     if age > AGE_MAX_JOURS:
         alertes.append(f"cours vieux de {age} jours")
@@ -54,6 +54,47 @@ def controler(p, aujourd_hui):
     # jusqu'au lendemain matin tôt : il est donc normal qu'il manque au relevé de 7 h 45 et soit présent le soir.
     p["executable"] = p["utilisable"] and bool(p.get("ouverture"))
     return p
+
+
+def releves_precedents(sortie, id_titre, date_cours):
+    """Dernier cours de clôture connu d'un titre pour une séance antérieure, lu dans les relevés déjà écrits."""
+    for f in sorted(Path(sortie).glob("*.json"), reverse=True):
+        try:
+            d = json.loads(f.read_text())
+        except Exception:
+            continue
+        for t in d.get("titres", []):
+            if t.get("id") == id_titre and t.get("date_cours", "") < date_cours and t.get("cloture"):
+                return t["cloture"], f.name
+    return None, None
+
+
+def comparer_releve(titres, sortie):
+    """P-07 : contrôles qui comparent les titres cotés en Suisse entre eux et avec les relevés précédents.
+    1. Le matin, la bourse suisse a déjà remplacé « clôture précédente » par la clôture du jour : on reprend la vraie
+       clôture précédente dans le dernier relevé d'une séance antérieure (ou on la laisse vide).
+    2. Un titre dont la date de cours est en retard sur la majorité des titres suisses n'a pas été échangé : non utilisable.
+    3. Un cours de clôture identique à celui de la séance précédente est seulement signalé (« remarques ») : cela arrive
+       aussi à des titres très échangés (ETF de référence le 3.12.2026), on ne le bloque donc pas.
+    Ne modifie jamais un cours de clôture ni un prix d'ouverture."""
+    suisses = [t for t in titres if "controle" not in t]
+    if not suisses:
+        return titres
+    dates = {}
+    for t in suisses:
+        dates[t["date_cours"]] = dates.get(t["date_cours"], 0) + 1
+    date_majorite = max(dates, key=lambda k: (dates[k], k))
+    for t in suisses:
+        a = t.setdefault("alertes_releve", [])
+        if not t.get("ouverture") and t.get("cloture_precedente") == t["cloture"]:
+            prec, fichier = releves_precedents(sortie, t["id"], t["date_cours"])
+            t["cloture_precedente"] = prec
+            t["cloture_precedente_source"] = f"relevé {fichier}" if fichier else "inconnue"
+        if t["date_cours"] < date_majorite:
+            a.append(f"pas de cours le {date_majorite} (dernier cours le {t['date_cours']}) : titre peu échangé")
+        if t.get("cloture_precedente") and t["cloture"] == t["cloture_precedente"]:
+            t.setdefault("remarques", []).append("cours inchangé depuis la séance précédente : à vérifier avant une prévision")
+    return titres
 
 
 def prix_six(isin, monnaie):
@@ -129,22 +170,24 @@ def main():
         if age > AGE_MAX_JOURS:
             res["erreurs"].append({"quoi": "taux de change", "erreur": f"taux vieux de {age} jours : écarté"})
             res["change_en_chf"] = None  # un taux périmé n'est jamais utilisé
+    bruts = []
     for t in titres:
         us = "code_us" in t
         cle = t.get("isin") or t.get("code_us")
         try:
             p = prix_us(t["code_us"]) if us else prix_six(t["isin"], t["monnaie"])
-            res["titres"].append({"nom": t["nom"], "id": cle, **controler(p, aujourd_hui)})
+            bruts.append({"nom": t["nom"], "id": cle, **p})
         except Exception as e:
             res["erreurs"].append({"quoi": t["nom"], "titre": cle, "erreur": str(e)})
         time.sleep(8 if us else 0.5)  # compte gratuit Twelve Data : 8 demandes par minute
     sortie.mkdir(parents=True, exist_ok=True)
+    res["titres"] = [controler(p, aujourd_hui) for p in comparer_releve(bruts, sortie)]
     f = sortie / f"{maintenant.strftime('%Y-%m-%d_%H%M')}.json"
     if f.exists():
         sys.exit(f"Refus : {f} existe déjà (un relevé n'est jamais réécrit).")
     f.write_text(json.dumps(res, ensure_ascii=False, indent=2) + "\n")
     for x in res["titres"]:
-        print(f"{x['nom']:28} {x['code']:6} {x['cloture']:>10} {x['monnaie']}  ouverture {x['ouverture']}  ({x['date_cours']})" + (f"  contrôle {x['controle']['cloture']} écart {x['controle']['ecart_pct']} %" if "controle" in x else "") + ("" if x["utilisable"] else "  NON UTILISABLE : " + " ; ".join(x["alertes"])) + ("" if x["executable"] or not x["utilisable"] else "  (pas encore d'ouverture)"))
+        print(f"{x['nom']:28} {x['code']:6} {x['cloture']:>10} {x['monnaie']}  ouverture {x['ouverture']}  ({x['date_cours']})" + (f"  contrôle {x['controle']['cloture']} écart {x['controle']['ecart_pct']} %" if "controle" in x else "") + ("" if x["utilisable"] else "  NON UTILISABLE : " + " ; ".join(x["alertes"])) + ("" if x["executable"] or not x["utilisable"] else "  (pas encore d'ouverture)") + ("  remarque : " + " ; ".join(x["remarques"]) if x.get("remarques") else ""))
     print("Change en CHF :", res["change_en_chf"])
     ok = sum(1 for x in res["titres"] if x["utilisable"])
     ex = sum(1 for x in res["titres"] if x["executable"])

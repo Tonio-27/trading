@@ -20,7 +20,7 @@ Lis `equipe/regles.md` et `equipe/config.json`. Dans la suite, `D` désigne le d
 8. **Décision** : écris `D/decisions/AAAA-MM-JJ.md` :
    - la décision pour chaque idée (retenue, réduite ou écartée) et pourquoi ;
    - ta réponse aux objections de l'avocat du diable ;
-   - ce qui te ferait vendre plus tard.
+   - ce qui te ferait vendre plus tard : critères de sortie selon la règle P-09 de `equipe/regles.md` (d'abord un retard en points sur l'ETF ; un seuil en prix seulement à au moins 3 fois la variation d'un jour habituelle).
    Une idée `BLOQUÉ` ne peut pas être retenue. Tu peux écarter une idée ayant reçu un feu vert. Tu ne dépasses jamais la taille proposée par le gestionnaire de risques.
 8b. **Prévisions et paris** : fais lire les fichiers du jour par le programme —
    `python3 outils/previsions.py importer D D/prix/FICHIER D/veille/AAAA-MM-JJ.md D/analyses/AAAA-MM-JJ.md --decision ID=retenue|reduite|ecartee|bloquee`

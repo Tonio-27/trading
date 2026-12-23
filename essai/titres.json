@@ -203,10 +203,5 @@
     "nom": "ETF énergie américaine (S&P 500)",
     "isin": "IE00B42NKQ00",
     "monnaie": "USD"
-  },
-  {
-    "nom": "ETF santé européenne (STOXX 600)",
-    "isin": "DE000A0Q4R36",
-    "monnaie": "EUR"
   }
 ]

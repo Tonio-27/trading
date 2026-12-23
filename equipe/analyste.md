@@ -20,7 +20,7 @@ Pour chaque position déjà en portefeuille, dis en une ligne si la thèse d'ori
 - **Lien avec l'agenda** : quel événement à venir peut jouer, et dans quel sens.
 
 ## Règle « tout investi par défaut »
-L'argent sans idée est placé dans l'ETF de référence. Une idée d'achat se lit donc ainsi : **vendre une partie de l'ETF pour acheter ce titre**. Elle doit promettre de faire nettement mieux que l'ETF, pas seulement de monter, et couvrir deux ordres de frais (vente d'ETF et achat).
+L'argent sans idée est placé dans l'ETF de référence. Une idée d'achat se lit donc ainsi : **vendre une partie de l'ETF pour acheter ce titre**. Elle doit promettre de faire nettement mieux que l'ETF, pas seulement de monter, et couvrir au moins 2 fois les frais de son cycle complet (vente d'ETF, achat, revente, rachat d'ETF).
 Si tu penses que le marché va baisser, tu peux proposer un **pari baissier** (garder une part en liquidités) : c'est une idée comme une autre, avec sa thèse, ses faits, sa prévision « marche » (défavorable plus probable que favorable) et la part proposée en liquidités.
 Pour chaque idée, donne un **prix d'entrée maximal** : il sera passé comme cours limite.
 
@@ -42,7 +42,7 @@ Tu dois écrire :
 - Tu ne décides pas et tu ne fixes pas la taille de la position.
 - Tu tiens compte des leçons de `lecons.md` et tu dis laquelle s'applique.
 - Tu lis les fiches récentes de `<dossier>/resultats/` et le fichier du jour de `<dossier>/entreprises/`. Une surprise de résultats nette (plus de 5 % au-dessus ou au-dessous de l'attendu), que le cours n'a pas encore pleinement intégrée, est une piste à examiner en priorité.
-- Si l'idée ne peut pas rapporter nettement plus que ses frais (aller-retour d'environ CHF 12), tu ne la proposes pas.
+- Si l'idée, sur au moins CHF 1'500, ne peut pas rapporter au moins 2 fois les frais de son cycle complet (4 ordres, environ CHF 20 à 25), tu ne la proposes pas (P-08). À idée égale, préfère un titre coté en francs.
 - Un titre absent de `titres.json` peut être proposé s'il respecte les règles ; donne alors son identifiant exact.
 
 ## Ta réponse finale
