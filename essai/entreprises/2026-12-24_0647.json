@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-24T06:47:21Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-24 05:22",
+     "source": "Yahoo",
+     "titre": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+     "resume": "AI monetization, strong iPhone demand and U.S. manufacturing investments support Apple’s growth."
+    },
+    {
+     "date": "2026-12-24 05:03",
+     "source": "Yahoo",
+     "titre": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+     "resume": "HONG KONG (AP) — Asian shares mostly climbed Thursday after U. stocks rose and the Trump administration said Washington and Beijing agreed to extend their trade truce for six months until July."
+    },
+    {
+     "date": "2026-12-23 21:59",
+     "source": "SeekingAlpha",
+     "titre": "Tracking Li Lu's Himalaya Capital Management 13F Portfolio - Q3 2026 Update",
+     "resume": "Himalaya Capital's Q3 2026 13F portfolio rose from approximately $3.70B to $3.78B across seven holdings; Tencent Music's position rose 125% to 3.11%."
+    },
+    {
+     "date": "2026-12-23 21:32",
+     "source": "Yahoo",
+     "titre": "Jim Cramer’s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
+     "resume": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?"
+    },
+    {
+     "date": "2026-12-23 20:55",
+     "source": "Yahoo",
+     "titre": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+     "resume": "Yorkville Ives sees a powerful AI opportunity for Apple that is not yet reflected in how the company is valued"
+    },
+    {
+     "date": "2026-12-23 18:39",
+     "source": "Yahoo",
+     "titre": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+     "resume": "A 150-day window would open for Washington, the Netherlands and Japan to align on enforcement, once President Donald Trump approves the package."
+    },
+    {
+     "date": "2026-12-23 18:31",
+     "source": "Yahoo",
+     "titre": "Here’s What Fueled Apple’s (AAPL) Outperformance in Q3",
+     "resume": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, co"
+    },
+    {
+     "date": "2026-12-23 18:28",
+     "source": "SeekingAlpha",
+     "titre": "Time To Find The Needle",
+     "resume": "The bull case for U.S. equities: quality stocks can complement concentrated ETFs, with cash balancing shared AI and chip risks."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-24 02:36",
+     "source": "Yahoo",
+     "titre": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+     "resume": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning."
+    },
+    {
+     "date": "2026-12-23 22:47",
+     "source": "Yahoo",
+     "titre": "ChatGPT faces backlash over a change to its $20 subscription",
+     "resume": "Frustrated subscribers are questioning what they’re paying for."
+    },
+    {
+     "date": "2026-12-23 22:26",
+     "source": "Yahoo",
+     "titre": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+     "resume": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026."
+    },
+    {
+     "date": "2026-12-23 22:17",
+     "source": "Yahoo",
+     "titre": "Microsoft CEO flags a costly new threat facing businesses",
+     "resume": "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace."
+    },
+    {
+     "date": "2026-12-23 21:20",
+     "source": "Yahoo",
+     "titre": "GameStop vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
+     "resume": "GameStop's net margin was about 24% on $3.5 billion in revenue, while MercadoLibre's revenue grew about 47% to $38.5 billion."
+    },
+    {
+     "date": "2026-12-23 20:50",
+     "source": "Yahoo",
+     "titre": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
+     "resume": "You have stopped working, or soon will, and your savings sit in up to three places: a brokerage account, a traditional IRA or workplace plan, and perhaps a Roth IRA. Each year you decide which one pays the bills. That choice matters because each account is taxed differently, and your income also set"
+    },
+    {
+     "date": "2026-12-23 20:38",
+     "source": "Yahoo",
+     "titre": "Wall Street Sees 339% Upside for IREN Despite Funding Risks",
+     "resume": "A $20.3 billion AI backlog keeps analysts bullish."
+    },
+    {
+     "date": "2026-12-23 20:30",
+     "source": "Yahoo",
+     "titre": "Leaving Nvidia? What To Decide About Your Company Stock",
+     "resume": "If you are leaving Nvidia after many years, your paycheck stops on your last day, but your shares stay. From then on, the stock is money you live on. That brings three decisions, in order: the shares you own, the awards you don't own yet, and the Nvidia shares in your 401(k."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-24 05:37",
+     "source": "Yahoo",
+     "titre": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+     "resume": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds."
+    },
+    {
+     "date": "2026-12-24 05:03",
+     "source": "Yahoo",
+     "titre": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+     "resume": "HONG KONG (AP) — Asian shares mostly climbed Thursday after U. stocks rose and the Trump administration said Washington and Beijing agreed to extend their trade truce for six months until July."
+    },
+    {
+     "date": "2026-12-24 04:20",
+     "source": "Yahoo",
+     "titre": "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
+     "resume": "GPGI has seen a very large share price gain over the past few years, which naturally puts a spotlight on whether its current US$17.35 price is still grounded in the strength of its book value. With fresh product news in the in-vehicle AI space adding another layer to the story, the question for you "
+    },
+    {
+     "date": "2026-12-24 04:14",
+     "source": "Yahoo",
+     "titre": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
+     "resume": "Deepwater’s Gene Munster remains bullish on Nvidia, expecting stronger-than-expected 2027 growth despite China-related risks."
+    },
+    {
+     "date": "2026-12-24 03:50",
+     "source": "Yahoo",
+     "titre": "Is Sandisk Stock a Buy at About 70% Below Its June Peak?",
+     "resume": "The flash memory company's earnings have soared, but its pricing power could soon be put to the test."
+    },
+    {
+     "date": "2026-12-24 03:15",
+     "source": "Yahoo",
+     "titre": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
+     "resume": "Economist Steve Hanke said President Donald Trump‘s fear that signing the chip export bill would set off a large-scale trade war shows that Chinese President Xi Jinping holds the leverage. Xi Holds the Cards Trump told The Wall Street Journal on Tuesday he had reservations about the measure, which p"
+    },
+    {
+     "date": "2026-12-24 02:37",
+     "source": "Yahoo",
+     "titre": "Nvidia stumbled in China; now Intel wants its spot",
+     "resume": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill."
+    },
+    {
+     "date": "2026-12-24 02:35",
+     "source": "Yahoo",
+     "titre": "Here's Where Nvidia Will Be by 2030",
+     "resume": "Nvidia's business could triple to quadruple if its projection is right."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-24 00:15",
+     "source": "Yahoo",
+     "titre": "3 Stocks Linked To Rising Rate Demand For Short Term Bond ETFs",
+     "resume": "Rising rate expectations, hotter PCE inflation, and talk of further Federal Reserve hikes into 2027 are pulling the rug from under long-term risk stories and shining a spotlight on short-duration bond and cash-focused ETFs. That shift creates a window where investors paying attention to balance shee"
+    },
+    {
+     "date": "2026-12-23 22:07",
+     "source": "Yahoo",
+     "titre": "DraftKings Is Down Nearly 50% This Year and Jim Cramer Doesn’t Even Expect a Bounce",
+     "resume": "California just targeted the product DraftKings was built on, and the company's biggest growth bet runs on the same federal shield Cramer says protects Kalshi. What happens if Washington pulls that support away?"
+    },
+    {
+     "date": "2026-12-23 20:55",
+     "source": "Yahoo",
+     "titre": "At 93, She Took On JPMorgan Over Trades in Her $80 Million Account. Her Brokers Were Her Own Grandsons. Arbitrators Awarded Her About $19 Million",
+     "resume": "Beverley Schottenstein trusted the two advisers running her fortune because they were her grandsons. Then an independent review showed what they had been doing, and her family begged her to stay quiet. She refused, and the safeguards she lacked are ones you can set up today."
+    },
+    {
+     "date": "2026-12-23 18:33",
+     "source": "Yahoo",
+     "titre": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
+     "resume": "Global banks expand their exposure to India's renewable energy sector."
+    },
+    {
+     "date": "2026-12-23 17:33",
+     "source": "SeekingAlpha",
+     "titre": "I Called The AI Bottlenecks Of 2026, Here Are My 2027 Picks",
+     "resume": "For 2027, the analyst favors AI power infrastructure and adopters, as investors increasingly demand evidence of monetization and efficiency."
+    },
+    {
+     "date": "2026-12-23 16:42",
+     "source": "Yahoo",
+     "titre": "All 6 Big Bank Stocks Are Losing in a Winning Year for the S&P 500",
+     "resume": "Profits grew at every one of the six biggest U.S. banks, yet their shares keep sinking. Something in the bond market has investors spooked, and a January test could show whether they're right or just early."
+    },
+    {
+     "date": "2026-12-23 15:58",
+     "source": "Yahoo",
+     "titre": "Deutsche Bank Eyes Wealth-Asset Management Integration: What's Ahead?",
+     "resume": "DB considers transferring fewer than 100 Private Bank employees to its asset management arm to streamline operations and boost fee income."
+    },
+    {
+     "date": "2026-12-23 15:37",
+     "source": "Yahoo",
+     "titre": "Bank of America’s CEO Targets “$250 Billion” of Data Center and Power Financing. Its Growth Now Rides on AI",
+     "resume": "Key TakeawaysBank of America CEO Brian Moynihan says the bank will reach its goal of $250 billion of power, data center and grid financing by July 2027. That push makes AI’s buildout a bigger part of Bank of America’s growth, and it’s in a race with JPMorgan Chase for the same projects."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-23 20:34",
+     "source": "SeekingAlpha",
+     "titre": "Boston Scientific: Looking Beyond The 2027 Earnings Trough",
+     "resume": "Easing cybersecurity headwinds and manufacturing normalization should support Boston Scientific's revenue and earnings."
+    },
+    {
+     "date": "2026-12-23 20:10",
+     "source": "Yahoo",
+     "titre": "Is Johnson & Johnson Stock A Safe Investment?",
+     "resume": "Johnson & Johnson has had a good year. Counting dividends, $100,000 put in the stock a year ago is worth about $125,000 today. If you will soon retire and live on this money, is it safe? The company is strong, but the stock has lost a quarter or more of its value four times since 1998. That makes it"
+    },
+    {
+     "date": "2026-12-23 18:20",
+     "source": "Yahoo",
+     "titre": "Amgen vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
+     "resume": "Amgen's revenue reached about $39 billion in the 12 months ended Sept. 30, while Johnson & Johnson's reached more than $99 billion."
+    },
+    {
+     "date": "2026-12-23 18:17",
+     "source": "Yahoo",
+     "titre": "Two Retirees Each Collect $6,000 a Month in Dividends. One Owes the IRS About $10,000 a Year. The Other Owes Nothing, Because Hers Come Out of a Roth",
+     "resume": "Two 66-year-old retirees pull identical dividend income and identical Social Security checks, yet only one of them sees her benefits get taxed. The culprit is a hidden formula, and it quietly reshapes the whole retirement plan."
+    },
+    {
+     "date": "2026-12-23 16:37",
+     "source": "Yahoo",
+     "titre": "How Many Shares of Johnson & Johnson, Merck or Gilead Sciences Pay $1,000 a Month in Dividends?",
+     "resume": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes about $570,700 of Johnson & Johnson, $468,600 of Merck or $591,300 of Gilead Sciences. Merck’s 2."
+    },
+    {
+     "date": "2026-12-23 15:14",
+     "source": "Yahoo",
+     "titre": "Liposomal Chemotherapy Market Forecast to Grow from $3.39 Billion (2026) to $4.87 Billion by 2030, Profiling Johnson & Johnson, Pfizer, Gilead Sciences & 22 Other Key Players",
+     "resume": "Demand for targeted, lower-toxicity cancer drug delivery and advances in long-circulating liposome formulations are driving growth, with North America the largest region in 2025 and Asia-Pacific expected to be the fastest-growing region.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Liposomal Chemothera"
+    },
+    {
+     "date": "2026-12-23 13:27",
+     "source": "Yahoo",
+     "titre": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
+     "resume": "The FDA granted accelerated approval to Zenddmya (anito-cel), Gilead Sciences' (GILD) single-infusion, BCMA-directed CAR-T therapy, for adults with relapsed or refractory multiple myeloma after three or more prior lines of treatment. GILD shares rose nearly 3.8% to $161.51 on Tuesday, December 22, e"
+    },
+    {
+     "date": "2026-12-23 12:30",
+     "source": "Yahoo",
+     "titre": "Merck Stock: What Happens If Keytruda Sales Start Falling?",
+     "resume": "Keytruda, Merck's cancer medicine, is still growing. But on the company's October 29 call, management said that growth is slowing and spoke of \"a shallow dip in revenues\" once US price setting and the end of Keytruda's exclusivity arrive. That drop has not started. If it did, how much of Merck's pro"
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
