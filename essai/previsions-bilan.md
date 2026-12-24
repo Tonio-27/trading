@@ -2,7 +2,7 @@
 
 Note de Brier : 0 = parfait, 0.67 = hasard (un tiers partout), 2 = certitude fausse. Plus la note est basse, mieux c'est.
 
-- Prévisions notées : 74, dont 32 où le scénario annoncé le plus probable est arrivé. Note moyenne : **0.63**. En cours : 17.
+- Prévisions notées : 74, dont 32 où le scénario annoncé le plus probable est arrivé. Note moyenne : **0.63**. En cours : 20.
 
 ## Par sorte de prévision
 

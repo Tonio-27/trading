@@ -1,16 +1,16 @@
 {
  "resume": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "phase": "essai",
    "debut_compteur": null,
    "depuis_date": "2026-11-30",
-   "valeur_agents_chf": 10249.09,
-   "perf_agents_pct": 3.04,
-   "valeur_reference_chf": 10669.1,
-   "perf_reference_pct": 3.35,
-   "valeur_mixte_chf": 10459.1,
-   "perf_mixte_pct": 3.2,
+   "valeur_agents_chf": 10232.89,
+   "perf_agents_pct": 2.88,
+   "valeur_reference_chf": 10652.32,
+   "perf_reference_pct": 3.19,
+   "valeur_mixte_chf": 10442.61,
+   "perf_mixte_pct": 3.04,
    "part_agents_pct": 50.0,
    "ecart_points": -0.31,
    "objectif_points": 2.0,
@@ -19,7 +19,7 @@
    "positions": 1,
    "ordres_en_attente": 0,
    "operations_executees": 5,
-   "routines_reussies": 48,
+   "routines_reussies": 49,
    "routines_en_panne": 0
   }
  ],
@@ -167,6 +167,14 @@
    "mixte_pct": 3.2,
    "agents_chf": 10249.09,
    "reference_chf": 10669.1
+  },
+  {
+   "date": "2026-12-24",
+   "agents_pct": 2.88,
+   "reference_pct": 3.19,
+   "mixte_pct": 3.04,
+   "agents_chf": 10232.89,
+   "reference_chf": 10652.32
   }
  ],
  "positions": [
@@ -175,7 +183,7 @@
    "quantite": 84,
    "cours": 140.14,
    "monnaie": "USD",
-   "valeur_chf": 10196.38,
+   "valeur_chf": 10180.18,
    "poids_pct": 99.5
   },
   {
