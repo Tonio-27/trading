@@ -48,3 +48,4 @@ date_heure_zurich,type,statut,ordres_passes,ordres_executes,jetons_sous_agents,r
 2026-12-23 22:41,soir,ok,0,0,0,Aucun ordre en attente ; premier relevé avec les contrôles P-07.
 2026-12-24 07:55,matin,ok,0,0,290073,"Bourse suisse fermée ; aucune idée, aucun ordre."
 2026-12-24 22:42,soir,ok,0,0,0,Bourse suisse fermée : aucun ordre ; valeur du 24.12 notée avec le taux de change du jour (cours suisses du 23.12).
+2026-12-25 07:51,matin,ok,0,0,190191,"Noël, bourses fermées ; aucune idée, aucun ordre."
