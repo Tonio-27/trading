@@ -48,3 +48,4 @@ Relues à chaque lancement. On ajoute en bas, on n'efface jamais.
 - Ce qu'on a fait : appliqué la règle écrite d'avance (juste en soi : on ne déplace pas un critère après coup). Coût de la sortie par rapport à garder le titre : environ CHF 10, plus CHF 2.61 de frais.
 - La prochaine fois : fixer le seuil de sortie en fonction de la variation habituelle du titre (au moins 3 à 4 fois sa variation journalière) et de préférence par rapport à la référence, pour ne pas vendre sur un mouvement de tout le marché.
 - Cas à l'appui : décisions du 10.12 et du 15.12.2026. Statut : à confirmer (un seul cas).
+- L-04, ligne du 25.12.2026 : **confirmée** — du 16 au 25.12, 8 séances sans idée : l'écart est resté figé à −0.31 point. Seule la condition d'entrée écrite à l'avance (7.12) avait produit une idée. Statut : appuyée par 2 périodes.
