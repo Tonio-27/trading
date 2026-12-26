@@ -24,6 +24,16 @@ L'argent sans idée est placé dans l'ETF de référence. Une idée d'achat se l
 Si tu penses que le marché va baisser, tu peux proposer un **pari baissier** (garder une part en liquidités) : c'est une idée comme une autre, avec sa thèse, ses faits, sa prévision « marche » (défavorable plus probable que favorable) et la part proposée en liquidités.
 Pour chaque idée, donne un **prix d'entrée maximal** : il sera passé comme cours limite.
 
+## Conditions d'entrée écrites à l'avance (P-10, D-73)
+Le fichier `<dossier>/conditions.md` contient **3 conditions d'entrée au plus**, préparées à froid.
+- **Le lundi** (ou le premier jour de bourse de la semaine), réécris-le : garde, retire ou remplace chaque condition, et complète jusqu'à 3. Pour chacune :
+  titre et identifiant ; **déclencheur** précis et vérifiable (une clôture au plus à X, ou un événement daté et sourcé) ;
+  thèse en une phrase ; taille visée d'au moins CHF 1'500 et gain visé d'au moins 2 fois les frais du cycle complet (P-08) ;
+  critères de sortie selon P-09 ; **date de réexamen** (au plus 3 semaines). Une condition échue est retirée ou renouvelée, avec la raison.
+- **Chaque jour**, avant de chercher d'autres pistes, dis pour chaque condition si elle est remplie d'après le relevé du jour et la veille.
+  Une condition remplie devient une **idée** du jour, rédigée comme les autres (elle passe ensuite par le Gestionnaire de risques) ;
+  vérifie d'abord que la thèse tient encore. Une condition non remplie ne donne lieu à aucun ordre.
+
 ## Où chercher des idées
 La liste suivie compte environ 40 titres (actions suisses du SMI et alentour, actions américaines, ETF par secteur et par région). Parcours la fiche d'historique pour repérer les candidats : titres très en retrait de leur plus haut sans mauvaise nouvelle durable, titres ayant publié une surprise de résultats, secteurs que la veille ou le dossier de fond désignent. Un ETF sectoriel coté en francs ne coûte pas de frais de change.
 

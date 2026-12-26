@@ -47,6 +47,13 @@
 - Historique des cours sur 10 ans : `python3 outils/historique.py D/titres.json D/historique` (durée : `ANNEES` en tête du programme).
 - Origine du résultat : `python3 outils/origine.py noter D` chaque soir, `python3 outils/origine.py rapport D` pour le bilan. Test : `python3 outils/test_origine.py`.
 
+## Jours de bourses fermées (P-11, D-73)
+- Liste `jours_bourses_fermees` dans `equipe/config.json` : seulement les jours où la bourse suisse **et** celle de New York sont fermées. Ces jours-là, la routine du matin ne lance pas de sous-agents.
+- À compléter avant chaque trimestre à partir des calendriers officiels (SIX : calendrier PDF de l'année ; NYSE). Un jour où une seule des deux est fermée reste un jour normal.
+
+## Conditions d'entrée (P-10, D-73)
+- `<dossier>/conditions.md`, tenu par l'analyste : 3 conditions au plus, réécrites chaque lundi, vérifiées chaque matin.
+
 ## Tableau de bord
 - https://claude.ai/artifact/V4wDXGeLNUN91P56uWSiVy (page privée). Mise à jour : `equipe/tableau-de-bord.md`. Mise en forme : `tableau-de-bord/index.html`.
 

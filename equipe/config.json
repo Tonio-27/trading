@@ -10,5 +10,10 @@
   },
   "tableau_de_bord": "https://claude.ai/artifact/V4wDXGeLNUN91P56uWSiVy",
   "deux_poches_part_agents": 0.5,
-  "comparaison_depuis": "2026-11-30"
+  "comparaison_depuis": "2026-11-30",
+  "jours_bourses_fermees": [
+    "2026-12-25",
+    "2027-01-01"
+  ],
+  "jours_bourses_fermees_note": "Jours où la bourse suisse ET la bourse de New York sont fermées (P-11). À compléter pour 2027 à partir des calendriers officiels (SIX et NYSE) avant chaque trimestre."
 }

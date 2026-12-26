@@ -13,7 +13,10 @@ Lis `equipe/regles.md` et `equipe/config.json`. Dans la suite, `D` désigne le d
 2b. **Résultats d'entreprises** : `python3 outils/entreprises.py D/titres.json D/entreprises`. Une erreur ici n'est pas une panne : on continue sans ce fichier et on le note dans le résumé.
 2c. **Historique des cours** : `python3 outils/historique.py D/titres.json D/historique`. Une erreur ici n'est pas une panne (le fichier du jour existe peut-être déjà) : on continue.
 3. **Exécution et état** : `python3 outils/compta.py --dossier D executer D/prix/FICHIER`, puis `... etat D/prix/FICHIER`.
-4. **Lecture** : `D/lecons.md`, `D/agenda.md`, `D/etat.json`, la décision de la veille dans `D/decisions/`.
+3b. **Jour de bourses fermées** (P-11, D-73) : si la date du jour figure dans `jours_bourses_fermees` de `equipe/config.json`, aucun sous-agent n'est lancé.
+   Saute les étapes 4 à 9b ; écris seulement une décision courte `D/decisions/AAAA-MM-JJ.md` (« bourses suisse et américaine fermées : aucune
+   analyse, aucun ordre »), puis fais les étapes 10 (`--jetons 0`), 11 et 12. Pas de notification.
+4. **Lecture** : `D/lecons.md`, `D/agenda.md`, `D/etat.json`, la décision de la veille dans `D/decisions/`, les conditions d'entrée `D/conditions.md` (P-10).
 5. **Veille et agenda** : lance un sous-agent (type général) avec la consigne : « Lis et applique `equipe/veille-agenda.md`. Dossier : D. Date : AAAA-MM-JJ. »
 6. **Analyse** : lance un sous-agent avec : « Lis et applique `equipe/analyste.md`. Dossier : D. Date : AAAA-MM-JJ. »
 7. **Risques et contradiction** : seulement si l'analyste propose au moins une idée. Sous-agent avec : « Lis et applique `equipe/risques-contradicteur.md`. Dossier : D. Date : AAAA-MM-JJ. »
