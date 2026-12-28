@@ -21,3 +21,5 @@
 {"id": "V-0021", "titre": "IE00B4L5Y983", "nom": "ETF MSCI World (référence)", "sens": "baisse", "type": "marche", "date_cours_fin": "20261216", "variation_pct": "-0.97", "juste": true, "releve": "2026-12-16_2140.json"}
 {"id": "V-0022", "titre": "IE00B4L5Y983", "nom": "ETF MSCI World (référence)", "sens": "hausse", "type": "marche", "date_cours_fin": "20261217", "variation_pct": "3.23", "juste": true, "releve": "2026-12-17_2140.json"}
 {"id": "V-0023", "titre": "IE00B4L5Y983", "nom": "ETF MSCI World (référence)", "sens": "hausse", "type": "marche", "date_cours_fin": "20261221", "variation_pct": "0.47", "juste": true, "releve": "2026-12-21_2140.json"}
+{"id": "V-0024", "titre": "NVDA", "nom": "Nvidia", "sens": "baisse", "type": "marche", "date_cours_fin": "20261228", "variation_pct": "0.03", "juste": false, "releve": "2026-12-28_2140.json"}
+{"id": "V-0025", "titre": "IE00B53SZB19", "nom": "ETF Nasdaq 100", "sens": "baisse", "type": "relatif", "date_cours_fin": "20261228", "variation_pct": "0.25", "variation_reference_pct": "0.76", "variation_relative_pct": "-0.51", "juste": true, "releve": "2026-12-28_2140.json"}
