@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-28T06:47:21Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-27 21:45",
+     "source": "Yahoo",
+     "titre": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+     "resume": "A White House text calls a Chinese attack on Taiwan inevitable. Here is what is at stake for Nvidia, Apple and US stocks."
+    },
+    {
+     "date": "2026-12-27 20:43",
+     "source": "Yahoo",
+     "titre": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
+     "resume": "I'd be happy to hold all three stocks for decades, but only two look worth buying at today's prices."
+    },
+    {
+     "date": "2026-12-27 19:21",
+     "source": "Yahoo",
+     "titre": "Nike Doesn’t Expect Sales to Grow Again Until 2029. What It Means If You’re Holding NKE Stock for a Comeback.",
+     "resume": "Nike's sales keep shrinking and won't grow again until fiscal 2029. Holders will need patience, though the dividend helps while they wait."
+    },
+    {
+     "date": "2026-12-27 18:23",
+     "source": "Yahoo",
+     "titre": "Where Will Micron Stock Be in 5 Years?",
+     "resume": "A record quarter and a new deal with Apple raised the bar for Micron, but memory prices move in cycles."
+    },
+    {
+     "date": "2026-12-27 17:20",
+     "source": "Yahoo",
+     "titre": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
+     "resume": "Three companies that start with the same letter were highly profitable long before generative AI took off."
+    },
+    {
+     "date": "2026-12-27 16:51",
+     "source": "Yahoo",
+     "titre": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
+     "resume": "Key TakeawaysApple shares are up 27. 5% in 2026 heading into the final trading days, while memory supplier Micron has gained 141%."
+    },
+    {
+     "date": "2026-12-27 16:36",
+     "source": "Yahoo",
+     "titre": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia?",
+     "resume": "Key TakeawaysSteve Sosnick says the Magnificent 7 idea has run its course, with only three of the seven up this year. Nvidia is the group’s worst performer, yet analysts expect 72% earnings growth next fiscal year."
+    },
+    {
+     "date": "2026-12-27 16:33",
+     "source": "Yahoo",
+     "titre": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner",
+     "resume": "Marvell sank more than 50% from its summer peak, yet analysts keep raising earnings estimates. A pending all-stock deal and a possible Chinese backlash complicate the rebound, so which scenario does our model favor for the next year?"
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-28 03:52",
+     "source": "Yahoo",
+     "titre": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
+     "resume": "Microsoft CEO Satya Nadella urged the AI industry to improve lives today, calling for practical impact and human control over agents."
+    },
+    {
+     "date": "2026-12-28 02:47",
+     "source": "Yahoo",
+     "titre": "Microsoft's $360 AI proposition faces an uncomfortable test",
+     "resume": "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting for their money."
+    },
+    {
+     "date": "2026-12-28 00:17",
+     "source": "Yahoo",
+     "titre": "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
+     "resume": "On 27 December 2026, the Trump administration issued a memorandum targeting Microsoft (NasdaqGS:MSFT) and other major federal contractors over white-collar job offshoring. The White House ordered an economic review of offshoring practices tied to federal contracts, focusing on roles that could other"
+    },
+    {
+     "date": "2026-12-27 22:23",
+     "source": "Yahoo",
+     "titre": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+     "resume": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion. Here is what the same money did in Microsoft stock, and what a retiree can take from it."
+    },
+    {
+     "date": "2026-12-27 22:20",
+     "source": "Yahoo",
+     "titre": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
+     "resume": "Key TakeawaysTusk Ventures CEO Bradley Tusk said OpenAI can’t really compete with Meta and Alphabet’s Google in consumer agents or ads, and may have to accept a $700 billion valuation instead of $1. 25 trillion."
+    },
+    {
+     "date": "2026-12-27 22:14",
+     "source": "Yahoo",
+     "titre": "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200",
+     "resume": "Zoom still runs a huge share of the workday, yet its stock tells a different story. Pandemic hype, Microsoft and Google bundling, and a surprising cash machine all collide in this look at who actually won."
+    },
+    {
+     "date": "2026-12-27 22:00",
+     "source": "Yahoo",
+     "titre": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
+     "resume": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question."
+    },
+    {
+     "date": "2026-12-27 20:20",
+     "source": "Yahoo",
+     "titre": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
+     "resume": "Key TakeawaysMicrosoft is down 1. 3% in 2026, while Amazon has gained 21."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-28 05:10",
+     "source": "Yahoo",
+     "titre": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+     "resume": "If earnings estimates hold, investors may begin paying higher multiples for chip stocks again, WTS said in a note."
+    },
+    {
+     "date": "2026-12-28 05:02",
+     "source": "Yahoo",
+     "titre": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+     "resume": "Rare earth stocks rallied as Trump let China chip export restrictions advance without his signature."
+    },
+    {
+     "date": "2026-12-28 04:28",
+     "source": "Yahoo",
+     "titre": "Singapore charges Megaspeed with financial crimes",
+     "resume": "Singapore prosecutors filed charges related to financial crimes on Monday against Megaspeed International, which is being investigated over claims that it diverted Nvidia AI chips to China in breach of US export controls.Singapore is believed to be the first country to file charges against Megaspeed"
+    },
+    {
+     "date": "2026-12-28 04:18",
+     "source": "Yahoo",
+     "titre": "Megaspeed Has Until February on Criminal Charges",
+     "resume": "Singapore brought criminal charges against Megaspeed and granted the company's request for an eight-week extension before the next court hearing. Avril Hong reports."
+    },
+    {
+     "date": "2026-12-28 03:42",
+     "source": "Yahoo",
+     "titre": "Singapore charges Megaspeed over alleged handling of criminal proceeds",
+     "resume": "Investing.com -- Singapore has charged Megaspeed International with two offences involving the alleged handling of criminal proceeds, escalating scrutiny of the cloud-computing firm at the centre of allegations that advanced Nvidia chips were diverted to China."
+    },
+    {
+     "date": "2026-12-28 03:14",
+     "source": "Yahoo",
+     "titre": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
+     "resume": "Typical S&P 500 index funds will spread your dollars across 500 companies -- but far from evenly, which is problematic."
+    },
+    {
+     "date": "2026-12-28 02:45",
+     "source": "Yahoo",
+     "titre": "Asian stocks sink as Trump to allow US chip bill to become law",
+     "resume": "Chip firms led losses across Asian stock markets Monday after Donald Trump said he would not sign a bill tightening chip export rules but would allow the legislation to become law.Asian chip firms sank in holiday-thinned trade Monday, with South Korea's SK hynix and Samsung leading losses, while Jap"
+    },
+    {
+     "date": "2026-12-28 02:20",
+     "source": "Yahoo",
+     "titre": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
+     "resume": "IonQ and Rigetti offer pure bets on quantum computing, but I think IBM gives investors a real shot at the quantum payoff without betting the whole company on it."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-27 23:00",
+     "source": "Yahoo",
+     "titre": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+     "resume": "Investing.com -- Alphabet’s Google said Sunday it has begun rolling out safeguards to stop people from using its Gemini artificial intelligence models to crack the encryption that protects online banking, private messages and much of the internet."
+    },
+    {
+     "date": "2026-12-27 22:50",
+     "source": "SeekingAlpha",
+     "titre": "Looking At 3 Big Banks, And A Comment On Regional Banks",
+     "resume": "KRE is down -2.60% YTD and has been flat since Jan 1, 2022. A better regulatory environment and an easier Fed in the latter half of â27 could be the double catalyst needed for regional banks"
+    },
+    {
+     "date": "2026-12-27 20:33",
+     "source": "Yahoo",
+     "titre": "What Changed JPMorgan’s View on SmartStop (SMA)?",
+     "resume": "We just published a list of the 10 Best Monthly Dividend Stocks to Buy for $3,000 a Month in 2027 and SmartStop Self Storage REIT (NYSE:SMA) ranked 10th on this list. The Federal Reserve raised its benchmark rate by a quarter point to a range of 4% to 4.25% on December 9 and signaled that […]"
+    },
+    {
+     "date": "2026-12-27 19:48",
+     "source": "Yahoo",
+     "titre": "JPMorgan Maps a $595 Billion Hole in Big Tech’s Cash Flow. Bond Buyers Will Have to Help Fill It",
+     "resume": "Key TakeawaysJPMorgan projects a $595 billion funding gap for five hyperscalers across 2027 and 2028. Amazon (AMZN) faces two years of projected negative free cash flow, while Meta Platforms (META) spent $69."
+    },
+    {
+     "date": "2026-12-27 18:06",
+     "source": "Yahoo",
+     "titre": "Bank of America Is Down 15% in 2026. Its CEO Just Added $200 Million a Quarter to Cyber Costs",
+     "resume": "Key TakeawaysBank of America stock is down 15. 2% in 2026, trailing JPMorgan’s 4."
+    },
+    {
+     "date": "2026-12-27 15:36",
+     "source": "Yahoo",
+     "titre": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It",
+     "resume": "Key TakeawaysPalantir stock is up 24% in 2026 and trades within 3% of its 52-week high. JPMorgan made it a top software pick for 2027 with a $262 target, while Michael Burry is short again."
+    },
+    {
+     "date": "2026-12-27 15:02",
+     "source": "SeekingAlpha",
+     "titre": "RDVY: Quality Dividend Growers At A Discount",
+     "resume": "The bull case for First Trust Rising Dividend Achievers ETF: nearly 30% return on equity and 43.1% of holdings trade below 15 times earnings."
+    },
+    {
+     "date": "2026-12-27 03:13",
+     "source": "Yahoo",
+     "titre": "Forget JPMorgan: SoFi Has More to Lose From a 10% Credit Card Rate Cap",
+     "resume": "Key TakeawaysSen. Bernie Sanders renewed his push for a 10% cap on credit card rates, and President Trump backs a one-year version."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-28 03:50",
+     "source": "Yahoo",
+     "titre": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+     "resume": "The healthcare sector tends to be resilient throughout the business cycle, making it a safe-haven option during a market crash."
+    },
+    {
+     "date": "2026-12-27 23:07",
+     "source": "Yahoo",
+     "titre": "Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8%",
+     "resume": "Amgen keeps handing shareholders a bigger check while carrying $54 billion in debt and watching blockbuster drugs lose ground to biosimilars. Can retirees trust that income, and what three signals will show whether it stays safe?"
+    },
+    {
+     "date": "2026-12-27 22:05",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.",
+     "resume": "This healthcare stock’s impressive dividend growth streak isn’t slowing down anytime soon."
+    },
+    {
+     "date": "2026-12-27 17:07",
+     "source": "Yahoo",
+     "titre": "Starting From $0: The Exact Blueprint to Build $2,000 a Month in Dividend Passive Income",
+     "resume": "The same $2,000 monthly goal can demand $200,000 or more than $686,000, depending on one number you choose. Pick the wrong yield, though, and the cheaper finish line may leave you earning less than the slower path."
+    },
+    {
+     "date": "2026-12-27 00:05",
+     "source": "Yahoo",
+     "titre": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+     "resume": "A bear market is inevitable, but these five Dividend Kings have proven they can survive hard times."
+    },
+    {
+     "date": "2026-12-26 18:05",
+     "source": "Yahoo",
+     "titre": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
+     "resume": "A novelist with a legal pad and a Tahitian café table gave himself one goal in 1995. The dividend plan worked, but replacing his income today demands far more capital than most investors expect, and one hidden weakness nearly undermined it."
+    },
+    {
+     "date": "2026-12-26 17:00",
+     "source": "Yahoo",
+     "titre": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
+     "resume": "Retiring at 65 and claiming Social Security at 65 are two different decisions, and the gap reshapes your target. We put six dividend payers to work on a $300,000 stake to test whether dividends alone can carry the budget."
+    },
+    {
+     "date": "2026-12-26 11:06",
+     "source": "Yahoo",
+     "titre": "AT&T or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+     "resume": "Key TakeawaysAT&T kept its quarterly dividend at $0. 2775 a share on Dec."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
