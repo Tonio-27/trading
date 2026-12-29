@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-29T06:47:09Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-29 04:07",
+     "source": "Yahoo",
+     "titre": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+     "resume": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play."
+    },
+    {
+     "date": "2026-12-29 04:00",
+     "source": "Yahoo",
+     "titre": "Former Goldman Sachs VP Names 3 Stock Trades for 2027",
+     "resume": "A former Goldman Sachs VP is bullish on Apple and Delta but bets Nvidia stock stays stuck. See what could break the trade."
+    },
+    {
+     "date": "2026-12-29 03:54",
+     "source": "Yahoo",
+     "titre": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+     "resume": "Investing.com -- Chinese artificial intelligence startup Tipsy Chat has secured a valuation of more than $1 billion after attracting fresh venture capital, Bloomberg reported on Tuesday."
+    },
+    {
+     "date": "2026-12-29 02:21",
+     "source": "Yahoo",
+     "titre": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+     "resume": "Apple has reportedly been testing CXMT's chips for devices sold in China."
+    },
+    {
+     "date": "2026-12-29 01:26",
+     "source": "Yahoo",
+     "titre": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+     "resume": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue."
+    },
+    {
+     "date": "2026-12-29 00:19",
+     "source": "Yahoo",
+     "titre": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
+     "resume": "President Donald Trump on Monday directed targeted military strikes against Cuba"
+    },
+    {
+     "date": "2026-12-29 00:07",
+     "source": "Yahoo",
+     "titre": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+     "resume": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts."
+    },
+    {
+     "date": "2026-12-28 23:16",
+     "source": "Yahoo",
+     "titre": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
+     "resume": "Apple outperformed its peers in 2026, but sustaining that momentum will depend on Siri’s AI developments, analysts at Monness Crespi Hardt think."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-29 01:03",
+     "source": "Yahoo",
+     "titre": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+     "resume": "One candid post challenges Silicon Valley’s favorite narrative."
+    },
+    {
+     "date": "2026-12-29 00:50",
+     "source": "Yahoo",
+     "titre": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+     "resume": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital expenditures in 2026, while IREN (IREN) has secured a $9."
+    },
+    {
+     "date": "2026-12-29 00:07",
+     "source": "Yahoo",
+     "titre": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+     "resume": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts."
+    },
+    {
+     "date": "2026-12-28 22:08",
+     "source": "Yahoo",
+     "titre": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
+     "resume": "IREN is betting heavily on AI infrastructure, backed by multibillion-dollar agreements with Microsoft and Nvidia and a $20.3 billion backlog."
+    },
+    {
+     "date": "2026-12-28 21:52",
+     "source": "Yahoo",
+     "titre": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+     "resume": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we’re not seeing any evidence of it yet."
+    },
+    {
+     "date": "2026-12-28 20:49",
+     "source": "Yahoo",
+     "titre": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+     "resume": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPh"
+    },
+    {
+     "date": "2026-12-28 20:30",
+     "source": "Yahoo",
+     "titre": "IBM Stock Is Priced For Debt, Not Decline",
+     "resume": "You might expect an old tech company like International Business Machines to trade cheaply because its business is fading, and its shares do look cheap for the cash it produces. IBM's free cash flow, the cash left after running the business and paying for equipment, came to 5.2% of its stock market "
+    },
+    {
+     "date": "2026-12-28 19:38",
+     "source": "Yahoo",
+     "titre": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
+     "resume": "Calamos Investments, a diversified global asset management firm, released its third-quarter 2026 investor letter for “Calamos Growth Fund”. The letter can be downloaded here. For the quarter ending September 30, 2026, the fund returned 1.99%, trailing the S&P 1500 Growth Index’s 2.62%. Performance w"
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-29 05:29",
+     "source": "Yahoo",
+     "titre": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+     "resume": "Beth Kindig said Google could match or surpass Nvidia’s AI chip shipments in 2027, with up to 10 million TPUs versus 8.8 million Rubin GPUs."
+    },
+    {
+     "date": "2026-12-29 05:20",
+     "source": "Yahoo",
+     "titre": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+     "resume": "What comes next for the leading AI company?"
+    },
+    {
+     "date": "2026-12-29 05:16",
+     "source": "Yahoo",
+     "titre": "Nvidia’s Jensen Huang And Wife Give Away $132M In Shares For Charity",
+     "resume": "The couple gifted 622,000 Nvidia shares to their charitable organization Jen-Hsun & Lori Huang Living Trust and another 311,000 shares to an unnamed donor-advised fund."
+    },
+    {
+     "date": "2026-12-29 04:34",
+     "source": "Yahoo",
+     "titre": "The Trump Effect: 5 Things The President Said In 2026 That Moved Markets",
+     "resume": "From threats to impose tariffs on European countries over Greenland to comments on Intel and Nvidia, U.S. President Donald Trump’s remarks on Truth Social impacted markets in 2026."
+    },
+    {
+     "date": "2026-12-29 04:00",
+     "source": "Yahoo",
+     "titre": "Former Goldman Sachs VP Names 3 Stock Trades for 2027",
+     "resume": "A former Goldman Sachs VP is bullish on Apple and Delta but bets Nvidia stock stays stuck. See what could break the trade."
+    },
+    {
+     "date": "2026-12-29 03:52",
+     "source": "Yahoo",
+     "titre": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+     "resume": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported."
+    },
+    {
+     "date": "2026-12-29 03:50",
+     "source": "Yahoo",
+     "titre": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+     "resume": "Nvidia should crush the S&P 500 over the next few years."
+    },
+    {
+     "date": "2026-12-29 03:03",
+     "source": "Yahoo",
+     "titre": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+     "resume": "Two chip giants carry almost half the load."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-28 22:04",
+     "source": "Yahoo",
+     "titre": "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
+     "resume": "JPMorgan Chase (JPM) has been active in the bond market, recently completing a series of fixed income offerings that stretch maturities into the 2030s and 2040s. These funding moves give equity investors fresh context. Recent headlines around JPMorgan Chase, from expense guidance for 2027 to fresh b"
+    },
+    {
+     "date": "2026-12-28 21:30",
+     "source": "Yahoo",
+     "titre": "Alcon to Present at 2027 Annual J.P. Morgan Healthcare Conference",
+     "resume": "GENEVA, December 28, 2026--Alcon to Present at 2027 Annual J.P. Morgan Healthcare Conference"
+    },
+    {
+     "date": "2026-12-28 21:15",
+     "source": "Yahoo",
+     "titre": "BD to Present at the J.P. Morgan 2027 Healthcare Conference",
+     "resume": "BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, today announced that it will present at the J.P. Morgan 2027 Healthcare Conference on Monday, January 11, 2027, at 12:00 p.m. Eastern Time."
+    },
+    {
+     "date": "2026-12-28 21:15",
+     "source": "Yahoo",
+     "titre": "Zimmer Biomet to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "Zimmer Biomet Holdings, Inc. (NYSE and SIX: ZBH), a global medical technology leader, today announced that members of the Zimmer Biomet management team will be presenting at the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, January 12, 2027, at 7:30 a.m. PT (10:30 a.m. ET)."
+    },
+    {
+     "date": "2026-12-28 21:05",
+     "source": "Yahoo",
+     "titre": "Ceribell to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "SUNNYVALE, Calif., Dec. 28, 2026 (GLOBE NEWSWIRE) -- CeriBell, Inc. (Nasdaq: CBLL) (“Ceribell”), a medical technology company focused on transforming the diagnosis and management of patients with serious neurological conditions, today announced that Jane Chao, Ph.D., co-founder and CEO, will present"
+    },
+    {
+     "date": "2026-12-28 21:05",
+     "source": "Yahoo",
+     "titre": "10x Genomics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "10x Genomics, Inc. (Nasdaq: TXG), the life science technology leader focused on accelerating science and advancing human health, announced today that members of its management team will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, at 9:00 a.m. Pacific Time."
+    },
+    {
+     "date": "2026-12-28 21:05",
+     "source": "Yahoo",
+     "titre": "TransMedics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "TransMedics Group, Inc. (\"TransMedics\") (NASDAQ: TMDX), a medical technology company that is transforming organ transplant therapy for patients with end-stage lung, heart, and liver failure, today announced that members of the management team will present at the upcoming 45th Annual J.P. Morgan Heal"
+    },
+    {
+     "date": "2026-12-28 20:16",
+     "source": "Yahoo",
+     "titre": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
+     "resume": "Bitcoin (CRYPTO: $BTC) mining difficulty is on track to post its first annual decline in the network's history ..."
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-28 16:35",
+     "source": "Yahoo",
+     "titre": "You Could Have Seen Halozyme Stock's Run Coming",
+     "resume": "If you watched Halozyme Therapeutics stock return about 51% in the year to December 24 while the S&P 500 returned about 9%, it's natural to think nobody could have seen it coming. We think you could have, because the royalties behind the business had been growing fast, in public, well before the yea"
+    },
+    {
+     "date": "2026-12-28 14:51",
+     "source": "Yahoo",
+     "titre": "What Is The Biggest Threat To Johnson & Johnson Stock?",
+     "resume": "Johnson & Johnson has been a good stock to own, rising about 24% over the past year, far ahead of the S&P 500's roughly 7%. Most owners think of J&J as a drug company, but the biggest risk we see sits in its other business, the one its own management says fell short in the quarter that ended in Sept"
+    },
+    {
+     "date": "2026-12-28 14:06",
+     "source": "Yahoo",
+     "titre": "Learn Why The Bull Case For J&J Stock Could Change Following Ollin Biosciences Acquisition",
+     "resume": "Johnson & Johnson recently reported Phase 1 data for JNJ-9968 in CALR-mutant essential thrombocythemia and completed the acquisition of Ollin Biosciences, adding late-stage OLN324 for retinal vascular diseases to its ophthalmology pipeline. These moves deepen Johnson & Johnson's focus on targeted bi"
+    },
+    {
+     "date": "2026-12-28 13:30",
+     "source": "Yahoo",
+     "titre": "A Weak Year Hasn't Made Abbott Stock Cheap",
+     "resume": "A stock that has trailed its rivals for a year usually ends up the cheap one in its group. Abbott Laboratories has lost about 11% over the past year, counting dividends, and only one of five big health care rivals did worse. Yet Abbott still costs the most of the six for each dollar of earnings. It "
+    },
+    {
+     "date": "2026-12-28 13:00",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+     "resume": "NEW BRUNSWICK, N.J., December 28, 2026--Johnson & Johnson (NYSE: JNJ) today announced the completion of its acquisition of Ollin Biosciences, Inc. (\"Ollin\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront, with"
+    },
+    {
+     "date": "2026-12-28 11:37",
+     "source": "Yahoo",
+     "titre": "A Johnson & Johnson Heir Married His Former Maid Eight Days After His Divorce. None of His Six Children Came. He Left Her Nearly Everything, and All Six Went to Court",
+     "resume": "Four drafts in eight weeks, a dying billionaire, and a widow who never took the stand. Fifteen weeks of testimony ended before the jury could decide, and the case still holds warnings for anyone writing a will."
+    },
+    {
+     "date": "2026-12-28 03:50",
+     "source": "Yahoo",
+     "titre": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+     "resume": "The healthcare sector tends to be resilient throughout the business cycle, making it a safe-haven option during a market crash."
+    },
+    {
+     "date": "2026-12-27 23:07",
+     "source": "Yahoo",
+     "titre": "Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8%",
+     "resume": "Amgen keeps handing shareholders a bigger check while carrying $54 billion in debt and watching blockbuster drugs lose ground to biosimilars. Can retirees trust that income, and what three signals will show whether it stays safe?"
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
