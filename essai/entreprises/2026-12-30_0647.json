@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-30T06:47:07Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-30 03:47",
+     "source": "Yahoo",
+     "titre": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
+     "resume": "Investors will be watching for the Federal Reserve’s latest minutes from its December meeting."
+    },
+    {
+     "date": "2026-12-29 23:23",
+     "source": "Yahoo",
+     "titre": "HPQ Owners Should Watch Profit Per Share, Not P/E",
+     "resume": "When a stock trails a rival for five years, owners tend to assume investors stopped paying up for it. HP Inc. (HPQ) shows the opposite. Over the past five years, HP stock returned about 5% with dividends counted, while Apple Inc. (AAPL), in the same hardware industry, returned nearly 97%. Yet invest"
+    },
+    {
+     "date": "2026-12-29 22:23",
+     "source": "Yahoo",
+     "titre": "Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
+     "resume": "A CEO told Tim Cook he would be a fool to leave Compaq for Apple in 1998. Apple's old proxy filings show the $3 million guarantee he took with the job, what he did with his first stock options, and what they would be worth now."
+    },
+    {
+     "date": "2026-12-29 21:48",
+     "source": "Yahoo",
+     "titre": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
+     "resume": "Key TakeawaysPresident Trump again called Taiwan’s chips made in China in a Dec. 27 post, where he also said he’d let a new chip export bill become law without his signature."
+    },
+    {
+     "date": "2026-12-29 21:39",
+     "source": "Yahoo",
+     "titre": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+     "resume": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List"
+    },
+    {
+     "date": "2026-12-29 21:37",
+     "source": "Yahoo",
+     "titre": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
+     "resume": "Mizuho favors an unexpected beneficiary of the AI spending boom."
+    },
+    {
+     "date": "2026-12-29 21:14",
+     "source": "Yahoo",
+     "titre": "Why Yorkville Ives Is Still Bullish on Apple Stock for 2027",
+     "resume": "Yorkville Ives reiterated an \"Outperform\" rating on Apple, citing iPhone demand, Services strength, and AI potential."
+    },
+    {
+     "date": "2026-12-29 19:55",
+     "source": "Yahoo",
+     "titre": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027.",
+     "resume": "Nvidia is set to end 2026 as the worst-performing Mag 7 stock. It, however, remains among the best ways to play the AI story in 2027."
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-30 04:28",
+     "source": "Yahoo",
+     "titre": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
+     "resume": "Microsoft's CEO and AI chief voiced unease about AI, but Azure growth may matter more for Microsoft stock."
+    },
+    {
+     "date": "2026-12-29 22:23",
+     "source": "Yahoo",
+     "titre": "After 167%, Palo Alto Networks' Upside Starts Small",
+     "resume": "Most people who own Palo Alto Networks see a cybersecurity stock that has already had its big year, and that's fair, since the shares returned about 167% over the past year, against about 8% for the S&P 500. What could push them meaningfully higher from here is a product that is still small. We thin"
+    },
+    {
+     "date": "2026-12-29 22:14",
+     "source": "Yahoo",
+     "titre": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+     "resume": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier model"
+    },
+    {
+     "date": "2026-12-29 22:07",
+     "source": "Yahoo",
+     "titre": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
+     "resume": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in. What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what"
+    },
+    {
+     "date": "2026-12-29 21:58",
+     "source": "Yahoo",
+     "titre": "Oracle Stock Halved, Yet Buying Now May Be Early",
+     "resume": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash ye"
+    },
+    {
+     "date": "2026-12-29 21:08",
+     "source": "Yahoo",
+     "titre": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
+     "resume": "Shares move lower 0.29% as a projection has Microsoft's cloud business losing second place as soon as this quarter."
+    },
+    {
+     "date": "2026-12-29 20:53",
+     "source": "Yahoo",
+     "titre": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
+     "resume": "Amazon (AMZN) stock looks inexpensive given how quickly its cloud business is growing. Although the company is best known for e-commerce, most of its profit now comes from its cloud computing arm, Amazon Web Services (AWS), generating $17.8 billion, or roughly 63%, of Amazon’s $28.1 billion in Q3 20"
+    },
+    {
+     "date": "2026-12-29 20:15",
+     "source": "Yahoo",
+     "titre": "Europe's Quantum Rule Puts D-Wave Machine Sales At Risk",
+     "resume": "The usual worry about D-Wave Quantum is whether its quantum computers will work well enough, soon enough. On its November 10 call, management raised a more down-to-earth problem: in Europe, government money for quantum computing has started to go only to European companies. We think that rule is the"
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-30 05:50",
+     "source": "Yahoo",
+     "titre": "2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade",
+     "resume": "These are fantastic companies that are each down for a different reason, but both have a way to get back up."
+    },
+    {
+     "date": "2026-12-30 05:29",
+     "source": "Yahoo",
+     "titre": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks",
+     "resume": "PJM said even 4 gigawatts of new generating capacity in 2026 won’t keep pace with rising electricity demand, challenging Trump’s AI ambitions."
+    },
+    {
+     "date": "2026-12-30 05:20",
+     "source": "Yahoo",
+     "titre": "5 Stocks I Like More Than Nvidia for 2027",
+     "resume": "These top tech stocks have massive opportunities."
+    },
+    {
+     "date": "2026-12-30 05:00",
+     "source": "Yahoo",
+     "titre": "I’m an investing expert. Here’s where I’d put £20,000 in 2027",
+     "resume": "I am a fan of a simple, globally diversified portfolio. But today I’m setting my sensible hat aside to highlight some more exciting, and hopefully thought-provoking, investment ideas for the year ahead."
+    },
+    {
+     "date": "2026-12-30 04:44",
+     "source": "Yahoo",
+     "titre": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+     "resume": "Nvidia Corp. (NASDAQ:NVDA) chips were never the real lever over China, according to Futurum Group CEO Daniel Newman, who said access to advanced chipmaking equipment is what limits Beijing’s artificial intelligence ambitions. Chips Were Never the Lever In a post on X Tuesday, the tech analyst said C"
+    },
+    {
+     "date": "2026-12-30 04:35",
+     "source": "Yahoo",
+     "titre": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027",
+     "resume": "IonQ has the potential to more than double in 2027."
+    },
+    {
+     "date": "2026-12-30 04:22",
+     "source": "Yahoo",
+     "titre": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
+     "resume": "Ives called Megaspeed the “elephant in the room” as Jensen Huang prepares to demonstrate his leadership of Nvidia and the broader tech industry heading into 2027."
+    },
+    {
+     "date": "2026-12-30 03:24",
+     "source": "Yahoo",
+     "titre": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
+     "resume": "James Demmert favors Nvidia over Broadcom, seeing potential for NVDA to double by 2027."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-30 05:27",
+     "source": "Yahoo",
+     "titre": "Goldman and JPMorgan Got China Stocks Wrong. Can 2027 Prove Them Right?",
+     "resume": "China stocks are set for their worst year since 2022, yet Goldman Sachs and JPMorgan forecast a 2027 rebound."
+    },
+    {
+     "date": "2026-12-29 21:36",
+     "source": "Yahoo",
+     "titre": "Banks Are Readying for “a Post-Quantum Future by July of 2027,” per Josh Brown. That’s Great News for IBM",
+     "resume": "Key TakeawaysJPMorgan is reportedly aiming for July 1, 2027, to move parts of its business to post-quantum encryption, and Josh Brown expects other banks to follow. That’s great news for IBM, which already builds post-quantum protection into its z17 mainframe and says its mainframes run at 45 of the"
+    },
+    {
+     "date": "2026-12-29 18:31",
+     "source": "Yahoo",
+     "titre": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears",
+     "resume": "Today we walk investors through how to find highly ranked--Zacks Rank #1 (Strong Buy) or #2 (Buy)--value stocks to buy in 2027 as AI bubble fears ramp up."
+    },
+    {
+     "date": "2026-12-29 17:36",
+     "source": "Yahoo",
+     "titre": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+     "resume": "Nvidia, Visa and Microsoft lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you."
+    },
+    {
+     "date": "2026-12-29 15:15",
+     "source": "Yahoo",
+     "titre": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000",
+     "resume": "Many people close to living on their savings hold a big part of it in Goldman Sachs, often stock bought years ago or earned at work. Many see Goldman as the bank that comes through anything. So its drop of about 29% since its July high can look like a dip to sit through. But in the 2008 financial cr"
+    },
+    {
+     "date": "2026-12-29 14:07",
+     "source": "Yahoo",
+     "titre": "Can TXCP's Expanding IB Franchise Drive Revenue Diversification?",
+     "resume": "Texas Capital's record Q3'26 IB and trading revenues support a higher 2026 fee income outlook, while an improving deal pipeline bodes well for 2027."
+    },
+    {
+     "date": "2026-12-29 13:32",
+     "source": "Yahoo",
+     "titre": "Want Over $12,000 in Passive Income? Invest $100,000 Into These 4 Unstoppable Dividend Giants.",
+     "resume": "Retirees who stop drawing a paycheck need cash flow that survives a market slump. One drugmaker, one bank, one biopharma leader, and one monthly payer promise to deliver it, but only one carries a yield far above the rest."
+    },
+    {
+     "date": "2026-12-29 13:30",
+     "source": "Yahoo",
+     "titre": "Veracyte to Participate in the J.P. Morgan 2027 Healthcare Conference",
+     "resume": "SOUTH SAN FRANCISCO, Calif., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Veracyte, Inc. (Nasdaq: VCYT), a leading cancer diagnostics company, announced today that management will present at the J.P. Morgan 2027 Healthcare Conference on Tuesday, January 12, 2027, at 9:00 a.m. Pacific Time. A live audio webcast"
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-29 23:18",
+     "source": "Yahoo",
+     "titre": "Own Cooper Companies? You Own A Contact Lens Business",
+     "resume": "If you own Cooper Companies, the end of its review of the surgical business can look like a closed chapter. Management announced a formal strategic review on its December 2025 call, said in September that it had concluded, and on its early December call it no longer emphasized it. That quiet is wort"
+    },
+    {
+     "date": "2026-12-29 23:13",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson (JNJ) Could Be 8% Above Fair Value After Talc Settlement Progress",
+     "resume": "Johnson & Johnson (JNJ) is moving ahead with a US$5.5b settlement covering tens of thousands of talc related lawsuits, a step that could reshape how investors view its legal overhang. Recent price action has been choppy. The 7 day share price return of 2.11% comes after a 30 day share price decline "
+    },
+    {
+     "date": "2026-12-29 21:32",
+     "source": "Yahoo",
+     "titre": "Pharma’s “Major Patent Cliff” Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping",
+     "resume": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate’s forecasts. Analysts expect Pfizer’s revenue to fall to $55."
+    },
+    {
+     "date": "2026-12-29 21:23",
+     "source": "Yahoo",
+     "titre": "J&J moves forward with $5.5 billion talc settlement",
+     "resume": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer."
+    },
+    {
+     "date": "2026-12-29 21:18",
+     "source": "SeekingAlpha",
+     "titre": "Cuba And China: 3 Stocks That May Win",
+     "resume": "I favor Eli Lilly, Johnson & Johnson, and Costco for resilient demand and growth amid Cuba and China risks."
+    },
+    {
+     "date": "2026-12-29 21:09",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson to start paying out $5.5 billion settlement over talc cancer claims",
+     "resume": "Johnson & Johnson is advancing a $5.5 billion settlement to cover 70,000 lawsuits alleging its talc baby powder caused ovarian cancer."
+    },
+    {
+     "date": "2026-12-29 20:53",
+     "source": "Yahoo",
+     "titre": "Sector Update: Healthcare Stocks Higher Late Afternoon",
+     "resume": "Healthcare stocks edged up late Tuesday afternoon, with the NYSE Healthcare Index gaining 0.1% and t"
+    },
+    {
+     "date": "2026-12-29 19:47",
+     "source": "Yahoo",
+     "titre": "These 3 Dividend Kings Have Given Investors a Raise Every Year for More Than Half a Century",
+     "resume": "Three blue chips have hiked payouts through recessions, inflation spikes and rate cycles for over 60 years. Each hides a different risk, from soaring input costs to a tax fight and a talc settlement, that could shape the next raise."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
