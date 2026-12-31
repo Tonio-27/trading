@@ -49,3 +49,8 @@ Relues à chaque lancement. On ajoute en bas, on n'efface jamais.
 - La prochaine fois : fixer le seuil de sortie en fonction de la variation habituelle du titre (au moins 3 à 4 fois sa variation journalière) et de préférence par rapport à la référence, pour ne pas vendre sur un mouvement de tout le marché.
 - Cas à l'appui : décisions du 10.12 et du 15.12.2026. Statut : à confirmer (un seul cas).
 - L-04, ligne du 25.12.2026 : **confirmée** — du 16 au 25.12, 8 séances sans idée : l'écart est resté figé à −0.31 point. Seule la condition d'entrée écrite à l'avance (7.12) avait produit une idée. Statut : appuyée par 2 périodes.
+- L-08, 31.12.2026 (première autopsie, D-74) — **à confirmer**. Situation : sur les hausses manquées de décembre, l'analyse avait chaque fois
+  écrit qu'un rebond était possible et noté la date de l'événement, sans le peser dans la décision. Prochaine fois : quand un rebond est écrit
+  comme possible avant un événement daté et que le gain visé dépasse P-08, en faire une condition d'entrée (P-10) au lieu de l'écarter.
+  En positif : une baisse dont la mauvaise nouvelle durable est encore en cours a été évitée à juste titre. Cas : Microsoft 15.12, Swiss Re 7.12,
+  Nvidia 11 et 15.12 (imprévisible), Nvidia et Partners Group 8.12 (bien évités).

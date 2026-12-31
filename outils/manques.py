@@ -17,8 +17,10 @@ def lire(f):
     return [json.loads(l) for l in f.read_text().splitlines() if l.strip()] if f.exists() else []
 
 
-def categorie(var, annonce, decision):
+def categorie(var, annonce, decision, sens="achat"):
     pris = decision in ("retenue", "reduite")
+    if pris and sens == "vente":   # idée de vente suivie : une hausse ensuite nous a coûté, une baisse nous a profité
+        return "perdu (vente suivie)" if var > 0 else "gagné (vente suivie)"
     if var > 0:
         if pris:
             return "gagné (idée suivie)"
@@ -30,6 +32,9 @@ def categorie(var, annonce, decision):
 
 def grands_mouvements(dossier, depuis=None, seuil=Decimal("2.5")):
     prev = {p["id"]: p for p in lire(Path(dossier) / "previsions.jsonl")}
+    # sens de l'ordre décidé le jour de la prévision (journal), pour une idée retenue ou réduite
+    sens = {(o["titre"], o["date_decision"]): o["sens"] for o in lire(Path(dossier) / "journal.jsonl")
+            if o.get("type") == "ordre"}
     lignes = []
     for n in lire(Path(dossier) / "previsions-notes.jsonl"):
         if n.get("type") != "relatif":
@@ -47,7 +52,8 @@ def grands_mouvements(dossier, depuis=None, seuil=Decimal("2.5")):
             "depart": p.get("date_cours", "?"), "fin": fin, "jour_analyse": jour,
             "ecart_points": var, "titre_pct": n.get("variation_titre_pct"), "reference_pct": n.get("variation_reference_pct"),
             "probabilites": f"{p.get('p_favorable')}/{p.get('p_neutre')}/{p.get('p_defavorable')}",
-            "annonce": n["plus_probable_annonce"], "categorie": categorie(var, n["plus_probable_annonce"], n["decision"]),
+            "annonce": n["plus_probable_annonce"],
+            "categorie": categorie(var, n["plus_probable_annonce"], n["decision"], sens.get((n["titre"], jour), "achat")),
         })
     return sorted(lignes, key=lambda l: -abs(l["ecart_points"]))
 
