@@ -34,6 +34,10 @@ Le fichier `<dossier>/conditions.md` contient **3 conditions d'entrée au plus**
   Une condition remplie devient une **idée** du jour, rédigée comme les autres (elle passe ensuite par le Gestionnaire de risques) ;
   vérifie d'abord que la thèse tient encore. Une condition non remplie ne donne lieu à aucun ordre.
 
+## Autopsies (D-74)
+Lis la dernière section de `<dossier>/autopsies.md` (si le fichier existe) : les types de signal qui ont précédé les grands mouvements
+récents, en hausse comme en baisse. Si un candidat du jour montre un de ces signaux, dis-le et dis ce que tu en fais.
+
 ## Où chercher des idées
 La liste suivie compte environ 40 titres (actions suisses du SMI et alentour, actions américaines, ETF par secteur et par région). Parcours la fiche d'historique pour repérer les candidats : titres très en retrait de leur plus haut sans mauvaise nouvelle durable, titres ayant publié une surprise de résultats, secteurs que la veille ou le dossier de fond désignent. Un ETF sectoriel coté en francs ne coûte pas de frais de change.
 

@@ -51,6 +51,11 @@
 - Liste `jours_bourses_fermees` dans `equipe/config.json` : seulement les jours où la bourse suisse **et** celle de New York sont fermées. Ces jours-là, la routine du matin ne lance pas de sous-agents.
 - À compléter avant chaque trimestre à partir des calendriers officiels (SIX : calendrier PDF de l'année ; NYSE). Un jour où une seule des deux est fermée reste un jour normal.
 
+## Grands mouvements et autopsies (D-74)
+- `python3 outils/manques.py DOSSIER --depuis AAAA-MM-JJ [--seuil 2.5]` : lecture seule ; liste les prévisions « relatif » terminées avec un écart d'au moins ±2,5 points contre l'ETF, et ce que l'équipe avait annoncé. Test : `outils/test_manques.py`.
+- Seules les prévisions « relatif » comptent : celles jugées dans l'absolu (dates de cours différentes après un jour férié) n'y figurent pas.
+- Autopsies : `<dossier>/autopsies.md`, ajout seulement, écrit au bilan du vendredi.
+
 ## Conditions d'entrée (P-10, D-73)
 - `<dossier>/conditions.md`, tenu par l'analyste : 3 conditions au plus, réécrites chaque lundi, vérifiées chaque matin.
 
