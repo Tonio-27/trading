@@ -1,0 +1,420 @@
+{
+ "releve_utc": "2026-12-31T06:47:14Z",
+ "source": "Finnhub",
+ "entreprises": [
+  {
+   "nom": "Apple",
+   "code": "AAPL",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.0263,
+     "benefice_par_action_publie": 2.1,
+     "surprise_pct": 3.6372
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.9271,
+     "benefice_par_action_publie": 1.91,
+     "surprise_pct": -0.8873
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.9884,
+     "benefice_par_action_publie": 2.01,
+     "surprise_pct": 1.0863
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.7257,
+     "benefice_par_action_publie": 2.84,
+     "surprise_pct": 4.1934
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-27"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-31 04:09",
+     "source": "Yahoo",
+     "titre": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+     "resume": "Ives expects cybersecurity budgets to double within three years, potentially making the sector one of 2027’s biggest outperformers."
+    },
+    {
+     "date": "2026-12-31 00:07",
+     "source": "Yahoo",
+     "titre": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+     "resume": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?"
+    },
+    {
+     "date": "2026-12-30 23:51",
+     "source": "Yahoo",
+     "titre": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+     "resume": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027."
+    },
+    {
+     "date": "2026-12-30 23:11",
+     "source": "Yahoo",
+     "titre": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+     "resume": "Report Reveals Apple Is Paying Up as Mobile Memory Crunch Bites"
+    },
+    {
+     "date": "2026-12-30 22:51",
+     "source": "Yahoo",
+     "titre": "Your Apple iPhone upgrade may soon get more expensive",
+     "resume": "Another component price jump puts buyers on alert."
+    },
+    {
+     "date": "2026-12-30 20:30",
+     "source": "Yahoo",
+     "titre": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+     "resume": "When are people best with loans and credit cards? At about age 53, according to a large study. After that, costly mistakes slowly creep back up."
+    },
+    {
+     "date": "2026-12-30 20:17",
+     "source": "Yahoo",
+     "titre": "Netflix Stock Fell A Third, Its Business Did Not",
+     "resume": "You might think of Netflix as a streaming business whose fast-growth years are behind it. The shares lost about a third of their value over the past year, the worst result among the five companies in Netflix's peer group. Yet Netflix keeps more of its sales as operating profit than any of the others"
+    },
+    {
+     "date": "2026-12-30 18:43",
+     "source": "Yahoo",
+     "titre": "Biggest AI takeaways from 2026 and a 2027 look-ahead for pharma and industrial stocks",
+     "resume": "Yahoo Finance's Jake Conley and his panel of experts weigh in on what the biggest AI themes and stories of 2026 were and what they could foreshadow for 2027.  The panel considers whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while"
+    }
+   ]
+  },
+  {
+   "nom": "Microsoft",
+   "code": "MSFT",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 4.824,
+     "benefice_par_action_publie": 4.89,
+     "surprise_pct": 1.3682
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 4.3274,
+     "benefice_par_action_publie": 4.74,
+     "surprise_pct": 9.5346
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 4.1432,
+     "benefice_par_action_publie": 4.27,
+     "surprise_pct": 3.0604
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 4.0345,
+     "benefice_par_action_publie": 4.14,
+     "surprise_pct": 2.6149
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-31 05:29",
+     "source": "Yahoo",
+     "titre": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+     "resume": "Co-CEO Daniel Roberts did not comment on a dispute over an additional 150 megawatts that is ongoing as the company also needs billions more to complete its spending plan."
+    },
+    {
+     "date": "2026-12-31 04:43",
+     "source": "Yahoo",
+     "titre": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+     "resume": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade."
+    },
+    {
+     "date": "2026-12-31 04:09",
+     "source": "Yahoo",
+     "titre": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+     "resume": "Ives expects cybersecurity budgets to double within three years, potentially making the sector one of 2027’s biggest outperformers."
+    },
+    {
+     "date": "2026-12-31 02:03",
+     "source": "Yahoo",
+     "titre": "Why AI hardware wins or loses before customers ever use it",
+     "resume": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging."
+    },
+    {
+     "date": "2026-12-31 01:09",
+     "source": "Yahoo",
+     "titre": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
+     "resume": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027. His outlook includes AI systems that can outperform humans in many tasks and automate large parts of office work. Suleyman also highlighted potential medical breakthroughs powered by AI a"
+    },
+    {
+     "date": "2026-12-31 00:31",
+     "source": "Yahoo",
+     "titre": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
+     "resume": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts."
+    },
+    {
+     "date": "2026-12-31 00:07",
+     "source": "Yahoo",
+     "titre": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+     "resume": "Cramer's rule for new investors hasn't budged since 2019, but the fund behind it has quietly reshuffled its biggest bets. What does that simple starter choice really hold, and what risk hides inside it?"
+    },
+    {
+     "date": "2026-12-30 23:20",
+     "source": "Yahoo",
+     "titre": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+     "resume": "Microsoft still has a strong outlook despite a weak 2026."
+    }
+   ]
+  },
+  {
+   "nom": "Nvidia",
+   "code": "NVDA",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-12-31",
+     "benefice_par_action_attendu": 2.5252,
+     "benefice_par_action_publie": 2.68,
+     "surprise_pct": 6.1302
+    },
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.1384,
+     "benefice_par_action_publie": 2.22,
+     "surprise_pct": 3.8159
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 1.7922,
+     "benefice_par_action_publie": 1.87,
+     "surprise_pct": 4.341
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 1.5634,
+     "benefice_par_action_publie": 1.62,
+     "surprise_pct": 3.6203
+    }
+   ],
+   "prochains_resultats": null,
+   "presse_3_jours": [
+    {
+     "date": "2026-12-31 05:29",
+     "source": "Yahoo",
+     "titre": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+     "resume": "Co-CEO Daniel Roberts did not comment on a dispute over an additional 150 megawatts that is ongoing as the company also needs billions more to complete its spending plan."
+    },
+    {
+     "date": "2026-12-31 05:24",
+     "source": "Yahoo",
+     "titre": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+     "resume": "Interestingly, the fund that's losing by a wide margin this year raised its dividend by far more."
+    },
+    {
+     "date": "2026-12-31 05:20",
+     "source": "Yahoo",
+     "titre": "The Smartest Dividend Stocks to Buy With $2,000 Right Now",
+     "resume": "These stocks are reliable and pay well."
+    },
+    {
+     "date": "2026-12-31 05:00",
+     "source": "Yahoo",
+     "titre": "VanEck Reveals 6 Stocks To Watch For 2027",
+     "resume": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains."
+    },
+    {
+     "date": "2026-12-31 04:43",
+     "source": "Yahoo",
+     "titre": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+     "resume": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade."
+    },
+    {
+     "date": "2026-12-31 04:28",
+     "source": "Yahoo",
+     "titre": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
+     "resume": "The pace at which Google is improving its AI models gives investors a bigger concern than the break-in."
+    },
+    {
+     "date": "2026-12-31 03:20",
+     "source": "Yahoo",
+     "titre": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+     "resume": "It not only hit a yearly peak, its shares notched an all-time record."
+    },
+    {
+     "date": "2026-12-31 03:20",
+     "source": "Yahoo",
+     "titre": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+     "resume": "Nvidia's reputation has taken a beating over the last couple of months, but the company's financial performance suggests the current sell-off is overblown."
+    }
+   ]
+  },
+  {
+   "nom": "JPMorgan",
+   "code": "JPM",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 5.958,
+     "benefice_par_action_publie": 5.57,
+     "surprise_pct": -6.5123
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 5.906,
+     "benefice_par_action_publie": 6.14,
+     "surprise_pct": 3.9621
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 5.5024,
+     "benefice_par_action_publie": 5.94,
+     "surprise_pct": 7.9529
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 5.0539,
+     "benefice_par_action_publie": 5.23,
+     "surprise_pct": 3.4844
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-14"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-31 03:03",
+     "source": "Yahoo",
+     "titre": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+     "resume": "JPMorgan walked away from deals it didn’t trust, but your portfolio may not have had the chance."
+    },
+    {
+     "date": "2026-12-31 00:45",
+     "source": "SeekingAlpha",
+     "titre": "MGV: Vanguard's Mega-Cap Value Fund Had A Very Good Year",
+     "resume": "The bull case for Vanguard Mega-Cap Value ETF: MGV returned 18.7% in 2026 and trades at a 12.4% trailing P/E discount to the S&P 500."
+    },
+    {
+     "date": "2026-12-30 21:42",
+     "source": "Yahoo",
+     "titre": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
+     "resume": "CorpGov is pleased to share full coverage of the sixth annual Palm Beach CorpGov Forum, which took place on Nov. 4-5, 2026, at the Palm Beach Lake Pavilion and The Cove Club, along with a reception at Cucina Palm Beach. The Forum featured a VC-focused keynote panel on Wednesday evening and a full da"
+    },
+    {
+     "date": "2026-12-30 21:09",
+     "source": "Yahoo",
+     "titre": "SI-BONE To Present at J.P. Morgan 45th Annual Healthcare Conference on January 13, 2027",
+     "resume": "SAN JOSE, Calif., Dec. 30, 2026 (GLOBE NEWSWIRE) -- SI-BONE, Inc. (Nasdaq: SIBN), the global leader in developing procedural solutions to address clinical challenges associated with compromised bone, today announced that the company will be participating in the upcoming J.P. Morgan 45th Annual Healt"
+    },
+    {
+     "date": "2026-12-30 21:05",
+     "source": "Yahoo",
+     "titre": "CONMED Corporation to Participate in the J.P. Morgan Healthcare Conference",
+     "resume": "LARGO, Fla., December 30, 2026--CONMED Corporation (NYSE: CNMD) today announced its participation in the J.P. Morgan Healthcare Conference, which is being held January 11-14, 2027 at The Westin St. Francis Hotel in San Francisco, CA."
+    },
+    {
+     "date": "2026-12-30 21:05",
+     "source": "Yahoo",
+     "titre": "AbCellera to Present at the J.P. Morgan Healthcare Conference on January 13, 2027",
+     "resume": "VANCOUVER, British Columbia, December 30, 2026--AbCellera to Present at the J.P. Morgan Healthcare Conference on January 13, 2027"
+    },
+    {
+     "date": "2026-12-30 21:05",
+     "source": "Yahoo",
+     "titre": "iRhythm Holdings to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "SAN FRANCISCO, Dec. 30, 2026 (GLOBE NEWSWIRE) -- iRhythm Holdings, Inc. (NASDAQ: IRTC), a leading digital health care company with a mission to create trusted solutions that detect, predict, and prevent disease, announced today that the company will be participating in the upcoming 45th Annual J.P. "
+    },
+    {
+     "date": "2026-12-30 21:01",
+     "source": "Yahoo",
+     "titre": "Heartflow to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+     "resume": "SAN FRANCISCO, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Heartflow, Inc. (Heartflow) (Nasdaq: HTFL), the leader in AI technology for diagnosing and managing coronary artery disease (CAD), today announced that members of management will participate in a presentation and Q&A session at the upcoming 45th Annua"
+    }
+   ]
+  },
+  {
+   "nom": "Johnson & Johnson",
+   "code": "JNJ",
+   "derniers_resultats": [
+    {
+     "trimestre_clos_le": "2026-09-30",
+     "benefice_par_action_attendu": 2.5631,
+     "benefice_par_action_publie": 2.59,
+     "surprise_pct": 1.0495
+    },
+    {
+     "trimestre_clos_le": "2026-06-30",
+     "benefice_par_action_attendu": 2.8745,
+     "benefice_par_action_publie": 2.9,
+     "surprise_pct": 0.8871
+    },
+    {
+     "trimestre_clos_le": "2026-03-31",
+     "benefice_par_action_attendu": 2.6914,
+     "benefice_par_action_publie": 2.7,
+     "surprise_pct": 0.3195
+    },
+    {
+     "trimestre_clos_le": "2025-12-31",
+     "benefice_par_action_attendu": 2.4633,
+     "benefice_par_action_publie": 2.46,
+     "surprise_pct": -0.134
+    }
+   ],
+   "prochains_resultats": [
+    "2027-01-26"
+   ],
+   "presse_3_jours": [
+    {
+     "date": "2026-12-30 22:47",
+     "source": "Yahoo",
+     "titre": "J&J's costly baby powder battle reaches a major turning point",
+     "resume": "The healthcare giant says nearly all plaintiffs have backed the deal, with an initial $3 billion payment expected in early 2027."
+    },
+    {
+     "date": "2026-12-30 20:37",
+     "source": "Yahoo",
+     "titre": "Enterprise Products or Johnson & Johnson: The One Dividend Stock I’d Hold for the Next 20 Years",
+     "resume": "Key TakeawaysEnterprise Products Partners yields 5. 9% and Johnson & Johnson yields 2."
+    },
+    {
+     "date": "2026-12-30 18:32",
+     "source": "Yahoo",
+     "titre": "J&J Will Start Paying $3 Billion in Talc Claims in Early 2027",
+     "resume": "Johnson & Johnson says its talc bill is settled, but plaintiffs' lawyers claim the real number runs higher and has no cap. With the stock up nearly 70% in under two years, investors may be pricing in relief too soon."
+    },
+    {
+     "date": "2026-12-30 15:54",
+     "source": "Yahoo",
+     "titre": "3 Dividend Pharma Stocks for 2027 With Income and Pipeline Potential",
+     "resume": "AbbVie, J&J and Pfizer pair dividend income with pipeline potential, while patent cliffs test payout durability."
+    },
+    {
+     "date": "2026-12-30 15:40",
+     "source": "Yahoo",
+     "titre": "Johnson & Johnson Moves Ahead With $5.5 Billion Talc Settlement",
+     "resume": "The healthcare giant plans to make its first $3 billion payment in early 2027."
+    },
+    {
+     "date": "2026-12-30 14:13",
+     "source": "SeekingAlpha",
+     "titre": "Healthcare Stocks: 2027 Outlook",
+     "resume": "The bull case for healthcare stocks: US healthcare spending rose 7.6% to $5.7 trillion in 2025, and CMS forecasts $9.0 trillion by 2034."
+    },
+    {
+     "date": "2026-12-30 13:29",
+     "source": "Yahoo",
+     "titre": "JNJ vs PG: dividend comparison and valuation breakdown",
+     "resume": "Investing.com -- At current prices, Johnson & Johnson (JNJ) trades at $259.80 as of Dec 29, 2026, 3:59 PM EST. Procter & Gamble (PG) trades at $175.31 on the same timestamp."
+    },
+    {
+     "date": "2026-12-30 13:25",
+     "source": "Yahoo",
+     "titre": "J&J Will Pay $5.5 Billion Over Baby Powder. It's $2.28 A Share, And No Reason To Buy The Stock",
+     "resume": "Johnson & Johnson will pay about $5.5 billion to women who say its baby powder gave them cancer. That is $2.28 a share, or about three months of J&J's spare cash. The deal is no reason to buy the stock. If you already own it, it is no reason to sell."
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}
