@@ -58,3 +58,4 @@ date_heure_zurich,type,statut,ordres_passes,ordres_executes,jetons_sous_agents,r
 2026-12-30 22:41,soir,ok,0,0,0,Aucun ordre en attente ; cours du 30.12 notés (dernière séance suisse de l'année).
 2026-12-31 07:54,matin,ok,0,0,281369,"Zurich fermée ; aucune condition remplie, aucune idée, aucun ordre."
 2026-12-31 22:42,soir,ok,0,0,0,Zurich fermée : aucun ordre ; valeur du 31.12 notée avec le taux de change du jour.
+2027-01-01 07:47,matin,ok,0,0,0,"Nouvel An, bourses fermées (P-11) : routine allégée, aucun ordre."
