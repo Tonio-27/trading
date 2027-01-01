@@ -54,3 +54,7 @@ Relues à chaque lancement. On ajoute en bas, on n'efface jamais.
   comme possible avant un événement daté et que le gain visé dépasse P-08, en faire une condition d'entrée (P-10) au lieu de l'écarter.
   En positif : une baisse dont la mauvaise nouvelle durable est encore en cours a été évitée à juste titre. Cas : Microsoft 15.12, Swiss Re 7.12,
   Nvidia 11 et 15.12 (imprévisible), Nvidia et Partners Group 8.12 (bien évités).
+- L-09, 1.01.2027 (autopsie, D-74) — **à confirmer**. Situation : un rebond après une forte baisse, sans fait daté propre au titre, a plafonné
+  vers +2.5 points contre l'ETF (Holcim 21–28.12, Nvidia 22–29.12 ; Swiss Re et Nvidia en décembre n'ont dépassé que grâce à un fait daté :
+  rachat d'actions, audition). Prochaine fois : un rebond seul ne suffit pas à couvrir P-08 ; exiger un fait daté en plus.
+- L-04, ligne du 1.01.2027 : **confirmée** une 3e fois (12 séances sans idée, écart figé à −0.31 point).

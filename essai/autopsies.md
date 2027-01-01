@@ -21,3 +21,21 @@ pesable (Microsoft, Swiss Re : `signal vu mais mal pesé`), deux fois le contenu
 Le type qui revient est « rebond possible écrit, mais pas pesé, juste avant un événement daté ». En positif, les baisses fortes de
 titres avec une **mauvaise nouvelle durable encore en cours** (Nvidia le 8.12, Partners Group) ont été bien évitées, deux cas sur deux.
 Le cas Microsoft rejoint la leçon L-07 (seuil de sortie trop proche de la variation habituelle).
+
+## 01.01.2027 — autopsie de la semaine (prévisions terminées depuis le 25.12)
+
+`outils/manques.py essai --depuis 2026-12-25` : 2 mouvements d'au moins ±2,5 points contre l'ETF, tous deux en hausse, aucune baisse.
+Les deux restent **sous le seuil de leur propre prévision** (± 3 points pour Holcim, ± 4 points pour Nvidia) : « neutre », annoncé
+en tête, était donc juste ; `manques.py` les classe « manqué » seulement parce qu'ils dépassent 2,5 points.
+
+| Prévision | Titre | Écart contre l'ETF | Cause et source | Signal d'avant (au jour de l'analyse) | Verdict | Type de signal |
+|---|---|---|---|---|---|---|
+| P-0085 (analyse 21.12) | Holcim | +2,57 pt (+4,11 % contre +1,54 %, 18.12 → 28.12) | Rebond après la semaine à −7,9 % (plus forte baisse du SMI) : **+1,9 %** le 21.12, en tête du SMI avec toute la construction (Amrize, Sika), puis **+1,8 %** le 23.12, en tête d'un SMI à +1,1 % (hausse de Noël, 5e séance de hausse). Aucun fait propre au titre trouvé (cash.ch, lus, veilles des 22.12 et 24.12). Cause non trouvée au-delà du rebond du secteur. | L'analyse écrit « rachats possibles des perdants de l'année d'ici au 31.12 » (horizon veille « légèrement pour »), 14,1 % sous le plus haut, ± 1,85 % par jour ; elle chiffre le gain espéré à « 2 à 3 points », pas assez net face aux frais, et rappelle L-06 (pas de thèse propre au titre). | bien jugé | rebond de fin d'année d'un perdant de la semaine, sans fait propre : environ +2,5 pt, sous le seuil exigé |
+| P-0090 (analyse 23.12) | Nvidia | +2,51 pt (+3,83 % contre +1,32 %, 22.12 → 29.12) | **+4,36 %** le 23.12 : hausse de l'IA et des puces (Nasdaq 100 +1,22 %, inflation PCE sans effet), qui efface presque la baisse de la veille (note S&P abaissée) ; puis Trump annonce le 24.12 qu'il signera la loi sur les puces, mais le titre finit **+0,01 %** le 28.12 après −2,3 % le matin (cash.ch/AWP et Reuters, lus, veilles des 24.12, 25.12 et 29.12). | Baisse d'un jour de −4,60 % (1,3 fois l'habituel ± 3,46 %), 43,6 % sous le plus haut ; « favorable légèrement devant » (32 contre 28) parce que les doutes de Trump n'étaient pas dans le cours ; neutre en tête (40 %) vu la nervosité du titre. La loi était adoptée depuis le 21.12. | bien jugé | rebond d'un jour après une baisse de tout le secteur ; nouvelle politique déjà dans le cours (la signature n'a pas fait baisser le titre, et le pari V-0024 « baisse » du 25.12 était faux) |
+
+**Ce qui revient (4 dernières semaines).** Le « rebond après une forte baisse » est le type le plus fréquent : Swiss Re (7.12),
+Nvidia (15.12, 11.12), Holcim et Nvidia cette semaine. Quand la baisse a une cause passagère ou déjà connue, le rebond vient presque
+toujours ; il ne dépasse nettement le seuil que s'il y a en plus un fait daté (rachat d'actions, audition), sinon il reste vers
++2,5 points, trop peu pour couvrir l'exigence (2 cas cette semaine). En négatif, une loi ou une décision politique déjà votée a été
+traitée comme une nouvelle (pari V-0024) alors qu'elle était dans le cours ; en positif, les baisses avec mauvaise nouvelle durable
+restent bien évitées (décembre, 2 cas sur 2).
